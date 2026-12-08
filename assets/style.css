@@ -1,0 +1,881 @@
+/* ============================================================
+   DGC SMART ORIENTATION
+   STYLE PRINCIPAL
+   ============================================================ */
+
+
+/* ============================================================
+   VARIABLES
+   ============================================================ */
+
+:root {
+
+    --dgc-blue: #071A33;
+
+    --dgc-blue-light: #0B2342;
+
+    --dgc-gold: #D4AF37;
+
+    --dgc-gold-dark: #B8962E;
+
+    --dgc-red: #C62828;
+
+    --dgc-red-dark: #8E1B1B;
+
+    --dgc-white: #FFFFFF;
+
+    --dgc-text: #1F2937;
+
+    --dgc-muted: #5B6470;
+}
+
+
+/* ============================================================
+   APPLICATION
+   ============================================================ */
+
+.stApp {
+
+    background-color: var(--dgc-blue);
+
+    color: var(--dgc-text);
+}
+
+
+.main {
+
+    background: transparent;
+}
+
+
+/* ============================================================
+   CONTENEUR
+   ============================================================ */
+
+.block-container {
+
+    max-width: 1250px;
+
+    padding-top: 1.2rem;
+
+    padding-bottom: 2rem;
+}
+
+
+/* ============================================================
+   POLICE
+   ============================================================ */
+
+html,
+body,
+.stApp,
+button,
+input,
+textarea,
+select {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+}
+
+
+/* ============================================================
+   SIDEBAR
+   ============================================================ */
+
+section[data-testid="stSidebar"] {
+
+    background:
+        linear-gradient(
+            180deg,
+            #06162B,
+            #0B2342
+        );
+
+    border-right:
+        1px solid
+        rgba(212, 175, 55, 0.25);
+}
+
+
+/* ============================================================
+   LOGO SIDEBAR
+   ============================================================ */
+
+section[data-testid="stSidebar"]
+img {
+
+    display: block;
+
+    margin:
+        5px auto 12px auto;
+
+    border-radius: 12px;
+
+    object-fit: contain;
+}
+
+
+/* ============================================================
+   TITRE SIDEBAR
+   ============================================================ */
+
+.sidebar-app-title {
+
+    color: var(--dgc-gold);
+
+    font-size: 23px;
+
+    font-weight: 800;
+
+    text-align: center;
+
+    margin-bottom: 4px;
+}
+
+
+.sidebar-subtitle {
+
+    color: #FFFFFF;
+
+    font-size: 13px;
+
+    text-align: center;
+
+    opacity: 0.9;
+
+    margin-bottom: 10px;
+}
+
+
+.sidebar-description {
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    opacity: 0.92;
+}
+
+
+/* ============================================================
+   TITRES SIDEBAR
+   ============================================================ */
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+
+    color: var(--dgc-gold) !important;
+}
+
+
+/* ============================================================
+   ÉTAPES SIDEBAR
+   ============================================================ */
+
+.sidebar-step {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 10px 9px;
+
+    margin: 5px 0;
+
+    border-radius: 9px;
+
+    font-size: 14px;
+
+    line-height: 1.35;
+}
+
+
+.sidebar-step-active {
+
+    background:
+        rgba(212, 175, 55, 0.18);
+
+    border-left:
+        4px solid
+        var(--dgc-gold);
+
+    color: #FFFFFF;
+
+    font-weight: 700;
+}
+
+
+.sidebar-step-completed {
+
+    color: #90EE90;
+
+    font-weight: 600;
+}
+
+
+.sidebar-step-disabled {
+
+    color: #A8B0BA;
+
+    opacity: 0.8;
+}
+
+
+.step-icon {
+
+    min-width: 22px;
+
+    text-align: center;
+}
+
+
+/* ============================================================
+   PROGRESSION
+   ============================================================ */
+
+div[data-testid="stProgress"] {
+
+    margin-top: 5px;
+
+    margin-bottom: 15px;
+}
+
+
+div[data-testid="stProgress"]
+> div
+> div {
+
+    background-color:
+        var(--dgc-gold);
+}
+
+
+/* ============================================================
+   TITRES GÉNÉRAUX
+   ============================================================ */
+
+h1,
+h2,
+h3 {
+
+    color:
+        var(--dgc-gold) !important;
+}
+
+
+/* ============================================================
+   TITRE PAGE
+   ============================================================ */
+
+.page-heading {
+
+    text-align: center;
+
+    margin:
+        5px auto 22px auto;
+}
+
+
+.page-heading-title {
+
+    color:
+        var(--dgc-gold);
+
+    font-size: 34px;
+
+    font-weight: 800;
+
+    margin-bottom: 5px;
+}
+
+
+.page-heading-description {
+
+    color: #FFFFFF;
+
+    font-size: 16px;
+
+    opacity: 0.9;
+}
+
+
+/* ============================================================
+   CARTE INSCRIPTION
+   ============================================================ */
+
+.inscription-container {
+
+    background:
+        rgba(255, 255, 255, 0.97);
+
+    border:
+        1px solid
+        rgba(212, 175, 55, 0.50);
+
+    border-radius: 24px;
+
+    padding:
+        30px 40px 10px 40px;
+
+    margin:
+        10px auto 0 auto;
+
+    max-width: 850px;
+
+    box-shadow:
+        0 18px 50px
+        rgba(0, 0, 0, 0.35);
+}
+
+
+.inscription-title {
+
+    color:
+        var(--dgc-blue);
+
+    font-size: 28px;
+
+    font-weight: 800;
+
+    text-align: center;
+
+    margin-bottom: 8px;
+}
+
+
+.inscription-description {
+
+    color:
+        var(--dgc-muted);
+
+    font-size: 15px;
+
+    text-align: center;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+
+/* ============================================================
+   SECTION FORMULAIRE
+   ============================================================ */
+
+.form-section-title {
+
+    color:
+        var(--dgc-gold-dark);
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    margin-top: 18px;
+
+    margin-bottom: 12px;
+}
+
+
+.form-section-title span {
+
+    color:
+        var(--dgc-muted);
+
+    font-size: 13px;
+
+    font-weight: 400;
+}
+
+
+/* ============================================================
+   FORMULAIRE
+   ============================================================ */
+
+div[data-testid="stForm"] {
+
+    background:
+        rgba(255, 255, 255, 0.97) !important;
+
+    padding:
+        30px 40px !important;
+
+    border-radius:
+        0 0 24px 24px !important;
+
+    border:
+        1px solid
+        rgba(212, 175, 55, 0.50) !important;
+
+    border-top:
+        none !important;
+
+    box-shadow:
+        0 18px 50px
+        rgba(0, 0, 0, 0.35) !important;
+}
+
+
+/* ============================================================
+   LABELS
+   ============================================================ */
+
+div[data-testid="stForm"]
+label {
+
+    color:
+        var(--dgc-blue) !important;
+
+    font-weight:
+        600 !important;
+}
+
+
+/* ============================================================
+   RADIO
+   ============================================================ */
+
+div[data-testid="stForm"]
+div[data-testid="stRadio"]
+label {
+
+    color:
+        var(--dgc-blue) !important;
+}
+
+
+div[data-testid="stForm"]
+div[data-testid="stRadio"]
+p {
+
+    color:
+        var(--dgc-blue) !important;
+}
+
+
+/* ============================================================
+   INPUTS
+   ============================================================ */
+
+div[data-testid="stForm"]
+div[data-baseweb="input"] {
+
+    background-color:
+        #FFFFFF !important;
+
+    border-radius:
+        10px !important;
+}
+
+
+div[data-testid="stForm"]
+input {
+
+    color:
+        var(--dgc-blue) !important;
+
+    background-color:
+        #FFFFFF !important;
+
+    caret-color:
+        var(--dgc-blue) !important;
+}
+
+
+div[data-testid="stForm"]
+input::placeholder {
+
+    color:
+        #777777 !important;
+
+    opacity:
+        1 !important;
+}
+
+
+/* ============================================================
+   BOUTON FORMULAIRE
+   ============================================================ */
+
+div[data-testid="stFormSubmitButton"]
+button {
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--dgc-red),
+            var(--dgc-red-dark)
+        ) !important;
+
+    color:
+        #FFFFFF !important;
+
+    border:
+        none !important;
+
+    border-radius:
+        12px !important;
+
+    padding:
+        13px 22px !important;
+
+    font-size:
+        16px !important;
+
+    font-weight:
+        800 !important;
+
+    box-shadow:
+        0 7px 20px
+        rgba(198, 40, 40, 0.30);
+
+    transition:
+        all 0.25s ease;
+}
+
+
+div[data-testid="stFormSubmitButton"]
+button:hover {
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(198, 40, 40, 0.40);
+}
+
+
+/* ============================================================
+   BOUTONS NAVIGATION
+   ============================================================ */
+
+.stButton > button {
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--dgc-gold),
+            var(--dgc-gold-dark)
+        ) !important;
+
+    color:
+        var(--dgc-blue) !important;
+
+    border:
+        none !important;
+
+    border-radius:
+        12px !important;
+
+    padding:
+        12px 20px !important;
+
+    font-weight:
+        700 !important;
+
+    transition:
+        all 0.25s ease;
+}
+
+
+.stButton > button:hover {
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 8px 20px
+        rgba(212, 175, 55, 0.40);
+}
+
+
+/* ============================================================
+   INDICATEUR BAS DE PAGE
+   ============================================================ */
+
+.bottom-step-indicator {
+
+    text-align: center;
+
+    color:
+        #FFFFFF;
+
+    padding:
+        10px;
+
+    font-size:
+        16px;
+}
+
+
+/* ============================================================
+   CÉLÉBRATION
+   ============================================================ */
+
+.celebration-card {
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        rgba(255, 255, 255, 0.98);
+
+    border:
+        2px solid
+        var(--dgc-gold);
+
+    border-radius:
+        25px;
+
+    padding:
+        40px;
+
+    margin:
+        30px auto;
+
+    max-width:
+        850px;
+
+    text-align:
+        center;
+
+    box-shadow:
+        0 20px 55px
+        rgba(0, 0, 0, 0.35);
+}
+
+
+.celebration-icon {
+
+    font-size:
+        60px;
+
+    margin-bottom:
+        10px;
+}
+
+
+.celebration-title {
+
+    color:
+        var(--dgc-blue) !important;
+
+    font-size:
+        30px;
+
+    font-weight:
+        900;
+
+    margin-bottom:
+        15px;
+}
+
+
+.celebration-message {
+
+    color:
+        #333333 !important;
+
+    font-size:
+        17px;
+
+    line-height:
+        1.8;
+}
+
+
+/* ============================================================
+   ACCUEIL
+   ============================================================ */
+
+.dgc-card-light {
+
+    background:
+        #FFFFFF !important;
+
+    color:
+        var(--dgc-text) !important;
+
+    border:
+        1px solid
+        rgba(212, 175, 55, 0.45);
+
+    border-radius:
+        20px;
+
+    padding:
+        30px;
+
+    margin:
+        15px 0;
+
+    box-shadow:
+        0 10px 30px
+        rgba(0, 0, 0, 0.20);
+}
+
+
+.dgc-home-card {
+
+    background:
+        rgba(7, 26, 51, 0.82);
+
+    border:
+        1px solid
+        rgba(212, 175, 55, 0.55);
+
+    border-radius:
+        25px;
+
+    padding:
+        45px;
+
+    max-width:
+        900px;
+
+    margin:
+        20px auto;
+
+    text-align:
+        center;
+
+    box-shadow:
+        0 15px 45px
+        rgba(0, 0, 0, 0.40);
+}
+
+
+.home-logo {
+
+    width:
+        130px;
+
+    height:
+        130px;
+
+    object-fit:
+        contain;
+
+    border-radius:
+        15px;
+
+    margin-bottom:
+        15px;
+}
+
+
+.dgc-home-title {
+
+    color:
+        var(--dgc-gold) !important;
+
+    font-size:
+        44px;
+
+    font-weight:
+        800;
+
+    margin-bottom:
+        10px;
+}
+
+
+.dgc-home-subtitle {
+
+    color:
+        #FFFFFF !important;
+
+    font-size:
+        21px;
+
+    margin-bottom:
+        18px;
+}
+
+
+.dgc-home-description {
+
+    color:
+        #F5F5F5 !important;
+
+    font-size:
+        17px;
+
+    line-height:
+        1.8;
+
+    max-width:
+        700px;
+
+    margin:
+        auto;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    .block-container {
+
+        padding-left:
+            1rem;
+
+        padding-right:
+            1rem;
+    }
+
+
+    .inscription-container {
+
+        padding:
+            25px 18px 10px 18px;
+    }
+
+
+    div[data-testid="stForm"] {
+
+        padding:
+            25px 18px !important;
+    }
+
+
+    .page-heading-title {
+
+        font-size:
+            28px;
+    }
+
+
+    .inscription-title {
+
+        font-size:
+            24px;
+    }
+
+
+    .dgc-home-title {
+
+        font-size:
+            32px;
+    }
+
+
+    .dgc-home-card {
+
+        padding:
+            30px 20px;
+    }
+}

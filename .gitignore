@@ -1,0 +1,23 @@
+﻿# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets et configurations privées
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Cache et fichiers temporaires
+.streamlit/cache/
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuration locale de VS Code
+.vscode/
+
+# Autres environnements virtuels
+.venv*/

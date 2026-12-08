@@ -1,0 +1,1001 @@
+﻿age,sexe,bac,math,physique,chimie,francais,anglais,sciences_naturelles,programmation,intelligence_artificielle,robotique,electronique,maintenance_industrielle,telecommunications,cybersecurite,administration_reseau,construction,architecture,finance,comptabilite,gestion,commerce,marketing_digital,relation_client,logistique,transport,travail_equipe,resolution_problemes,innovation,leadership,entrepreneuriat,filiere_recommandee
+20,Masculin,F3,5,4,2,4,5,1,4,4,3,2,2,1,5,1,2,0,1,0,2,2,0,1,0,1,4,5,4,2,2,Génie Logiciel
+21,Masculin,F3,5,3,3,4,5,1,5,4,3,3,2,1,5,0,2,1,0,2,2,2,2,1,0,2,3,4,4,1,2,Génie Logiciel
+25,Féminin,C,5,5,2,4,4,4,1,0,0,2,1,0,1,1,4,5,1,2,0,2,2,1,1,0,4,4,5,3,3,Génie Civil
+23,Féminin,F3,4,5,3,3,5,2,3,1,0,2,2,5,5,4,2,1,2,0,2,0,2,1,2,2,3,5,4,1,1,Réseaux et Télécommunications
+16,Masculin,G1,3,0,0,5,4,0,0,2,1,1,0,0,1,1,2,0,2,2,5,4,4,5,1,1,4,2,4,5,4,Négociation et Digitalisation de la Relation Client
+19,Masculin,G2,5,0,0,5,3,0,1,1,2,1,2,1,2,2,2,1,5,5,5,2,2,2,2,1,4,5,2,3,3,Comptabilité
+18,Féminin,D,3,5,3,2,5,2,4,2,0,3,1,5,5,4,1,0,0,0,0,2,2,1,1,2,4,5,4,3,3,Réseaux et Télécommunications
+17,Masculin,G1,1,1,1,5,4,0,1,1,2,1,1,1,2,1,1,1,2,1,5,5,5,4,0,1,5,3,4,3,3,Négociation et Digitalisation de la Relation Client
+22,Masculin,D,5,2,0,4,3,0,2,2,1,1,2,1,2,0,1,1,4,0,5,2,2,2,1,0,5,1,3,5,4,Banque et Finance
+18,Masculin,A,2,2,0,5,3,2,1,0,2,1,0,0,0,1,2,0,1,0,4,0,2,0,4,5,4,4,3,3,4,Logistique et Transport
+23,Féminin,F2,5,5,3,3,4,3,0,1,5,3,5,1,1,0,3,0,0,2,0,0,0,2,0,0,5,5,5,2,1,Génie Industriel et Maintenance
+22,Masculin,F2,3,4,2,4,4,1,5,3,1,2,2,2,5,0,1,1,2,1,0,1,0,0,2,2,3,4,5,2,4,Génie Logiciel
+20,Masculin,G2,4,0,0,4,5,1,2,0,2,2,0,1,2,1,1,1,4,1,5,4,2,1,0,0,5,2,3,3,5,Banque et Finance
+20,Féminin,F3,4,4,4,2,4,1,0,0,3,3,4,2,1,0,1,2,0,1,0,2,2,2,1,1,4,4,3,3,3,Génie Industriel et Maintenance
+18,Féminin,E,4,4,2,3,4,3,2,1,4,5,5,1,2,1,1,1,0,0,2,2,1,1,0,2,5,5,3,1,3,Génie Industriel et Maintenance
+20,Féminin,F2,5,5,2,4,4,2,3,1,5,5,3,3,0,1,1,1,1,0,1,2,0,0,2,2,3,4,5,2,3,Informatique et Automatisme Industriel
+20,Féminin,A,2,0,1,5,4,1,1,0,0,0,1,0,1,2,1,0,0,1,3,4,4,5,0,2,4,2,4,3,4,Négociation et Digitalisation de la Relation Client
+16,Masculin,G2,5,1,2,3,5,0,2,2,0,1,1,1,2,2,0,0,5,1,5,4,1,2,0,0,4,1,5,3,4,Banque et Finance
+22,Masculin,F2,4,4,3,2,4,1,2,0,5,4,5,0,2,2,3,2,2,0,2,1,0,2,2,0,3,4,4,1,3,Génie Industriel et Maintenance
+16,Masculin,F2,5,4,4,4,2,2,5,2,5,4,3,2,0,0,2,2,1,1,1,1,0,0,1,2,3,4,5,3,3,Informatique et Automatisme Industriel
+24,Féminin,D,5,0,1,3,3,2,0,0,0,2,1,0,1,2,2,2,5,1,5,4,1,2,1,1,4,1,3,5,3,Banque et Finance
+24,Masculin,D,4,4,1,4,5,1,2,0,0,3,0,4,5,4,1,2,0,0,0,0,0,1,0,0,5,4,4,3,1,Réseaux et Télécommunications
+23,Féminin,D,3,3,3,3,5,2,2,2,2,3,1,5,5,4,0,1,0,1,1,1,0,1,1,2,5,4,5,1,2,Réseaux et Télécommunications
+22,Masculin,G2,4,0,1,5,5,2,0,1,1,0,0,2,0,0,2,2,4,2,4,2,0,0,0,2,4,3,3,5,4,Banque et Finance
+20,Féminin,G1,4,0,0,5,3,2,2,2,1,0,2,2,1,2,0,1,5,4,5,0,1,1,1,1,5,3,3,5,1,Comptabilité
+22,Féminin,G2,1,1,2,5,5,2,0,2,0,1,2,2,2,0,0,1,2,1,5,4,4,5,0,0,5,1,3,4,3,Négociation et Digitalisation de la Relation Client
+23,Féminin,F3,3,3,3,2,4,3,5,5,3,1,2,1,5,0,2,1,2,1,2,1,1,0,1,2,4,5,5,3,3,Génie Logiciel
+18,Féminin,D,5,5,2,2,4,4,1,1,2,1,1,0,1,2,5,5,0,1,0,0,0,2,1,2,5,4,3,3,1,Génie Civil
+18,Masculin,D,4,3,3,4,5,2,4,3,1,2,2,1,5,2,1,1,0,1,1,1,0,2,2,0,5,4,5,1,2,Génie Logiciel
+17,Féminin,E,5,5,3,2,4,2,2,0,0,1,2,2,2,1,4,5,2,0,0,2,2,1,2,0,5,4,5,3,3,Génie Civil
+22,Masculin,C,4,4,3,4,5,1,2,2,0,3,1,4,5,5,0,2,2,2,2,2,2,2,2,0,4,5,4,3,3,Réseaux et Télécommunications
+23,Masculin,G2,4,3,0,3,3,1,1,1,0,2,0,0,1,1,0,1,2,1,5,1,2,0,5,4,4,5,1,4,3,Logistique et Transport
+24,Masculin,F2,5,5,1,3,4,1,2,0,2,3,1,4,4,4,0,2,1,1,0,1,1,1,2,1,3,4,5,1,3,Réseaux et Télécommunications
+24,Masculin,G2,3,2,0,5,3,0,1,0,2,2,1,1,2,2,1,0,1,2,4,2,1,2,5,5,5,5,2,5,2,Logistique et Transport
+25,Féminin,G2,4,0,2,4,3,0,0,1,0,0,1,1,2,0,2,2,5,4,5,2,2,1,2,0,5,4,2,3,3,Comptabilité
+17,Féminin,G2,3,0,2,5,5,1,2,0,1,0,2,0,0,0,0,1,2,0,4,5,4,5,1,1,4,2,4,3,4,Négociation et Digitalisation de la Relation Client
+25,Féminin,A,4,2,2,4,5,1,1,0,2,1,1,0,0,0,0,2,5,4,4,0,1,0,2,2,5,3,1,5,1,Comptabilité
+18,Féminin,G2,2,3,0,3,4,1,0,2,1,0,1,1,1,1,0,2,2,2,4,1,1,0,4,4,5,3,2,3,2,Logistique et Transport
+22,Féminin,C,4,3,1,2,4,2,4,3,1,1,0,2,3,2,2,2,2,0,2,1,2,0,2,1,3,4,4,3,4,Génie Logiciel
+21,Masculin,A,2,0,1,4,5,1,2,1,0,1,2,1,0,0,0,2,2,2,5,4,4,4,1,1,4,1,4,4,5,Négociation et Digitalisation de la Relation Client
+16,Masculin,G2,5,0,0,3,3,0,2,1,1,1,2,2,1,1,1,1,4,1,5,4,2,1,1,1,5,1,3,4,4,Banque et Finance
+20,Masculin,D,3,3,2,3,5,2,4,4,2,1,2,2,5,2,2,0,2,2,0,2,2,0,0,1,4,5,4,3,3,Génie Logiciel
+17,Masculin,F3,3,5,1,2,4,1,3,0,2,3,2,5,5,4,0,2,1,1,0,0,0,1,1,0,3,5,4,2,3,Réseaux et Télécommunications
+20,Féminin,G1,3,1,1,5,5,1,2,2,2,1,0,1,1,0,0,0,1,2,5,1,2,2,5,4,5,3,3,4,3,Logistique et Transport
+21,Féminin,E,4,4,4,3,2,3,4,1,4,4,3,4,0,0,2,2,1,0,0,2,0,2,2,0,4,4,4,2,2,Informatique et Automatisme Industriel
+21,Masculin,E,4,4,4,2,2,4,0,0,0,1,0,1,2,0,4,4,2,0,1,1,2,2,0,1,4,5,5,3,1,Génie Civil
+16,Féminin,G2,5,2,0,3,5,1,2,1,1,1,0,2,0,1,2,1,4,2,4,4,0,2,1,1,5,1,3,3,4,Banque et Finance
+23,Féminin,G2,5,0,0,3,4,2,0,0,1,0,1,0,2,0,1,2,5,1,5,2,1,1,0,1,4,2,5,3,3,Banque et Finance
+16,Masculin,G1,2,0,2,5,5,1,2,0,1,1,1,0,1,2,0,1,0,0,3,4,5,4,2,2,5,3,4,4,4,Négociation et Digitalisation de la Relation Client
+23,Masculin,F2,5,5,2,3,4,3,3,1,4,5,3,2,2,0,0,2,0,2,0,1,2,1,2,0,5,4,4,1,3,Informatique et Automatisme Industriel
+22,Féminin,D,3,5,2,3,5,2,4,1,0,4,0,5,4,5,0,1,2,0,0,2,2,1,0,1,3,4,4,3,3,Réseaux et Télécommunications
+24,Féminin,C,5,5,4,4,3,1,3,0,5,5,5,2,2,2,1,1,1,2,1,1,1,2,1,2,4,4,5,3,1,Informatique et Automatisme Industriel
+24,Masculin,G1,3,0,0,5,5,2,0,0,0,2,1,1,2,2,0,2,3,5,4,1,1,2,0,0,5,4,2,5,1,Comptabilité
+19,Féminin,G1,1,2,2,5,4,0,2,2,2,1,2,1,2,1,1,0,2,2,5,4,5,4,1,2,4,1,5,3,3,Négociation et Digitalisation de la Relation Client
+20,Masculin,G2,4,1,1,4,5,2,0,2,1,0,2,0,1,0,0,0,4,4,5,2,1,2,1,1,4,5,1,4,2,Comptabilité
+17,Masculin,F3,5,3,3,3,5,2,4,5,2,2,0,3,5,2,0,2,2,1,1,0,2,1,0,2,3,5,4,3,2,Génie Logiciel
+19,Féminin,G1,3,1,0,5,4,0,0,2,2,1,1,1,2,0,2,0,4,5,4,0,2,2,1,1,3,4,3,3,2,Comptabilité
+23,Masculin,E,5,5,3,3,4,3,5,1,4,4,5,2,0,2,1,2,1,2,0,2,0,2,1,1,4,5,4,2,3,Informatique et Automatisme Industriel
+16,Masculin,E,4,5,2,2,3,1,2,0,3,5,5,2,1,0,2,1,2,0,2,1,2,1,0,0,5,5,4,1,1,Génie Industriel et Maintenance
+24,Féminin,C,5,5,4,2,3,3,0,0,1,1,0,2,2,1,4,5,1,0,1,2,1,2,0,2,5,5,3,2,2,Génie Civil
+24,Féminin,F2,4,4,3,4,3,2,4,5,3,1,1,2,5,2,2,1,0,2,2,0,1,2,1,2,4,4,4,3,4,Génie Logiciel
+17,Masculin,A,3,0,2,4,4,1,2,0,1,2,1,0,2,0,0,0,2,0,3,5,5,4,1,0,4,2,4,5,5,Négociation et Digitalisation de la Relation Client
+21,Féminin,G2,4,1,1,3,3,0,2,2,2,2,1,0,1,2,2,1,4,0,5,3,1,2,1,2,5,2,4,4,3,Banque et Finance
+19,Féminin,F2,5,5,3,3,4,1,4,0,4,4,4,3,0,2,1,0,0,1,1,0,0,2,0,1,4,4,5,1,1,Informatique et Automatisme Industriel
+19,Féminin,E,5,5,3,4,2,4,2,2,2,2,2,2,2,1,4,5,1,1,1,1,0,0,1,1,4,5,4,3,1,Génie Civil
+24,Féminin,E,3,3,2,3,5,2,4,2,0,3,2,5,5,5,2,2,0,0,1,0,0,1,0,1,3,4,3,2,1,Réseaux et Télécommunications
+19,Masculin,A,2,1,0,5,5,1,2,0,2,1,2,0,1,0,2,2,2,1,3,4,4,5,1,2,4,1,3,4,5,Négociation et Digitalisation de la Relation Client
+17,Féminin,F2,4,5,2,4,4,2,4,0,1,4,0,5,5,5,1,1,2,2,1,0,1,1,2,0,4,5,3,1,3,Réseaux et Télécommunications
+21,Masculin,C,4,5,4,2,4,2,0,2,0,1,0,2,1,2,4,5,0,0,1,2,2,2,1,1,5,5,3,2,1,Génie Civil
+25,Masculin,G1,3,1,2,5,3,0,0,0,1,0,0,0,1,1,2,0,3,5,5,0,1,2,0,1,3,3,1,5,1,Comptabilité
+16,Féminin,C,5,4,2,2,3,1,5,4,3,1,2,2,4,2,0,0,0,1,0,0,2,2,2,2,4,4,5,1,3,Génie Logiciel
+22,Masculin,E,4,5,4,2,2,4,0,0,0,2,2,2,0,2,4,5,2,0,2,2,0,1,0,0,4,4,5,1,3,Génie Civil
+24,Masculin,D,4,5,2,3,3,3,1,2,1,2,1,1,1,1,5,5,0,2,2,0,0,0,2,0,4,5,4,3,2,Génie Civil
+23,Féminin,A,4,0,0,3,3,1,2,1,1,2,2,2,2,0,1,0,5,0,4,4,1,0,0,1,5,2,5,4,3,Banque et Finance
+16,Masculin,D,5,5,2,4,4,3,0,0,0,2,0,2,0,1,4,4,2,1,2,0,1,2,0,2,4,5,3,3,1,Génie Civil
+16,Féminin,F3,3,4,2,4,3,1,5,4,3,2,0,1,3,2,1,2,2,1,0,1,1,1,2,1,3,5,4,1,2,Génie Logiciel
+23,Masculin,F3,4,5,2,2,3,2,1,0,3,5,5,2,2,1,3,2,0,1,0,2,0,0,0,2,5,4,3,3,3,Génie Industriel et Maintenance
+17,Féminin,G1,3,1,2,4,5,1,1,1,1,0,0,2,2,1,0,0,1,2,4,4,5,5,1,0,4,2,3,4,3,Négociation et Digitalisation de la Relation Client
+17,Féminin,A,4,1,2,3,5,1,1,2,2,0,0,2,2,0,1,2,5,2,4,4,0,1,0,1,5,2,3,5,4,Banque et Finance
+16,Féminin,C,4,4,1,4,5,1,4,3,3,2,1,3,5,2,0,1,1,1,1,1,1,2,2,0,5,5,4,2,2,Génie Logiciel
+22,Masculin,G2,4,2,1,4,4,1,0,2,1,0,1,2,0,1,2,1,2,0,5,1,2,2,4,4,4,4,2,5,2,Logistique et Transport
+19,Féminin,E,5,5,4,4,3,2,4,1,4,4,3,2,2,0,0,0,0,1,1,1,1,0,2,1,3,5,4,2,2,Informatique et Automatisme Industriel
+22,Masculin,F2,3,3,3,3,4,3,4,0,1,4,1,4,4,4,0,2,2,1,1,0,1,0,2,2,3,4,5,2,2,Réseaux et Télécommunications
+23,Féminin,G1,5,1,1,5,4,0,1,2,1,0,0,1,0,2,0,0,3,4,4,0,0,1,0,0,5,3,2,4,3,Comptabilité
+16,Masculin,F2,5,4,1,3,4,2,5,3,3,2,1,1,3,1,0,2,1,2,1,2,0,0,2,1,4,4,4,3,4,Génie Logiciel
+23,Féminin,A,3,3,2,3,4,2,1,2,2,2,0,2,2,1,1,2,1,0,5,2,0,2,4,5,5,4,3,4,4,Logistique et Transport
+24,Féminin,E,4,4,4,2,3,3,3,1,5,5,3,4,1,0,1,1,2,1,1,0,1,1,0,1,5,5,4,2,2,Informatique et Automatisme Industriel
+23,Féminin,E,4,5,4,3,3,4,0,0,1,1,1,0,1,1,5,5,2,1,2,0,1,1,2,2,4,4,5,1,1,Génie Civil
+18,Masculin,D,5,5,4,4,4,2,4,1,5,5,4,2,1,1,2,2,2,1,2,0,0,2,2,1,5,5,4,3,1,Informatique et Automatisme Industriel
+24,Féminin,D,4,4,3,4,4,1,5,2,4,4,4,4,0,2,2,0,2,2,1,2,1,1,0,2,5,5,3,2,2,Informatique et Automatisme Industriel
+20,Féminin,A,4,2,2,5,4,0,1,1,0,0,0,0,1,0,2,2,0,1,3,2,2,0,4,4,5,3,3,3,3,Logistique et Transport
+17,Féminin,C,5,4,2,2,3,4,2,0,2,1,1,1,1,2,4,4,2,0,1,2,0,1,2,0,5,4,4,3,3,Génie Civil
+24,Masculin,A,1,2,0,5,4,2,0,1,0,2,1,1,1,0,1,2,1,2,5,4,5,5,2,2,5,1,3,3,3,Négociation et Digitalisation de la Relation Client
+24,Féminin,E,3,4,1,3,4,3,2,2,0,4,1,4,4,4,0,1,1,0,2,2,0,0,1,1,3,5,4,1,1,Réseaux et Télécommunications
+21,Masculin,E,4,3,2,3,4,3,4,1,2,2,0,4,4,4,0,2,1,2,1,1,2,1,2,0,3,4,5,2,1,Réseaux et Télécommunications
+25,Masculin,F3,3,5,3,2,4,2,4,1,0,4,1,5,5,4,2,1,2,0,0,1,1,2,0,2,3,4,4,1,1,Réseaux et Télécommunications
+16,Masculin,G2,4,2,2,4,4,1,0,1,1,0,0,1,0,1,0,0,4,2,5,2,0,0,2,2,5,2,4,4,3,Banque et Finance
+22,Féminin,C,5,4,3,2,5,2,4,3,3,2,2,1,5,0,0,0,1,1,2,2,2,1,2,1,3,4,5,2,2,Génie Logiciel
+17,Masculin,D,4,5,2,2,2,2,1,0,4,3,5,0,1,0,2,2,0,0,2,1,1,1,2,1,3,4,4,1,1,Génie Industriel et Maintenance
+16,Masculin,G2,4,1,1,3,4,1,1,0,0,2,0,1,2,2,0,1,5,1,5,3,2,0,2,2,4,1,3,5,3,Banque et Finance
+19,Masculin,C,4,4,2,3,2,3,0,0,0,2,1,2,1,1,5,4,0,2,1,1,1,2,1,1,5,5,5,1,3,Génie Civil
+22,Féminin,C,4,5,3,3,2,3,4,0,4,5,5,2,0,2,0,1,0,0,0,0,2,1,0,0,3,4,5,3,2,Informatique et Automatisme Industriel
+23,Féminin,A,5,1,1,4,4,2,1,1,1,2,2,0,1,1,0,2,3,5,5,0,1,2,2,1,4,4,3,4,3,Comptabilité
+16,Féminin,D,2,1,0,4,3,1,0,1,1,1,2,2,0,0,2,0,1,2,4,1,2,0,4,4,4,5,1,4,3,Logistique et Transport
+17,Féminin,G2,5,2,1,3,4,2,1,1,1,0,0,0,0,2,2,1,4,0,5,2,0,1,0,2,4,1,3,3,4,Banque et Finance
+16,Masculin,F2,4,4,3,2,4,3,0,1,5,3,4,1,0,1,3,1,1,1,1,1,0,2,1,1,5,4,4,2,3,Génie Industriel et Maintenance
+24,Masculin,E,4,3,3,3,5,2,2,2,0,4,0,4,5,5,0,1,2,0,1,0,2,0,1,0,3,4,4,2,2,Réseaux et Télécommunications
+21,Féminin,E,5,5,2,2,3,4,1,2,0,1,0,1,2,2,5,4,2,2,2,1,1,0,1,1,4,4,4,2,2,Génie Civil
+22,Féminin,A,3,1,2,5,5,0,2,2,2,1,0,1,0,1,1,1,0,2,3,5,4,4,2,0,5,3,5,4,4,Négociation et Digitalisation de la Relation Client
+22,Féminin,D,4,0,2,5,5,2,2,1,0,0,0,0,0,0,0,2,4,1,4,3,1,1,1,1,5,2,4,3,5,Banque et Finance
+25,Féminin,G2,4,0,1,5,3,1,2,2,0,1,1,1,2,2,0,1,5,4,5,1,1,2,0,0,5,5,2,4,2,Comptabilité
+25,Féminin,D,3,5,4,2,4,3,2,1,4,4,5,1,2,2,1,1,0,0,0,2,0,2,0,2,3,4,4,2,3,Génie Industriel et Maintenance
+17,Masculin,D,5,4,2,3,2,1,5,0,5,5,5,2,2,1,1,0,0,1,1,2,2,2,0,0,4,4,3,1,1,Informatique et Automatisme Industriel
+16,Masculin,G2,5,0,0,5,5,0,0,1,0,0,2,0,2,1,2,1,5,2,5,3,0,2,2,1,4,1,3,4,4,Banque et Finance
+24,Masculin,D,3,5,3,2,4,2,0,0,4,4,4,1,1,1,3,2,1,0,0,0,2,0,1,1,3,5,4,1,2,Génie Industriel et Maintenance
+21,Féminin,F2,4,4,1,2,4,2,5,4,3,2,2,1,4,0,1,1,1,0,1,2,0,2,2,1,4,4,4,3,3,Génie Logiciel
+23,Féminin,D,4,1,1,3,3,0,2,1,0,0,1,0,1,1,1,0,5,0,5,2,1,2,1,0,4,3,3,5,5,Banque et Finance
+19,Masculin,E,5,5,3,2,4,3,4,0,1,4,1,5,4,4,0,1,2,0,0,2,1,2,1,0,3,5,5,2,3,Réseaux et Télécommunications
+24,Féminin,F2,5,4,1,2,5,1,3,2,0,3,0,4,5,4,2,2,0,0,0,2,0,1,2,0,4,4,3,3,3,Réseaux et Télécommunications
+23,Masculin,G2,4,1,1,5,3,1,0,1,0,0,0,2,1,1,0,2,5,4,4,1,2,1,2,1,5,3,2,5,3,Comptabilité
+20,Féminin,E,5,5,4,4,2,2,1,2,2,1,2,2,1,2,5,5,1,0,1,2,2,0,0,2,5,4,4,2,1,Génie Civil
+24,Masculin,D,5,4,3,3,5,2,2,2,1,4,1,4,4,4,0,1,1,2,1,0,2,1,0,0,4,5,4,1,3,Réseaux et Télécommunications
+24,Masculin,F2,4,5,3,4,2,3,1,1,5,4,5,1,2,0,2,1,1,0,0,1,1,0,2,1,3,5,3,3,3,Génie Industriel et Maintenance
+20,Féminin,C,5,4,4,3,4,2,0,0,0,1,0,0,1,0,4,4,0,0,0,2,0,2,1,2,4,4,5,3,2,Génie Civil
+24,Masculin,E,5,5,4,4,3,2,1,2,2,2,0,2,0,1,4,5,1,0,0,2,2,2,0,1,4,5,5,2,2,Génie Civil
+17,Féminin,G2,4,1,0,5,4,1,0,0,2,2,0,1,2,2,0,1,5,2,4,3,0,0,0,1,4,2,4,4,3,Banque et Finance
+24,Masculin,D,5,2,1,4,4,1,0,1,0,2,1,0,0,2,2,1,5,1,4,3,2,1,1,1,4,2,4,4,3,Banque et Finance
+23,Féminin,G1,2,2,0,4,5,0,2,0,1,1,0,2,0,2,2,2,0,1,3,4,5,4,1,0,5,2,4,5,4,Négociation et Digitalisation de la Relation Client
+25,Masculin,C,4,5,4,3,3,2,4,2,5,5,3,2,1,1,0,2,2,2,2,1,0,1,1,2,3,4,5,2,2,Informatique et Automatisme Industriel
+25,Féminin,F2,4,4,2,2,4,1,5,1,4,4,3,3,0,0,0,1,2,0,0,1,2,0,0,1,5,4,3,3,2,Informatique et Automatisme Industriel
+24,Féminin,A,3,1,1,4,4,0,1,1,2,1,0,1,1,1,0,0,4,4,5,1,2,2,0,1,3,5,1,5,1,Comptabilité
+25,Féminin,G2,3,0,2,4,5,0,1,0,2,2,0,0,1,2,2,0,2,1,3,4,4,4,1,0,5,1,4,3,4,Négociation et Digitalisation de la Relation Client
+18,Masculin,C,4,4,4,3,3,4,0,0,0,2,0,2,2,1,5,5,2,2,2,2,2,1,0,1,5,5,5,1,3,Génie Civil
+24,Féminin,F3,4,4,4,3,3,1,3,2,5,4,3,4,2,2,2,0,2,0,2,0,1,0,2,0,3,4,4,2,2,Informatique et Automatisme Industriel
+22,Féminin,F3,5,3,1,4,5,2,4,2,1,3,1,5,4,5,2,2,1,1,2,2,0,2,2,2,3,5,5,3,1,Réseaux et Télécommunications
+16,Féminin,E,4,4,2,2,2,4,0,0,0,2,1,0,2,1,5,5,0,2,2,1,1,0,1,2,5,5,3,3,2,Génie Civil
+17,Féminin,F2,3,4,1,2,5,3,4,5,3,1,0,2,5,1,0,2,0,2,2,1,0,2,1,0,4,4,5,2,4,Génie Logiciel
+20,Masculin,A,3,0,1,4,4,1,1,1,2,2,2,0,1,0,1,1,0,2,5,4,4,5,2,0,4,1,3,5,3,Négociation et Digitalisation de la Relation Client
+19,Féminin,E,5,5,3,4,3,3,0,0,2,1,1,1,1,2,5,4,0,2,0,1,2,2,2,0,4,4,5,2,1,Génie Civil
+20,Masculin,G2,4,2,2,5,4,1,0,2,1,0,1,1,2,1,1,2,5,4,4,1,2,2,0,2,4,5,3,5,1,Comptabilité
+19,Masculin,A,4,1,2,3,3,1,0,2,2,0,0,0,1,1,0,0,2,0,4,0,2,0,5,4,4,4,2,5,2,Logistique et Transport
+17,Féminin,E,5,4,4,4,3,3,2,0,1,1,2,1,1,2,5,5,0,2,2,1,0,2,2,2,5,4,5,1,3,Génie Civil
+25,Masculin,A,4,2,2,5,3,0,2,1,0,0,1,1,0,0,0,2,1,1,5,2,2,1,4,5,4,4,3,5,2,Logistique et Transport
+22,Féminin,D,2,1,0,4,5,1,1,2,2,1,0,1,1,2,0,0,1,2,5,1,1,2,4,4,4,5,3,5,3,Logistique et Transport
+25,Masculin,E,3,3,2,2,5,1,4,1,2,2,1,4,4,4,0,2,2,1,0,0,1,0,0,0,3,4,5,3,3,Réseaux et Télécommunications
+18,Masculin,C,5,5,4,4,4,1,2,1,5,5,4,1,0,1,2,1,0,2,0,0,1,0,2,0,5,5,3,2,3,Génie Industriel et Maintenance
+21,Masculin,E,5,5,4,4,4,2,4,0,4,4,4,2,0,2,0,0,1,0,1,2,1,0,0,2,4,4,5,1,2,Informatique et Automatisme Industriel
+22,Masculin,G1,4,1,0,4,4,0,1,2,2,2,2,0,1,1,0,2,1,2,4,2,2,0,5,5,4,5,3,3,3,Logistique et Transport
+21,Féminin,F3,3,4,1,4,4,2,5,5,2,1,0,1,5,0,1,2,1,2,0,1,1,2,1,0,5,5,5,1,2,Génie Logiciel
+18,Féminin,F3,3,4,2,2,3,1,1,2,4,3,4,2,0,2,1,1,1,0,0,0,2,0,0,0,3,5,3,3,3,Génie Industriel et Maintenance
+24,Masculin,D,4,5,4,4,2,4,1,0,0,2,0,2,2,1,5,4,1,2,2,1,1,0,1,1,5,4,5,2,3,Génie Civil
+21,Masculin,G1,3,0,2,4,5,0,1,1,1,0,1,0,2,0,2,1,2,0,4,5,4,4,1,1,5,2,5,5,4,Négociation et Digitalisation de la Relation Client
+21,Masculin,E,4,4,2,4,4,1,3,2,5,4,4,4,2,1,2,0,1,1,1,0,0,2,1,2,4,5,3,3,3,Informatique et Automatisme Industriel
+24,Féminin,F2,4,5,4,3,3,3,3,0,5,5,5,4,2,1,0,0,0,1,0,1,1,2,1,2,4,5,4,2,2,Informatique et Automatisme Industriel
+16,Masculin,E,5,5,2,3,5,3,3,0,2,2,2,4,5,4,2,1,1,1,0,0,1,2,2,1,3,5,3,2,1,Réseaux et Télécommunications
+17,Masculin,F3,5,5,4,4,4,3,5,0,4,5,5,2,0,0,1,2,1,0,0,1,0,1,0,2,3,5,4,3,3,Informatique et Automatisme Industriel
+19,Féminin,A,3,1,0,5,4,0,1,1,1,0,1,1,0,0,0,2,3,5,4,1,1,2,2,0,3,4,2,4,1,Comptabilité
+20,Masculin,D,5,5,3,3,4,2,1,1,0,1,0,0,1,0,5,4,2,2,2,1,2,1,2,0,4,4,4,1,1,Génie Civil
+16,Féminin,F3,4,5,2,2,3,1,5,2,5,4,4,4,0,0,1,2,1,2,2,1,0,0,1,2,4,4,4,3,3,Informatique et Automatisme Industriel
+20,Féminin,C,5,2,2,4,5,3,4,4,1,3,0,3,3,1,0,0,0,0,1,2,2,2,1,1,3,5,5,3,3,Génie Logiciel
+22,Masculin,A,4,2,1,5,3,1,2,2,1,1,2,1,1,1,0,0,4,5,5,2,2,1,2,2,4,5,3,4,2,Comptabilité
+25,Féminin,E,4,4,2,3,2,1,5,1,4,5,5,4,1,0,0,1,1,1,1,0,1,2,0,1,4,4,3,3,2,Informatique et Automatisme Industriel
+19,Masculin,F2,5,2,3,2,5,1,5,4,1,2,0,2,5,1,2,2,1,2,1,2,1,2,0,1,4,5,4,3,4,Génie Logiciel
+21,Masculin,F3,5,5,2,3,2,2,2,0,4,5,5,0,0,0,2,2,0,1,2,0,1,2,1,2,4,4,3,3,3,Génie Industriel et Maintenance
+23,Féminin,E,3,4,2,2,4,2,1,0,3,5,5,0,0,2,1,1,1,2,2,0,0,1,0,2,4,5,3,3,3,Génie Industriel et Maintenance
+19,Féminin,G2,4,1,1,5,3,0,0,1,0,0,2,1,0,2,1,2,4,5,4,1,1,0,0,0,5,5,3,3,3,Comptabilité
+20,Masculin,A,2,1,2,5,5,2,0,2,2,1,2,0,2,1,1,1,0,2,3,4,5,5,2,2,4,1,3,3,4,Négociation et Digitalisation de la Relation Client
+24,Féminin,D,5,5,3,2,2,3,5,2,5,5,3,3,0,1,2,0,2,2,2,2,1,1,2,2,5,5,4,1,1,Informatique et Automatisme Industriel
+23,Féminin,C,3,5,1,4,5,3,4,0,2,4,0,4,4,4,1,2,0,0,2,2,0,0,1,0,3,5,3,3,3,Réseaux et Télécommunications
+19,Masculin,A,2,1,1,3,3,0,1,2,1,1,0,0,2,2,0,1,1,1,5,2,0,0,5,5,4,5,1,3,2,Logistique et Transport
+16,Féminin,D,5,4,2,2,4,1,2,0,3,4,4,1,1,2,3,0,2,0,2,1,1,0,0,0,3,5,4,1,1,Génie Industriel et Maintenance
+21,Masculin,F3,5,5,2,4,3,2,4,1,5,4,5,2,1,0,0,0,2,2,1,0,0,0,0,1,5,4,5,1,2,Informatique et Automatisme Industriel
+21,Féminin,D,5,5,2,4,4,4,1,0,0,2,1,1,0,2,5,5,1,1,1,0,0,0,2,2,4,5,5,2,3,Génie Civil
+19,Féminin,D,5,4,4,2,4,4,1,1,0,1,0,0,1,1,4,5,0,2,2,1,0,2,2,0,5,5,5,3,3,Génie Civil
+25,Féminin,G1,4,2,2,5,5,2,1,2,0,2,2,2,2,2,2,1,5,4,4,0,1,1,1,1,5,4,2,5,2,Comptabilité
+25,Masculin,A,3,3,1,3,4,2,2,2,2,1,2,2,2,0,2,0,2,2,3,0,2,2,4,4,4,4,2,4,2,Logistique et Transport
+19,Féminin,A,3,1,0,4,4,2,1,0,0,0,2,2,0,0,2,0,1,0,5,0,0,0,5,4,4,5,2,4,2,Logistique et Transport
+18,Masculin,D,5,5,4,2,4,3,4,2,4,4,4,4,1,0,1,0,0,0,0,2,0,0,2,1,3,5,5,1,1,Informatique et Automatisme Industriel
+19,Féminin,A,4,1,2,5,4,2,0,2,2,0,0,1,1,0,0,1,0,2,4,0,1,0,5,5,4,4,2,3,3,Logistique et Transport
+23,Masculin,A,4,0,1,5,4,2,0,1,1,2,2,2,2,2,1,2,5,1,4,4,0,2,2,2,5,1,3,5,3,Banque et Finance
+19,Féminin,F2,5,2,2,4,4,1,5,3,2,3,0,3,4,1,0,1,2,1,2,1,2,2,2,1,5,4,5,3,4,Génie Logiciel
+22,Féminin,G1,2,2,0,5,5,1,0,1,0,2,2,0,2,1,1,1,0,1,4,5,4,4,1,2,5,1,4,4,4,Négociation et Digitalisation de la Relation Client
+23,Masculin,F2,4,5,4,4,3,2,5,0,5,4,5,2,1,0,0,2,0,0,2,0,2,1,0,0,5,4,5,3,1,Informatique et Automatisme Industriel
+23,Masculin,G1,3,2,1,4,5,2,0,1,2,0,2,0,2,2,1,2,2,1,4,5,5,5,1,0,5,3,4,5,4,Négociation et Digitalisation de la Relation Client
+16,Masculin,C,4,3,2,2,3,3,5,3,3,2,1,3,4,0,1,0,0,2,2,2,1,2,2,1,5,5,5,1,2,Génie Logiciel
+18,Masculin,F2,5,5,4,2,4,2,0,2,5,4,5,1,0,1,2,2,1,1,2,0,0,0,2,0,4,4,4,2,3,Génie Industriel et Maintenance
+22,Masculin,D,5,4,2,4,4,2,0,0,3,4,4,1,0,1,2,0,1,0,0,1,2,1,1,0,3,4,5,2,2,Génie Industriel et Maintenance
+23,Masculin,G1,4,1,0,5,5,1,1,2,0,1,2,2,2,1,2,1,3,5,4,1,0,1,1,2,3,3,1,5,3,Comptabilité
+24,Féminin,E,5,4,2,3,3,2,4,1,4,5,3,2,2,0,1,1,1,2,0,2,1,1,1,0,4,5,5,1,1,Informatique et Automatisme Industriel
+23,Masculin,A,2,0,0,5,5,0,0,2,2,1,0,0,0,2,1,2,0,2,5,4,4,5,2,0,4,2,5,5,3,Négociation et Digitalisation de la Relation Client
+18,Masculin,G2,4,2,1,3,5,0,0,2,0,0,0,2,2,2,1,0,5,0,4,2,2,2,0,2,4,1,3,3,3,Banque et Finance
+21,Féminin,D,4,4,2,3,3,3,1,0,2,2,0,0,1,1,4,5,2,1,2,0,1,1,2,1,4,4,4,2,3,Génie Civil
+25,Féminin,D,3,2,2,3,3,1,0,1,2,2,0,0,0,0,2,0,1,0,3,2,0,0,4,5,4,5,2,5,4,Logistique et Transport
+22,Féminin,C,4,5,4,3,2,3,5,2,4,5,5,4,2,2,2,0,1,2,2,0,1,1,2,2,5,5,3,3,3,Informatique et Automatisme Industriel
+19,Féminin,G2,1,1,0,5,5,0,0,2,2,2,0,0,1,1,0,2,2,2,4,5,4,5,2,0,4,1,5,3,3,Négociation et Digitalisation de la Relation Client
+17,Masculin,G1,4,3,2,4,5,0,0,1,0,2,0,2,0,2,1,2,1,1,3,1,2,1,5,4,4,5,2,4,3,Logistique et Transport
+18,Masculin,D,5,4,2,2,4,3,3,2,5,4,4,4,0,1,0,0,2,2,1,1,1,0,2,2,3,4,4,3,1,Informatique et Automatisme Industriel
+20,Masculin,F3,4,4,1,4,5,1,5,3,1,2,1,3,3,1,0,0,1,1,0,1,0,1,2,1,3,5,4,2,2,Génie Logiciel
+17,Féminin,F2,4,4,2,4,3,2,3,1,5,5,3,4,1,2,2,1,1,0,1,2,0,1,2,0,3,4,5,3,1,Informatique et Automatisme Industriel
+25,Féminin,A,3,1,1,4,5,2,2,0,0,1,0,2,0,0,0,1,0,0,4,4,4,5,2,0,5,3,5,3,3,Négociation et Digitalisation de la Relation Client
+17,Féminin,E,4,5,2,3,2,2,2,0,2,2,0,1,0,2,4,4,0,1,2,0,0,0,1,0,4,5,4,2,3,Génie Civil
+18,Masculin,E,4,5,2,4,3,3,2,0,2,1,2,0,1,2,4,4,2,1,2,0,1,0,1,1,5,4,5,3,1,Génie Civil
+21,Féminin,A,4,2,2,4,3,0,0,0,1,1,0,1,2,0,2,2,5,0,5,2,1,0,0,2,4,1,3,5,5,Banque et Finance
+20,Féminin,C,5,5,3,3,4,3,0,2,5,5,5,0,2,1,3,2,1,2,2,1,0,0,0,2,3,4,3,3,1,Génie Industriel et Maintenance
+21,Féminin,D,4,5,2,4,2,2,1,0,0,1,1,1,0,1,5,4,1,0,1,1,1,2,1,0,5,5,3,1,2,Génie Civil
+25,Féminin,C,5,4,4,4,4,1,5,1,5,4,3,3,1,0,0,1,2,2,0,2,0,1,1,0,4,5,4,3,3,Informatique et Automatisme Industriel
+22,Masculin,F3,4,5,4,3,4,3,4,2,4,5,4,2,1,2,0,2,2,2,2,2,2,0,0,1,3,4,3,1,1,Informatique et Automatisme Industriel
+20,Féminin,F3,5,4,2,3,5,3,5,3,3,1,2,3,5,2,0,1,1,0,1,1,1,1,1,2,3,5,5,2,4,Génie Logiciel
+19,Masculin,A,3,2,2,4,3,2,2,0,1,2,2,0,1,1,1,2,3,4,4,1,1,0,0,0,5,5,1,5,1,Comptabilité
+25,Masculin,F3,4,5,3,4,3,2,5,1,5,4,5,3,1,0,2,0,0,2,1,1,2,0,2,1,4,4,4,1,3,Informatique et Automatisme Industriel
+16,Masculin,F2,5,4,4,4,2,1,5,2,5,4,5,4,1,1,1,0,0,1,1,2,2,2,1,2,5,5,5,2,1,Informatique et Automatisme Industriel
+18,Féminin,F2,5,4,2,2,4,3,4,0,2,4,0,5,5,5,2,2,1,2,0,2,0,1,1,0,4,5,4,1,1,Réseaux et Télécommunications
+25,Féminin,G2,4,0,1,4,3,0,2,0,1,1,2,0,1,1,0,0,5,2,5,4,2,2,2,1,5,2,4,4,5,Banque et Finance
+20,Féminin,D,5,3,1,2,3,1,5,3,3,3,1,1,5,0,2,2,2,1,2,0,1,1,2,1,5,4,5,3,3,Génie Logiciel
+17,Féminin,C,4,5,3,4,4,3,3,1,4,4,5,3,2,1,2,0,2,2,0,2,0,0,1,2,5,5,5,2,2,Informatique et Automatisme Industriel
+16,Féminin,F2,5,5,3,2,4,1,4,1,0,3,2,5,4,4,2,2,2,2,2,2,2,0,0,2,3,4,3,2,3,Réseaux et Télécommunications
+20,Masculin,E,5,4,4,2,3,1,0,2,4,3,4,0,0,1,3,1,2,1,0,2,1,1,0,0,4,5,4,2,3,Génie Industriel et Maintenance
+18,Féminin,F3,4,2,1,3,5,3,4,3,3,1,2,2,3,1,0,0,1,1,0,1,2,2,1,2,5,4,5,3,2,Génie Logiciel
+23,Féminin,G1,4,1,1,4,3,2,0,1,0,2,2,2,2,0,1,1,5,4,5,2,2,0,2,2,4,3,2,5,3,Comptabilité
+19,Féminin,G2,3,0,1,4,5,2,1,0,2,1,1,0,1,2,1,2,4,5,4,2,0,2,1,1,5,5,2,3,1,Comptabilité
+22,Féminin,A,4,1,0,5,4,0,1,0,1,1,1,2,0,1,1,0,4,4,4,1,0,2,1,2,4,3,1,3,1,Comptabilité
+20,Masculin,D,4,5,3,3,5,2,2,0,2,4,0,5,4,5,1,0,0,0,2,0,0,1,0,2,5,5,3,1,3,Réseaux et Télécommunications
+25,Féminin,D,4,5,4,3,4,3,2,1,1,1,1,1,2,2,5,5,0,0,1,0,1,2,1,1,4,4,3,2,3,Génie Civil
+19,Masculin,A,4,2,1,3,3,0,0,2,1,1,1,1,2,2,2,1,4,1,5,4,2,1,0,2,5,1,5,5,3,Banque et Finance
+24,Masculin,G2,1,0,0,5,4,0,0,0,1,1,0,2,2,2,1,1,0,2,5,4,5,4,0,1,4,1,4,3,3,Négociation et Digitalisation de la Relation Client
+17,Féminin,F3,5,3,3,3,3,1,5,5,3,2,0,1,5,2,2,0,0,0,2,2,0,2,0,0,3,5,5,3,3,Génie Logiciel
+25,Masculin,C,5,4,4,3,3,3,2,2,0,2,1,1,0,0,5,5,1,1,1,0,0,1,2,1,5,5,5,3,3,Génie Civil
+21,Féminin,E,5,4,2,3,2,2,0,2,3,3,4,1,2,2,3,2,2,2,1,0,1,2,0,2,5,4,4,3,1,Génie Industriel et Maintenance
+21,Masculin,G2,4,1,2,4,3,0,2,1,0,2,2,0,0,2,0,2,0,0,3,2,0,2,5,5,4,5,2,4,2,Logistique et Transport
+21,Féminin,E,4,5,4,3,2,4,2,1,0,2,1,0,2,1,4,5,1,0,0,2,0,2,1,1,5,5,4,1,2,Génie Civil
+22,Masculin,G2,4,3,0,4,5,1,0,0,2,1,2,2,1,0,2,0,0,2,4,0,2,1,5,5,5,3,1,4,4,Logistique et Transport
+19,Féminin,D,3,5,3,3,4,3,3,0,0,2,1,5,5,5,1,2,2,0,1,2,2,1,1,1,3,5,3,2,2,Réseaux et Télécommunications
+22,Masculin,G1,3,1,2,4,5,0,0,1,1,0,0,0,2,1,1,1,2,1,3,5,5,5,0,0,5,3,4,5,3,Négociation et Digitalisation de la Relation Client
+17,Féminin,D,4,5,3,3,2,2,1,1,0,1,1,2,2,0,5,5,0,2,1,0,2,0,2,0,5,4,3,1,3,Génie Civil
+17,Masculin,C,5,4,3,4,4,2,2,0,0,2,2,1,2,1,4,5,1,2,2,0,1,0,1,2,5,5,5,2,3,Génie Civil
+25,Masculin,C,3,4,3,4,5,1,5,3,2,2,0,1,3,2,0,2,1,0,2,2,2,0,1,0,5,5,5,2,3,Génie Logiciel
+24,Masculin,C,5,4,3,2,2,2,2,2,0,1,0,1,0,0,5,5,0,2,2,1,0,2,2,1,5,4,4,1,2,Génie Civil
+23,Féminin,C,3,4,2,2,3,3,2,2,3,3,5,1,2,2,1,2,0,1,1,2,2,1,1,2,3,4,4,1,3,Génie Industriel et Maintenance
+18,Masculin,G2,3,0,0,5,3,1,2,0,2,2,0,1,0,0,0,1,3,4,4,2,1,2,1,1,3,4,1,5,1,Comptabilité
+18,Masculin,G2,3,1,1,4,5,0,0,2,0,2,0,0,0,2,1,1,1,0,3,4,4,5,0,2,4,1,5,4,4,Négociation et Digitalisation de la Relation Client
+17,Masculin,D,4,4,3,4,4,3,2,0,1,2,1,4,5,4,0,1,2,1,1,2,2,2,1,2,4,5,4,3,3,Réseaux et Télécommunications
+23,Féminin,F2,5,4,2,3,4,1,4,5,2,1,1,1,4,2,1,2,1,1,2,2,0,1,0,0,5,5,4,2,2,Génie Logiciel
+23,Masculin,D,5,4,4,3,4,3,3,0,5,5,4,3,1,1,0,1,1,2,0,2,2,0,1,2,4,4,5,3,1,Informatique et Automatisme Industriel
+17,Féminin,D,5,5,4,2,4,3,0,0,2,2,1,2,2,2,5,4,1,2,1,0,2,1,0,0,4,5,4,1,2,Génie Civil
+24,Féminin,F2,4,4,4,4,4,1,4,1,4,5,5,4,2,0,1,0,2,2,2,0,1,0,0,1,3,4,4,3,1,Informatique et Automatisme Industriel
+22,Masculin,G2,4,2,0,4,5,2,0,2,0,0,2,0,0,0,2,0,5,4,5,0,0,1,0,2,3,5,1,5,1,Comptabilité
+18,Masculin,A,2,1,1,3,3,2,2,1,1,2,0,1,1,0,0,2,0,1,4,1,1,0,4,5,4,4,2,5,3,Logistique et Transport
+24,Masculin,G1,2,1,2,5,4,1,0,0,2,1,0,0,1,0,1,2,1,0,5,5,4,5,0,2,4,3,4,5,4,Négociation et Digitalisation de la Relation Client
+18,Masculin,D,2,3,2,4,5,2,0,0,1,1,0,0,0,0,0,0,0,2,5,1,0,1,5,5,4,5,1,5,2,Logistique et Transport
+16,Féminin,G2,3,2,2,5,3,1,1,0,0,1,2,1,1,0,2,0,3,4,5,1,0,0,1,2,5,3,2,3,2,Comptabilité
+24,Masculin,F2,5,4,3,2,5,3,3,1,0,3,2,5,5,5,0,0,1,2,0,1,1,1,0,2,3,5,5,3,3,Réseaux et Télécommunications
+16,Masculin,A,3,1,0,5,3,1,0,0,1,2,2,1,0,2,2,2,4,4,5,2,0,2,2,2,4,3,1,4,3,Comptabilité
+25,Féminin,G2,4,2,2,3,4,1,1,2,2,0,1,0,1,1,2,0,5,1,4,2,0,2,2,2,5,3,4,3,4,Banque et Finance
+17,Masculin,F2,4,5,3,3,4,2,4,1,2,3,1,5,4,4,1,2,0,2,1,2,0,2,2,1,4,5,3,1,3,Réseaux et Télécommunications
+23,Masculin,G1,1,1,1,4,5,1,1,0,1,1,0,1,0,2,0,0,1,2,4,4,4,4,1,2,5,1,4,3,5,Négociation et Digitalisation de la Relation Client
+18,Féminin,G2,4,2,1,5,4,0,2,2,1,2,1,1,0,1,2,1,5,0,5,3,1,2,0,0,4,2,3,4,5,Banque et Finance
+19,Masculin,D,4,4,3,3,3,4,1,0,2,1,1,1,1,1,4,5,2,2,1,2,2,2,0,1,5,4,3,1,3,Génie Civil
+23,Féminin,D,3,5,2,4,3,1,2,1,5,4,4,2,1,1,3,2,0,1,1,1,2,2,0,2,4,5,5,1,3,Génie Industriel et Maintenance
+16,Masculin,G2,5,0,1,3,5,1,2,1,2,2,0,0,0,0,0,2,5,0,4,4,2,2,0,0,5,2,4,5,5,Banque et Finance
+24,Féminin,F2,3,2,2,2,5,2,4,3,3,2,1,3,4,1,2,2,0,1,2,0,1,0,2,1,3,4,5,2,2,Génie Logiciel
+18,Féminin,A,4,2,1,3,4,0,2,0,0,0,0,1,0,1,2,1,4,0,5,3,2,2,0,2,5,3,5,4,5,Banque et Finance
+18,Masculin,A,5,2,2,4,3,1,1,0,0,0,2,0,0,2,2,2,3,5,4,2,1,1,0,1,3,4,2,3,1,Comptabilité
+18,Masculin,E,4,5,4,3,3,3,5,1,4,5,3,2,0,2,0,0,0,1,1,0,2,1,2,0,3,4,3,1,2,Informatique et Automatisme Industriel
+17,Masculin,A,3,0,1,4,4,0,2,0,1,2,2,2,2,2,2,2,5,5,5,0,2,2,2,2,3,4,2,3,3,Comptabilité
+23,Masculin,E,4,5,2,3,4,3,2,0,1,3,0,5,4,4,2,0,1,2,2,1,0,0,2,2,4,4,3,2,2,Réseaux et Télécommunications
+16,Masculin,D,5,5,2,2,3,2,3,1,5,4,5,2,2,2,1,1,0,0,1,1,2,1,0,1,4,5,3,2,3,Informatique et Automatisme Industriel
+18,Féminin,G2,2,2,0,5,4,1,0,0,0,0,2,2,1,2,1,1,1,2,4,5,5,5,0,2,5,1,5,4,5,Négociation et Digitalisation de la Relation Client
+23,Masculin,D,5,2,0,3,5,0,0,0,1,1,2,2,0,1,2,0,4,2,4,2,1,1,0,0,4,2,3,5,5,Banque et Finance
+23,Féminin,C,4,3,2,3,5,2,3,0,2,2,0,5,4,4,1,0,0,2,2,1,2,2,2,0,5,4,5,3,1,Réseaux et Télécommunications
+24,Masculin,A,5,2,1,3,3,0,1,0,1,2,1,0,1,0,0,1,4,0,4,4,1,0,2,0,5,1,5,3,4,Banque et Finance
+22,Féminin,A,5,0,0,4,5,0,2,2,2,0,1,2,1,1,0,0,3,4,4,0,0,1,0,2,3,4,3,4,3,Comptabilité
+17,Féminin,E,5,3,1,4,4,2,4,0,1,4,1,4,5,5,0,2,1,2,0,0,0,0,0,2,5,4,4,2,1,Réseaux et Télécommunications
+20,Féminin,F3,5,3,1,2,4,2,2,1,0,3,1,5,4,5,1,2,0,0,0,1,1,2,1,0,5,4,4,3,3,Réseaux et Télécommunications
+18,Masculin,A,4,0,0,5,5,1,1,1,2,0,0,0,2,2,2,0,4,0,5,3,0,0,0,0,4,3,5,3,4,Banque et Finance
+22,Féminin,E,5,5,4,3,4,2,3,1,5,4,4,4,2,1,1,1,2,1,2,1,2,0,2,0,5,4,4,3,1,Informatique et Automatisme Industriel
+16,Masculin,G2,4,1,0,4,3,0,1,0,0,0,1,1,2,2,2,1,5,4,4,0,1,1,0,0,5,3,1,5,1,Comptabilité
+24,Féminin,G1,2,1,1,4,4,0,2,0,0,2,1,1,2,0,2,1,0,2,4,4,4,4,0,1,5,1,3,5,3,Négociation et Digitalisation de la Relation Client
+20,Masculin,F2,5,2,2,3,4,1,4,4,2,1,2,1,5,2,2,1,1,2,2,2,0,1,2,2,3,5,5,3,2,Génie Logiciel
+22,Masculin,A,5,1,1,5,5,1,1,0,1,0,2,0,1,1,2,1,5,1,4,2,0,2,1,1,5,1,5,3,5,Banque et Finance
+22,Féminin,E,4,5,4,2,4,1,5,2,4,4,5,2,1,2,0,1,2,1,2,0,1,1,1,1,5,4,4,1,3,Informatique et Automatisme Industriel
+24,Masculin,G2,4,0,1,5,4,1,2,2,0,0,2,0,2,2,0,2,4,4,4,0,0,2,0,2,3,3,1,3,1,Comptabilité
+22,Masculin,C,4,4,4,4,3,3,2,2,2,2,0,2,2,1,5,4,1,1,1,1,0,1,1,2,4,5,3,3,2,Génie Civil
+18,Féminin,F2,5,3,3,4,5,2,3,1,2,2,2,4,4,5,2,1,0,2,2,1,1,2,1,1,3,4,4,3,2,Réseaux et Télécommunications
+25,Masculin,G1,3,1,0,5,4,0,0,2,2,2,0,2,2,0,1,0,1,0,5,4,5,4,2,1,5,3,4,3,5,Négociation et Digitalisation de la Relation Client
+21,Féminin,F3,5,4,3,4,4,2,2,0,0,2,0,5,5,5,1,2,0,1,2,1,2,0,1,2,4,5,5,1,2,Réseaux et Télécommunications
+18,Masculin,G2,3,1,2,4,4,0,0,2,0,1,0,0,1,1,2,2,2,0,5,1,1,0,5,4,5,5,2,3,3,Logistique et Transport
+22,Féminin,A,2,2,2,4,3,0,0,0,0,2,2,0,0,0,2,2,0,0,5,2,2,2,4,5,4,4,3,5,4,Logistique et Transport
+20,Masculin,C,3,4,2,4,3,1,4,3,1,3,0,2,5,2,2,0,0,2,0,1,1,0,2,0,3,4,5,1,4,Génie Logiciel
+21,Féminin,F2,4,4,4,4,2,2,3,2,4,5,5,4,0,2,0,0,2,2,0,2,2,1,2,0,3,5,5,3,2,Informatique et Automatisme Industriel
+24,Masculin,D,4,5,3,3,4,3,3,0,5,5,4,3,0,1,1,2,2,0,1,0,1,2,1,2,3,5,3,1,1,Informatique et Automatisme Industriel
+16,Féminin,G1,4,2,1,3,4,2,0,0,2,0,1,2,2,1,1,0,0,0,4,1,0,2,5,5,4,5,1,4,3,Logistique et Transport
+19,Féminin,F2,3,5,2,4,4,3,0,2,4,4,4,1,2,2,2,2,0,1,1,2,1,0,1,0,5,4,5,1,3,Génie Industriel et Maintenance
+21,Masculin,C,5,5,2,3,3,3,2,0,4,3,4,1,1,1,2,2,0,2,2,2,2,0,0,1,3,5,4,1,2,Génie Industriel et Maintenance
+21,Féminin,D,4,3,3,4,3,2,5,3,2,2,1,3,5,2,1,2,0,1,1,1,1,1,0,2,3,4,4,3,3,Génie Logiciel
+20,Féminin,G2,4,0,1,4,4,0,1,2,1,0,0,0,1,1,1,2,5,5,5,0,1,0,1,2,4,5,1,4,2,Comptabilité
+23,Masculin,F2,5,2,3,2,5,2,4,3,2,1,2,3,3,2,1,1,0,0,1,1,0,0,0,2,3,4,5,1,4,Génie Logiciel
+19,Féminin,G2,3,2,2,4,4,1,0,0,2,0,0,2,1,2,2,1,5,4,5,1,1,0,0,0,4,5,1,4,3,Comptabilité
+18,Masculin,C,3,5,3,3,5,3,4,0,1,4,0,4,5,5,1,0,2,0,1,0,1,0,1,0,5,4,4,2,3,Réseaux et Télécommunications
+18,Masculin,A,2,1,0,3,3,1,2,1,2,2,0,2,1,2,0,1,2,1,5,1,1,1,4,4,4,5,2,4,4,Logistique et Transport
+21,Masculin,G2,3,3,1,3,4,0,1,2,0,1,1,0,0,1,1,0,0,1,3,0,2,0,4,5,4,5,1,5,3,Logistique et Transport
+23,Masculin,E,3,4,3,2,4,3,4,1,0,4,1,4,4,4,0,1,1,2,0,0,0,1,0,1,5,5,3,1,3,Réseaux et Télécommunications
+21,Féminin,G2,4,2,2,4,5,2,2,0,0,1,0,2,0,1,2,0,0,0,3,0,0,0,4,5,4,3,3,4,4,Logistique et Transport
+18,Masculin,F3,4,4,2,4,3,3,4,3,1,3,2,2,4,0,0,2,1,2,2,2,0,0,1,0,3,4,5,1,3,Génie Logiciel
+22,Féminin,F2,3,3,3,2,3,1,5,4,1,1,1,2,3,1,1,1,1,2,2,2,0,1,2,1,5,4,4,3,2,Génie Logiciel
+18,Féminin,G1,5,2,2,5,3,2,0,2,1,0,1,2,1,1,0,0,3,5,4,2,1,1,0,1,4,4,1,5,2,Comptabilité
+17,Féminin,A,5,2,2,3,4,0,2,2,1,0,0,2,1,1,0,0,4,2,5,3,2,1,0,2,4,1,5,5,5,Banque et Finance
+17,Féminin,D,4,5,2,2,2,2,2,0,0,2,2,2,0,0,4,4,2,1,1,0,2,0,1,2,4,4,4,1,2,Génie Civil
+22,Masculin,C,5,3,2,3,5,3,2,2,1,3,1,5,5,4,0,1,0,1,1,1,0,1,1,0,4,4,4,1,3,Réseaux et Télécommunications
+23,Féminin,D,4,4,3,4,4,3,4,5,2,2,2,1,3,0,1,0,1,2,2,1,1,2,2,1,5,4,4,3,4,Génie Logiciel
+21,Masculin,C,5,4,1,4,5,1,4,0,1,4,2,4,4,5,2,2,1,1,2,1,0,1,2,1,5,5,5,2,2,Réseaux et Télécommunications
+24,Féminin,A,4,1,1,3,4,1,2,0,2,0,2,0,1,0,2,2,2,1,5,1,0,2,5,4,5,3,1,3,2,Logistique et Transport
+25,Masculin,A,3,0,1,4,5,2,2,0,1,2,1,0,1,1,1,0,5,5,4,0,0,2,2,1,5,5,3,3,3,Comptabilité
+22,Féminin,D,5,2,2,5,5,0,2,2,1,2,2,2,1,1,2,1,5,2,4,3,1,2,1,1,4,1,3,5,3,Banque et Finance
+23,Masculin,D,4,4,2,3,3,1,1,1,5,3,4,1,0,1,2,2,2,2,0,0,2,1,0,2,3,5,5,1,2,Génie Industriel et Maintenance
+18,Masculin,D,3,5,3,3,4,3,0,1,3,3,5,1,0,2,2,2,2,0,0,1,0,2,0,0,3,5,3,2,1,Génie Industriel et Maintenance
+16,Masculin,F3,5,5,4,3,2,3,2,1,3,3,4,0,1,1,2,2,2,0,2,2,1,2,2,2,3,5,5,2,2,Génie Industriel et Maintenance
+23,Féminin,E,4,5,2,4,2,2,0,0,1,1,2,2,0,2,4,4,0,0,1,0,0,1,2,2,5,5,5,3,2,Génie Civil
+19,Féminin,D,4,1,0,4,3,2,2,2,1,2,2,0,1,0,1,2,0,2,3,1,0,1,4,5,4,5,3,5,2,Logistique et Transport
+20,Féminin,A,3,2,1,5,5,0,2,1,2,2,0,0,0,1,1,2,0,0,5,4,4,5,2,2,5,2,5,3,4,Négociation et Digitalisation de la Relation Client
+20,Masculin,D,4,5,2,4,5,1,3,0,1,3,2,5,5,5,0,0,2,1,2,0,1,1,2,2,5,5,4,3,1,Réseaux et Télécommunications
+22,Masculin,F3,5,3,3,4,4,3,3,1,0,4,2,5,5,4,1,0,2,1,2,1,1,2,2,1,3,5,4,2,3,Réseaux et Télécommunications
+18,Féminin,F3,4,4,2,2,5,2,4,4,3,1,2,2,4,0,0,1,2,1,1,1,2,2,1,0,5,5,5,2,2,Génie Logiciel
+25,Féminin,G2,4,2,0,4,3,1,0,0,0,2,2,1,2,1,1,0,3,4,5,2,0,0,0,2,3,5,2,3,1,Comptabilité
+24,Masculin,G2,5,1,0,3,5,0,2,0,1,2,0,1,0,0,2,0,5,1,4,2,0,1,2,0,5,1,3,4,4,Banque et Finance
+25,Féminin,E,4,5,4,2,4,3,0,0,1,2,1,1,2,0,4,5,1,0,1,2,0,0,1,2,5,5,5,2,2,Génie Civil
+24,Féminin,E,4,4,2,2,4,1,2,2,0,2,2,4,5,5,0,0,0,0,1,1,1,2,1,0,4,5,3,3,2,Réseaux et Télécommunications
+19,Masculin,G2,1,2,2,5,4,0,1,1,2,0,0,2,2,2,0,1,0,0,3,5,5,5,0,1,4,3,3,4,4,Négociation et Digitalisation de la Relation Client
+22,Masculin,D,4,1,0,3,3,0,1,2,0,0,1,2,1,2,2,2,5,0,4,4,0,0,1,2,5,2,5,4,5,Banque et Finance
+25,Féminin,G2,2,3,0,5,4,0,1,2,2,2,0,2,2,1,0,2,2,1,5,1,2,1,5,4,4,3,1,4,3,Logistique et Transport
+22,Féminin,G2,1,0,1,4,4,1,1,2,0,1,0,1,0,0,1,0,0,0,3,4,4,5,2,1,4,1,3,3,4,Négociation et Digitalisation de la Relation Client
+20,Féminin,D,4,0,0,3,3,0,0,2,1,1,2,2,2,2,1,2,4,1,5,3,0,0,2,1,4,2,3,3,3,Banque et Finance
+20,Féminin,G2,3,0,0,5,5,2,0,1,1,1,0,2,1,1,0,0,5,4,4,2,1,0,1,1,5,4,1,4,3,Comptabilité
+22,Masculin,D,5,3,2,4,5,1,5,3,3,1,1,1,4,0,0,1,1,1,0,0,0,2,0,1,4,5,4,2,3,Génie Logiciel
+19,Féminin,F2,5,3,2,2,4,3,3,1,1,2,1,4,4,5,0,0,2,2,2,2,1,1,1,2,4,4,4,1,1,Réseaux et Télécommunications
+23,Masculin,F3,4,4,2,4,3,1,5,1,5,4,3,4,0,1,0,0,1,1,0,2,2,2,2,1,4,5,4,3,3,Informatique et Automatisme Industriel
+19,Masculin,D,5,5,3,2,3,4,0,1,0,1,1,2,1,2,5,4,0,2,1,0,1,1,0,1,4,5,5,2,3,Génie Civil
+20,Féminin,F2,5,3,1,2,5,3,3,1,0,2,2,4,4,5,2,0,2,1,1,1,0,2,0,0,3,4,5,2,3,Réseaux et Télécommunications
+20,Féminin,E,4,5,2,3,2,2,5,1,4,5,4,4,1,0,2,2,0,0,0,1,0,0,2,1,5,4,4,1,3,Informatique et Automatisme Industriel
+20,Féminin,E,3,5,2,3,4,2,4,1,0,4,0,4,5,4,0,2,0,1,2,2,2,1,1,2,3,4,5,1,3,Réseaux et Télécommunications
+23,Féminin,D,4,5,2,2,2,1,4,2,4,4,5,3,1,0,1,1,2,2,0,0,2,0,2,1,4,4,4,2,3,Informatique et Automatisme Industriel
+25,Féminin,E,4,5,3,2,3,3,1,1,5,3,5,1,0,0,2,2,1,2,0,0,2,0,2,1,5,4,4,2,3,Génie Industriel et Maintenance
+23,Masculin,F3,4,5,2,4,4,2,5,2,4,5,4,3,2,1,2,0,0,2,1,0,2,1,0,2,5,5,5,3,3,Informatique et Automatisme Industriel
+18,Masculin,F3,3,3,1,2,3,1,5,4,3,2,2,2,4,0,2,0,1,1,0,2,1,1,0,1,4,5,5,2,3,Génie Logiciel
+19,Masculin,G1,2,1,0,4,4,2,0,2,1,1,0,0,0,0,2,2,2,2,5,4,4,5,2,1,5,1,4,3,3,Négociation et Digitalisation de la Relation Client
+17,Masculin,G1,3,0,1,5,3,0,1,0,2,0,0,2,2,1,1,1,3,5,5,2,2,2,0,0,3,3,1,3,3,Comptabilité
+21,Masculin,D,3,4,2,2,3,2,5,3,2,3,0,2,5,2,2,2,2,2,0,2,2,2,1,0,3,5,5,2,3,Génie Logiciel
+18,Masculin,A,4,2,0,5,4,1,0,1,2,2,2,2,0,2,2,2,4,0,5,3,0,1,0,2,5,1,4,5,3,Banque et Finance
+23,Masculin,D,5,4,2,2,2,4,0,0,2,1,0,2,1,0,4,4,2,2,1,1,2,1,0,1,4,4,5,1,3,Génie Civil
+23,Masculin,D,3,4,2,4,5,1,3,2,1,3,2,5,4,4,0,0,1,1,2,2,1,0,2,2,4,5,3,2,3,Réseaux et Télécommunications
+16,Masculin,E,4,4,1,4,5,1,4,2,2,2,1,5,5,5,2,2,0,1,2,2,0,1,2,1,5,4,3,1,1,Réseaux et Télécommunications
+16,Féminin,A,5,2,0,5,3,0,1,0,1,1,2,2,0,2,2,2,4,4,4,1,0,1,1,0,3,5,3,5,2,Comptabilité
+18,Masculin,C,4,4,3,3,5,2,4,0,2,4,1,4,4,4,1,0,1,2,0,0,2,2,1,1,3,5,5,2,3,Réseaux et Télécommunications
+25,Féminin,E,4,4,4,3,3,4,1,2,0,2,2,1,0,0,5,5,1,0,0,1,2,0,1,2,5,5,5,2,3,Génie Civil
+24,Féminin,E,4,4,3,4,4,3,4,1,1,4,0,5,4,4,2,2,0,1,0,1,2,0,1,1,3,5,3,3,3,Réseaux et Télécommunications
+24,Féminin,G2,3,1,1,4,3,1,0,1,2,0,1,1,2,0,1,1,3,5,4,2,2,0,2,1,3,4,1,3,2,Comptabilité
+19,Féminin,D,5,3,3,4,5,3,4,1,0,3,2,4,5,5,1,1,0,2,2,1,1,1,2,0,5,4,3,2,2,Réseaux et Télécommunications
+18,Féminin,G2,4,0,1,3,4,1,2,2,2,0,0,2,0,0,2,1,5,0,4,4,2,1,0,2,4,1,4,3,5,Banque et Finance
+23,Féminin,E,5,5,3,2,2,2,5,0,4,5,3,3,2,1,2,0,0,0,0,2,0,1,2,2,3,4,5,2,2,Informatique et Automatisme Industriel
+23,Masculin,C,5,5,4,3,2,1,1,0,3,4,5,1,1,1,2,2,1,2,2,1,0,2,0,1,4,5,5,3,2,Génie Industriel et Maintenance
+19,Masculin,F2,5,4,3,3,3,3,4,3,1,1,2,2,5,1,2,2,0,1,2,1,1,2,1,2,5,4,4,2,2,Génie Logiciel
+16,Féminin,F2,5,4,1,2,4,1,3,1,2,3,1,4,5,4,2,0,1,2,2,0,1,0,1,0,3,5,4,1,3,Réseaux et Télécommunications
+21,Féminin,G2,4,1,0,3,5,1,2,1,0,0,0,1,0,0,0,1,2,0,4,2,2,1,5,5,5,4,3,4,2,Logistique et Transport
+19,Féminin,D,3,2,0,3,4,1,0,1,2,2,0,2,0,2,0,1,1,0,4,0,0,2,5,5,5,3,2,3,3,Logistique et Transport
+25,Masculin,F3,4,3,1,2,5,3,4,3,2,1,0,3,5,1,0,2,0,0,1,0,1,2,2,2,5,5,5,3,4,Génie Logiciel
+23,Féminin,A,5,1,0,5,3,0,1,0,2,1,2,2,1,2,2,2,5,2,4,2,2,2,1,2,4,3,4,4,5,Banque et Finance
+20,Masculin,C,4,2,3,4,3,2,4,5,2,1,0,2,3,1,1,1,1,0,0,2,1,2,2,0,3,4,4,3,3,Génie Logiciel
+25,Féminin,D,2,2,2,3,3,2,0,2,1,0,0,0,0,0,0,1,2,0,3,1,0,2,5,4,4,4,3,4,4,Logistique et Transport
+18,Masculin,F2,5,5,2,3,3,3,1,2,5,3,5,1,2,2,3,1,0,0,0,0,0,0,1,2,3,4,3,3,2,Génie Industriel et Maintenance
+22,Féminin,F3,4,4,4,4,2,1,5,1,5,5,4,2,2,0,1,1,2,0,1,0,1,2,0,2,3,5,4,1,3,Informatique et Automatisme Industriel
+25,Féminin,C,5,5,2,2,3,3,1,1,0,1,1,1,2,0,4,5,0,0,0,2,2,0,0,2,4,4,3,2,1,Génie Civil
+16,Masculin,D,5,4,2,4,3,3,0,1,1,1,2,1,0,2,5,5,1,0,2,2,1,1,2,0,4,5,5,3,2,Génie Civil
+17,Masculin,A,4,0,0,5,3,2,2,1,0,1,1,2,2,1,1,0,3,4,5,0,2,2,1,1,4,5,1,5,1,Comptabilité
+17,Féminin,G1,4,3,2,3,4,1,1,1,0,2,0,1,2,2,1,2,0,0,5,2,2,0,5,4,4,5,1,4,4,Logistique et Transport
+21,Masculin,C,3,3,2,2,4,3,3,1,0,4,1,5,4,4,0,2,0,0,2,2,0,2,2,0,5,4,3,3,1,Réseaux et Télécommunications
+19,Masculin,G2,1,1,0,5,4,0,0,0,2,2,1,1,1,2,1,1,0,0,4,4,5,5,1,2,5,2,3,3,4,Négociation et Digitalisation de la Relation Client
+24,Féminin,A,4,3,0,5,5,0,0,1,2,0,1,0,2,0,0,2,0,1,3,1,2,0,5,5,4,3,2,5,3,Logistique et Transport
+20,Féminin,F2,5,5,2,3,3,3,4,2,4,5,3,3,0,1,2,0,2,2,0,1,1,1,2,2,3,5,3,2,1,Informatique et Automatisme Industriel
+20,Féminin,F3,4,3,1,3,5,1,5,3,3,3,2,1,3,1,1,1,2,1,0,1,2,1,2,2,5,5,4,2,4,Génie Logiciel
+18,Masculin,A,4,2,1,4,3,1,1,1,1,0,0,2,0,2,0,1,5,5,5,0,1,0,2,1,3,3,3,4,1,Comptabilité
+23,Masculin,E,5,5,2,4,3,1,3,1,4,4,3,3,2,0,1,2,0,0,1,1,2,2,1,1,3,4,5,3,1,Informatique et Automatisme Industriel
+23,Masculin,G1,2,1,2,3,5,0,2,0,1,0,2,2,1,0,0,2,0,1,3,1,1,0,4,5,4,5,1,3,2,Logistique et Transport
+19,Féminin,D,5,4,3,3,3,3,2,2,2,1,0,2,2,1,5,4,0,0,0,1,2,1,2,2,5,4,5,2,3,Génie Civil
+25,Masculin,A,5,1,0,5,3,2,2,0,2,0,2,0,1,2,2,0,5,4,5,1,0,1,2,1,5,4,3,5,2,Comptabilité
+23,Féminin,A,5,1,2,4,3,0,0,1,1,0,0,2,2,2,2,2,5,2,4,4,1,0,0,2,5,1,4,5,3,Banque et Finance
+16,Masculin,A,5,2,1,4,4,1,2,2,1,1,1,1,2,1,2,1,5,0,5,2,1,1,1,2,4,2,4,3,3,Banque et Finance
+20,Masculin,C,3,5,1,4,4,1,4,1,0,2,0,5,5,5,0,2,2,2,0,2,2,0,0,2,3,4,5,1,2,Réseaux et Télécommunications
+25,Masculin,A,2,3,2,5,4,1,0,2,1,0,0,1,1,0,1,1,0,2,4,1,0,0,4,5,5,5,1,3,4,Logistique et Transport
+20,Masculin,C,5,5,4,2,3,2,2,1,4,3,4,1,2,0,2,2,0,2,1,2,2,2,0,1,4,5,3,2,1,Génie Industriel et Maintenance
+19,Féminin,E,4,5,1,3,4,2,2,0,0,2,0,4,5,5,1,2,1,1,2,0,0,0,1,0,3,5,4,3,3,Réseaux et Télécommunications
+20,Masculin,G2,3,3,2,3,3,2,2,1,1,0,1,0,1,1,1,1,0,0,4,2,0,0,5,4,5,4,3,3,2,Logistique et Transport
+21,Féminin,A,3,1,0,3,3,2,2,0,1,2,2,0,0,1,2,1,2,1,5,2,2,1,5,5,5,5,3,4,2,Logistique et Transport
+25,Masculin,C,3,4,3,4,4,1,2,1,3,4,4,0,2,2,1,1,1,0,1,1,2,0,2,1,5,5,4,2,2,Génie Industriel et Maintenance
+22,Masculin,E,4,4,3,3,3,1,3,2,4,5,4,3,2,1,0,0,1,1,0,1,0,2,2,0,5,4,4,3,2,Informatique et Automatisme Industriel
+16,Féminin,A,4,0,1,4,3,2,2,0,1,1,1,1,2,2,2,1,4,4,4,0,1,1,0,2,5,3,2,4,2,Comptabilité
+20,Masculin,G2,1,0,0,5,4,1,1,1,1,1,1,0,1,0,0,2,1,0,4,4,5,4,0,2,5,3,5,4,5,Négociation et Digitalisation de la Relation Client
+20,Masculin,E,5,5,2,4,2,3,0,0,0,2,2,1,1,0,5,5,2,0,2,1,2,1,1,0,5,4,5,2,2,Génie Civil
+24,Féminin,D,3,5,4,3,3,3,2,0,3,4,5,2,1,0,3,0,0,2,1,0,0,1,0,0,5,5,3,1,2,Génie Industriel et Maintenance
+23,Féminin,G1,1,2,0,5,5,2,1,2,0,2,1,1,2,2,0,1,0,1,3,5,4,4,0,0,4,2,5,5,3,Négociation et Digitalisation de la Relation Client
+18,Masculin,G2,3,2,0,5,5,1,0,0,0,2,2,1,1,2,0,1,2,2,4,1,1,0,5,4,4,3,3,5,4,Logistique et Transport
+22,Masculin,E,5,5,3,4,2,2,0,2,5,5,4,2,0,0,2,2,2,1,0,2,2,1,2,0,5,5,5,2,1,Génie Industriel et Maintenance
+16,Féminin,C,5,4,4,2,4,2,4,2,4,4,4,4,1,2,1,1,2,1,0,2,2,2,2,1,3,5,3,1,3,Informatique et Automatisme Industriel
+18,Féminin,F2,3,5,2,2,2,3,1,1,3,4,4,0,1,2,1,2,1,0,1,2,1,0,2,0,4,5,5,1,3,Génie Industriel et Maintenance
+21,Féminin,G2,4,0,2,5,5,2,0,2,2,1,2,2,2,0,2,2,5,0,4,4,1,2,0,2,5,2,3,3,5,Banque et Finance
+18,Masculin,D,4,1,1,4,5,0,0,2,2,2,0,0,0,1,0,2,5,0,5,3,0,0,2,0,4,1,4,4,3,Banque et Finance
+25,Féminin,E,4,3,3,4,4,1,2,2,2,2,1,5,4,4,2,0,0,1,0,2,1,2,2,1,5,5,5,3,2,Réseaux et Télécommunications
+23,Masculin,G2,4,2,1,5,5,2,2,2,0,2,2,2,0,1,1,2,4,0,5,2,1,1,1,2,4,1,4,5,3,Banque et Finance
+22,Féminin,G2,5,0,0,4,5,1,2,2,1,0,0,0,2,2,1,0,4,0,4,2,1,0,1,1,5,3,5,4,4,Banque et Finance
+25,Féminin,F2,4,3,1,3,4,2,2,0,2,2,2,4,5,4,0,1,2,1,2,1,0,1,0,0,4,4,3,2,1,Réseaux et Télécommunications
+19,Masculin,D,3,2,3,3,4,1,5,5,2,1,0,3,5,1,0,0,2,2,1,2,1,0,2,2,5,5,4,1,2,Génie Logiciel
+25,Masculin,F3,4,4,2,3,2,2,0,1,4,4,4,1,1,2,2,0,2,2,0,1,1,2,2,0,5,4,3,3,2,Génie Industriel et Maintenance
+25,Féminin,A,5,0,0,3,4,0,0,1,0,1,1,2,1,2,1,1,5,0,4,2,1,0,2,0,4,1,4,3,4,Banque et Finance
+22,Féminin,D,3,1,2,5,4,0,1,1,1,1,0,0,1,2,1,2,0,0,4,0,2,0,5,4,5,4,2,5,2,Logistique et Transport
+17,Féminin,G1,5,1,1,4,3,1,1,0,2,0,0,2,2,2,0,1,3,4,5,1,1,0,0,2,3,5,1,3,1,Comptabilité
+16,Masculin,C,4,5,3,2,2,3,1,0,0,1,0,1,2,0,5,5,0,2,1,0,0,0,2,2,5,4,3,3,3,Génie Civil
+18,Masculin,A,5,1,0,3,3,2,0,2,0,2,1,2,0,1,0,0,5,2,5,2,0,0,0,0,5,2,4,3,3,Banque et Finance
+25,Masculin,G1,1,0,1,4,5,1,2,1,0,2,0,0,1,2,0,2,1,0,3,5,5,5,1,0,5,2,3,4,5,Négociation et Digitalisation de la Relation Client
+16,Féminin,C,4,5,4,3,3,1,3,1,4,4,5,4,2,1,0,2,2,1,1,2,2,0,0,1,4,4,3,1,1,Informatique et Automatisme Industriel
+25,Féminin,G2,5,2,2,4,5,0,1,1,1,2,2,2,1,0,2,2,4,4,5,0,0,2,1,1,4,4,1,5,3,Comptabilité
+22,Masculin,D,3,4,2,4,5,1,4,2,1,4,0,5,5,4,0,0,1,0,1,2,0,2,1,2,4,5,4,3,1,Réseaux et Télécommunications
+20,Féminin,A,5,1,0,4,3,0,2,2,0,1,2,1,2,1,0,2,3,4,5,1,0,0,1,0,5,3,3,4,1,Comptabilité
+20,Féminin,D,5,3,1,2,4,3,4,4,1,3,1,2,5,2,0,1,0,1,0,1,2,0,1,1,3,4,4,2,3,Génie Logiciel
+21,Féminin,F2,4,3,1,3,3,3,4,4,1,3,0,3,3,0,0,0,0,2,0,0,0,1,2,0,5,4,5,3,3,Génie Logiciel
+16,Féminin,G2,4,2,1,5,3,0,1,2,0,0,0,1,2,2,2,2,5,5,5,2,2,2,2,0,4,5,1,4,3,Comptabilité
+25,Masculin,A,5,1,0,5,4,2,0,1,0,0,1,0,1,2,2,0,4,2,5,2,1,1,0,1,4,1,5,5,4,Banque et Finance
+19,Féminin,G2,2,1,0,5,5,2,2,0,0,0,1,0,1,1,0,2,2,0,3,4,5,4,0,1,5,1,4,5,4,Négociation et Digitalisation de la Relation Client
+22,Féminin,D,4,2,2,4,5,2,1,2,1,0,0,2,2,1,0,2,1,0,5,1,0,1,4,5,5,4,3,3,3,Logistique et Transport
+23,Féminin,A,5,2,0,5,4,2,2,1,2,1,1,2,0,2,1,2,5,0,5,3,2,1,0,0,5,1,3,5,4,Banque et Finance
+25,Féminin,E,5,5,2,4,4,1,0,0,3,4,5,2,1,1,2,2,2,0,1,0,1,1,2,2,3,4,5,2,3,Génie Industriel et Maintenance
+19,Masculin,G1,5,0,0,4,4,0,0,0,2,1,1,2,2,1,1,0,3,4,4,1,2,1,1,0,5,4,3,4,1,Comptabilité
+22,Féminin,F3,4,3,2,2,4,2,3,1,0,4,0,4,4,4,0,1,2,0,0,1,2,2,1,0,4,4,3,3,3,Réseaux et Télécommunications
+17,Féminin,G2,2,1,1,5,4,0,2,0,2,2,2,2,1,2,2,2,2,1,5,4,5,5,0,2,5,2,3,4,5,Négociation et Digitalisation de la Relation Client
+18,Féminin,E,5,4,2,3,5,3,3,2,1,3,0,5,5,4,2,2,2,1,0,0,0,0,0,0,3,5,4,1,3,Réseaux et Télécommunications
+20,Féminin,G2,4,2,1,4,3,2,1,1,0,1,1,1,0,2,1,1,3,5,5,0,0,0,0,1,3,5,1,3,3,Comptabilité
+16,Masculin,G2,2,1,1,3,4,1,0,1,0,2,0,1,2,1,2,1,1,0,5,2,0,2,5,4,4,5,2,5,2,Logistique et Transport
+25,Féminin,E,4,5,4,4,2,1,1,2,5,4,5,0,1,1,1,1,0,1,0,1,1,2,2,0,4,4,5,1,2,Génie Industriel et Maintenance
+16,Féminin,F2,5,4,3,3,5,2,3,2,2,2,0,5,5,5,0,2,1,0,2,2,2,1,1,0,4,5,5,1,3,Réseaux et Télécommunications
+19,Masculin,F2,4,4,4,4,3,2,1,0,4,4,5,0,2,1,3,1,2,0,2,0,1,0,1,2,3,5,4,1,2,Génie Industriel et Maintenance
+21,Féminin,C,4,4,2,3,5,1,4,0,0,2,2,5,4,4,1,0,1,0,0,2,1,0,1,2,4,5,4,1,3,Réseaux et Télécommunications
+17,Féminin,D,4,4,1,3,5,3,5,4,3,3,1,2,5,2,1,1,2,1,1,1,1,0,0,2,3,5,4,3,4,Génie Logiciel
+23,Féminin,G1,4,2,0,4,3,1,1,1,2,1,0,2,0,2,0,0,3,4,5,1,2,2,2,2,3,3,3,3,3,Comptabilité
+24,Féminin,F3,3,4,2,3,4,1,5,5,2,3,0,2,4,0,2,1,0,1,1,1,2,0,0,0,3,5,4,3,2,Génie Logiciel
+18,Masculin,C,3,5,2,3,2,1,1,0,5,3,4,0,1,1,3,1,2,2,0,0,1,1,1,0,5,5,5,1,2,Génie Industriel et Maintenance
+17,Masculin,F3,5,5,4,4,2,3,0,2,4,5,5,1,1,0,3,1,0,1,0,1,0,1,1,2,3,4,4,3,2,Génie Industriel et Maintenance
+19,Masculin,E,5,4,3,4,3,3,2,1,2,1,2,1,2,1,4,4,1,1,2,1,2,1,0,2,4,5,4,1,3,Génie Civil
+23,Féminin,F2,5,4,1,3,5,1,4,5,3,3,1,2,5,0,0,1,1,1,2,0,1,2,1,0,3,5,4,1,2,Génie Logiciel
+24,Féminin,G2,3,1,1,5,3,1,2,1,0,2,0,1,1,0,1,1,1,0,5,2,1,0,4,5,4,3,2,5,2,Logistique et Transport
+19,Féminin,E,5,4,4,3,4,4,0,0,0,1,1,0,0,0,4,4,2,1,0,1,1,0,2,0,4,5,3,2,2,Génie Civil
+23,Masculin,F2,3,3,1,3,4,1,4,5,1,2,1,2,4,0,2,1,1,1,0,1,2,2,1,1,3,5,4,3,2,Génie Logiciel
+25,Féminin,C,4,4,3,4,3,2,0,0,4,5,4,1,2,2,2,2,0,0,2,0,1,2,2,2,4,5,5,1,2,Génie Industriel et Maintenance
+19,Masculin,G2,4,3,0,3,4,1,2,0,0,1,0,2,2,2,0,2,1,0,5,1,1,2,5,4,4,3,2,4,3,Logistique et Transport
+19,Féminin,G2,4,0,0,5,4,1,0,2,2,0,0,1,2,0,0,2,4,1,4,3,0,1,2,1,5,3,5,4,5,Banque et Finance
+21,Féminin,F3,3,4,1,3,5,1,3,0,2,3,1,5,4,4,0,2,0,1,0,0,1,0,0,1,4,4,3,3,2,Réseaux et Télécommunications
+21,Féminin,D,5,2,2,5,3,0,1,2,2,1,0,0,2,0,1,0,4,0,5,2,2,2,1,2,5,3,3,3,4,Banque et Finance
+23,Féminin,C,4,2,3,2,5,2,4,4,1,3,1,2,3,1,2,2,0,0,1,2,1,2,2,0,4,4,4,1,2,Génie Logiciel
+22,Féminin,D,5,1,1,5,5,2,1,2,2,1,0,1,0,1,1,2,5,1,5,3,2,2,2,1,4,2,3,4,3,Banque et Finance
+17,Masculin,D,5,1,0,5,5,0,2,1,2,1,2,0,1,0,1,2,4,1,5,4,1,1,1,1,4,1,3,3,4,Banque et Finance
+21,Féminin,F3,4,4,4,2,2,3,5,2,4,5,5,4,2,2,1,1,2,1,1,2,2,2,1,0,5,5,5,3,3,Informatique et Automatisme Industriel
+24,Masculin,D,5,5,3,3,2,3,2,1,0,1,2,1,1,1,4,4,2,1,2,1,0,0,2,2,5,5,4,2,2,Génie Civil
+22,Féminin,C,4,4,3,3,2,1,5,1,4,4,3,4,1,2,1,1,2,0,2,0,2,0,2,1,3,4,4,3,1,Informatique et Automatisme Industriel
+25,Masculin,C,3,4,3,3,3,3,4,5,3,3,2,2,4,1,0,0,0,1,0,2,2,2,2,2,5,4,5,2,3,Génie Logiciel
+16,Masculin,E,4,5,4,4,4,3,1,0,5,4,4,2,1,0,1,0,2,2,2,0,0,2,2,0,3,5,3,1,3,Génie Industriel et Maintenance
+20,Masculin,A,5,2,2,3,4,0,1,0,1,0,2,1,2,2,2,0,4,0,5,2,1,1,1,0,4,2,5,4,3,Banque et Finance
+17,Féminin,F2,4,5,3,3,5,3,2,1,0,2,2,5,5,5,2,0,2,2,0,1,2,0,0,0,4,5,5,1,3,Réseaux et Télécommunications
+24,Féminin,E,5,4,2,2,4,4,2,1,1,2,2,0,0,1,5,4,1,1,1,0,2,2,1,1,4,4,3,3,2,Génie Civil
+20,Féminin,F2,5,4,1,4,5,1,4,5,1,2,2,1,3,0,0,2,0,0,0,1,1,2,2,1,4,4,4,2,4,Génie Logiciel
+21,Féminin,D,4,5,2,3,3,4,2,2,0,2,1,0,2,0,5,5,2,1,2,0,1,0,1,2,5,5,4,2,2,Génie Civil
+16,Féminin,C,5,2,3,2,5,1,4,4,3,2,1,1,4,2,0,0,2,2,1,1,0,2,2,0,4,5,5,1,4,Génie Logiciel
+16,Féminin,D,4,4,1,2,4,3,4,0,1,4,0,4,5,5,1,0,2,0,0,1,0,0,1,0,3,4,3,2,1,Réseaux et Télécommunications
+18,Masculin,A,4,1,1,5,4,2,1,1,0,1,0,1,0,0,0,2,3,5,5,0,1,1,1,2,4,3,3,4,2,Comptabilité
+18,Féminin,C,4,3,3,4,3,2,5,5,2,1,2,1,4,1,0,1,2,2,1,1,1,1,2,2,4,4,4,3,2,Génie Logiciel
+17,Féminin,G2,3,2,1,3,5,2,0,1,0,1,1,2,2,0,2,1,0,2,4,2,0,1,4,4,4,4,3,3,4,Logistique et Transport
+24,Masculin,G2,4,1,0,4,5,2,2,0,0,2,1,2,0,2,2,1,4,2,5,3,1,0,2,0,4,1,5,4,3,Banque et Finance
+20,Féminin,F3,4,2,2,2,5,3,4,4,3,2,0,2,5,1,2,1,2,2,2,0,0,0,1,1,4,5,4,1,4,Génie Logiciel
+25,Féminin,F3,3,5,3,2,2,3,1,2,4,5,5,1,1,1,2,1,1,1,0,2,0,1,0,0,5,5,3,3,3,Génie Industriel et Maintenance
+18,Féminin,F3,5,2,2,2,4,1,4,4,3,3,2,2,4,2,1,1,2,1,1,0,0,2,0,0,4,4,5,1,4,Génie Logiciel
+21,Féminin,A,4,1,2,3,3,2,1,1,0,0,0,0,0,0,1,1,4,2,4,2,0,0,2,0,5,2,3,3,3,Banque et Finance
+21,Masculin,F2,4,5,3,2,2,2,5,2,5,5,3,2,2,2,0,2,2,0,2,0,1,2,0,2,4,5,4,1,1,Informatique et Automatisme Industriel
+21,Féminin,D,5,5,2,3,3,1,2,0,4,3,4,1,2,0,3,1,0,1,1,1,0,0,0,0,5,5,4,2,3,Génie Industriel et Maintenance
+24,Féminin,A,1,1,2,5,4,1,0,1,0,0,1,1,0,1,0,1,0,0,5,4,5,5,0,2,4,1,3,5,3,Négociation et Digitalisation de la Relation Client
+19,Féminin,G2,4,1,0,5,4,0,1,2,2,0,0,1,1,1,2,1,0,0,3,1,0,0,5,4,4,4,1,5,3,Logistique et Transport
+25,Masculin,F2,5,5,1,2,5,3,4,0,1,3,0,4,5,5,0,0,0,1,0,1,0,1,0,1,5,5,5,3,3,Réseaux et Télécommunications
+19,Masculin,G2,4,0,2,5,5,2,2,1,0,1,2,2,0,0,2,2,4,4,4,2,2,1,0,2,4,4,1,4,2,Comptabilité
+16,Masculin,G1,4,1,1,4,4,1,0,1,0,0,1,1,1,1,0,2,1,2,4,1,2,0,4,5,5,5,2,5,2,Logistique et Transport
+22,Féminin,G2,5,1,2,5,5,2,2,2,2,2,2,2,1,0,2,1,3,5,5,2,2,0,0,1,5,3,2,3,3,Comptabilité
+20,Masculin,G1,1,0,0,4,4,1,1,2,2,0,0,0,1,2,2,0,2,0,5,5,5,4,2,1,5,2,5,4,3,Négociation et Digitalisation de la Relation Client
+21,Féminin,D,4,5,3,4,2,2,3,1,5,5,5,4,1,0,2,0,2,1,1,2,1,1,2,2,3,4,5,1,2,Informatique et Automatisme Industriel
+24,Masculin,F2,3,5,4,4,4,3,0,2,3,3,5,0,0,0,2,2,1,0,0,0,1,1,0,1,4,4,5,2,1,Génie Industriel et Maintenance
+18,Masculin,G2,3,0,0,5,4,2,0,0,1,2,2,1,0,1,2,1,3,5,5,2,0,2,0,2,5,3,1,5,1,Comptabilité
+16,Féminin,G2,5,1,0,4,4,1,0,2,1,1,1,2,0,1,2,1,5,4,5,2,2,1,1,0,5,4,2,4,2,Comptabilité
+19,Féminin,G2,4,2,0,4,5,2,1,0,2,0,2,0,2,0,1,0,3,5,4,1,1,0,2,2,3,3,1,3,1,Comptabilité
+25,Féminin,F2,3,3,2,2,4,1,5,4,2,2,2,3,4,2,0,2,0,0,0,2,1,1,2,0,5,5,5,2,2,Génie Logiciel
+20,Masculin,A,5,1,1,4,3,2,2,0,2,2,1,2,0,2,1,1,5,1,4,2,1,0,0,0,5,1,4,3,5,Banque et Finance
+20,Féminin,G2,4,2,1,3,5,1,1,1,2,2,2,1,2,0,2,2,0,2,3,0,0,0,5,5,4,3,2,5,4,Logistique et Transport
+22,Féminin,D,4,4,3,2,4,1,4,2,2,4,0,4,5,4,1,2,0,0,1,2,1,2,1,0,3,5,3,3,1,Réseaux et Télécommunications
+24,Masculin,C,5,2,1,2,5,1,4,4,1,3,0,3,5,0,2,0,1,2,2,2,2,1,1,0,5,5,4,2,3,Génie Logiciel
+25,Féminin,D,3,3,3,3,4,2,5,3,1,2,2,2,3,0,2,1,0,0,1,1,2,2,2,1,4,4,4,2,2,Génie Logiciel
+17,Féminin,G1,5,1,0,5,3,1,1,2,2,1,0,2,1,0,0,2,3,4,5,0,2,0,1,1,5,5,2,5,3,Comptabilité
+20,Masculin,F2,3,5,2,3,2,3,0,1,4,5,4,0,0,1,1,2,2,0,0,0,2,0,1,2,5,5,4,2,2,Génie Industriel et Maintenance
+25,Masculin,F2,3,5,3,2,4,3,1,0,4,3,5,1,0,1,1,1,0,1,0,0,0,2,1,2,3,5,3,2,1,Génie Industriel et Maintenance
+21,Masculin,A,5,1,0,4,5,0,1,2,0,0,0,1,0,0,2,0,4,0,5,4,2,1,1,0,5,3,4,4,4,Banque et Finance
+16,Masculin,F2,5,5,3,4,2,1,2,1,4,4,5,1,1,1,1,2,2,1,1,2,0,2,2,1,3,4,4,3,1,Génie Industriel et Maintenance
+21,Masculin,G2,4,1,1,4,5,2,2,2,2,2,1,2,0,1,2,0,4,4,5,0,1,0,0,0,4,4,1,4,2,Comptabilité
+24,Féminin,A,1,0,0,4,5,1,0,0,1,2,1,2,1,2,0,1,0,1,3,4,4,4,2,2,5,1,4,4,5,Négociation et Digitalisation de la Relation Client
+17,Féminin,F3,4,4,2,3,3,1,5,4,3,3,0,3,4,1,0,1,1,1,1,2,2,2,2,2,3,5,4,2,3,Génie Logiciel
+22,Féminin,A,5,1,2,5,4,1,2,0,0,0,2,1,1,0,2,2,3,4,5,2,1,0,1,0,4,4,3,3,1,Comptabilité
+23,Masculin,C,4,4,3,3,4,2,4,2,4,4,3,2,0,2,2,0,1,1,1,2,1,2,0,1,4,4,3,2,2,Informatique et Automatisme Industriel
+16,Féminin,D,2,3,1,3,3,1,1,1,2,1,1,1,1,1,0,0,1,0,4,0,0,1,4,4,5,3,2,4,3,Logistique et Transport
+23,Masculin,G2,3,2,1,4,5,0,0,0,0,1,0,2,2,1,0,1,3,4,4,2,2,1,2,2,3,4,1,4,1,Comptabilité
+19,Masculin,E,3,3,1,4,5,3,4,0,2,3,0,5,5,4,2,1,1,0,2,1,1,1,1,0,4,5,4,2,2,Réseaux et Télécommunications
+22,Masculin,F2,4,5,3,3,2,2,0,2,3,5,4,0,1,0,2,2,0,2,1,0,1,2,0,2,5,4,3,3,3,Génie Industriel et Maintenance
+24,Féminin,C,4,5,4,4,4,4,0,1,1,1,1,2,1,1,5,4,0,0,2,1,2,2,0,1,5,4,3,3,2,Génie Civil
+23,Féminin,G1,5,1,0,5,4,2,1,1,0,0,0,1,2,2,0,2,5,4,4,1,2,1,0,0,3,5,3,4,3,Comptabilité
+23,Masculin,E,4,5,2,3,4,2,2,2,2,2,1,5,5,4,2,1,1,1,0,1,2,0,2,0,4,5,3,2,3,Réseaux et Télécommunications
+22,Féminin,F2,4,5,4,4,2,2,0,0,4,5,4,0,1,1,3,1,2,2,1,2,2,1,2,0,5,5,4,3,1,Génie Industriel et Maintenance
+25,Masculin,C,4,5,3,4,4,3,0,0,5,5,5,0,0,2,1,2,0,2,2,0,0,1,0,0,3,5,3,1,1,Génie Industriel et Maintenance
+21,Féminin,G1,4,1,2,4,3,0,0,2,1,2,0,0,1,0,1,0,1,1,4,0,1,1,5,5,5,5,3,4,3,Logistique et Transport
+22,Féminin,D,5,1,0,4,4,0,0,2,0,2,0,2,0,2,1,1,4,0,5,4,2,1,2,0,4,1,3,3,3,Banque et Finance
+17,Masculin,G1,3,0,0,4,5,0,1,1,1,2,0,0,1,0,2,1,3,5,4,0,0,0,1,1,4,3,2,5,3,Comptabilité
+16,Féminin,A,3,0,1,4,4,0,1,2,2,1,0,0,0,0,0,1,5,5,4,0,1,0,2,1,3,3,3,4,2,Comptabilité
+18,Masculin,A,3,2,0,5,4,0,0,2,1,1,2,0,1,1,1,2,2,0,3,5,5,4,1,0,5,2,4,3,4,Négociation et Digitalisation de la Relation Client
+18,Féminin,F2,3,4,4,4,4,2,1,0,5,3,4,1,2,0,2,2,2,2,1,2,0,1,2,1,4,5,5,2,2,Génie Industriel et Maintenance
+20,Féminin,F2,4,5,2,4,4,3,5,0,5,4,5,2,2,1,2,1,1,0,0,0,0,1,1,2,4,4,4,3,1,Informatique et Automatisme Industriel
+18,Féminin,C,4,4,3,2,3,3,2,1,1,2,0,0,1,0,5,4,2,0,1,0,2,1,2,2,4,4,3,1,2,Génie Civil
+17,Féminin,E,4,4,4,3,3,2,0,0,2,1,0,1,0,2,4,5,2,0,0,2,0,2,2,0,4,5,5,3,2,Génie Civil
+22,Masculin,G2,5,0,0,5,3,2,0,1,1,2,1,1,0,0,0,1,5,0,5,2,2,2,1,0,4,3,3,3,4,Banque et Finance
+24,Masculin,G2,1,2,2,5,5,2,1,2,0,0,0,2,1,2,1,1,1,2,4,5,5,5,2,1,4,1,4,5,4,Négociation et Digitalisation de la Relation Client
+25,Féminin,F2,5,4,4,3,4,1,3,2,4,4,4,4,2,1,0,1,0,0,2,1,1,1,1,0,5,5,5,3,1,Informatique et Automatisme Industriel
+16,Masculin,A,4,2,1,5,3,2,0,0,2,0,0,1,0,1,1,1,5,2,4,4,0,2,2,2,4,1,4,4,5,Banque et Finance
+21,Féminin,C,5,4,3,2,4,4,1,1,2,2,0,0,0,1,4,5,2,1,0,1,0,2,0,1,4,5,5,3,3,Génie Civil
+21,Féminin,F3,4,4,2,3,3,2,0,2,5,3,5,1,1,2,3,2,1,2,1,2,2,0,0,0,3,4,5,2,1,Génie Industriel et Maintenance
+22,Masculin,D,5,1,1,5,3,1,2,1,0,1,2,0,1,2,2,2,4,2,4,4,1,1,2,1,5,1,5,4,4,Banque et Finance
+25,Masculin,G2,4,3,2,3,3,1,0,1,2,1,2,1,1,1,0,2,0,0,3,2,2,1,5,5,5,3,1,5,2,Logistique et Transport
+16,Féminin,F2,3,5,2,2,5,3,3,2,2,2,2,4,5,5,2,0,1,1,1,2,2,2,2,0,5,4,5,2,3,Réseaux et Télécommunications
+16,Féminin,D,4,1,1,5,3,0,1,1,1,1,0,1,0,2,0,1,5,2,4,2,2,1,1,0,5,2,3,4,5,Banque et Finance
+19,Masculin,C,4,4,1,4,5,3,3,2,1,3,2,5,4,5,2,2,2,0,1,0,2,0,0,1,4,4,4,1,1,Réseaux et Télécommunications
+19,Féminin,A,3,1,1,5,5,1,1,1,0,1,0,1,1,0,2,1,2,0,3,0,2,0,4,4,5,4,3,3,2,Logistique et Transport
+25,Féminin,G2,3,1,2,3,5,0,2,0,1,0,0,1,0,2,1,2,2,1,4,0,0,0,5,5,4,4,1,4,4,Logistique et Transport
+21,Féminin,A,3,2,0,5,5,2,1,2,1,2,0,1,1,1,0,2,0,0,4,5,5,5,1,2,4,2,5,4,3,Négociation et Digitalisation de la Relation Client
+18,Masculin,D,3,5,3,3,4,2,4,0,0,3,0,4,4,5,1,2,1,2,2,2,2,1,1,2,5,5,5,3,3,Réseaux et Télécommunications
+24,Féminin,G2,4,1,2,5,3,1,2,2,0,0,2,2,2,2,2,1,4,2,4,2,2,1,2,2,5,3,5,4,5,Banque et Finance
+23,Masculin,F3,4,5,3,4,3,2,3,2,4,4,4,3,2,1,0,1,0,2,0,0,0,2,1,1,3,4,4,3,1,Informatique et Automatisme Industriel
+22,Masculin,F3,5,4,3,3,4,2,5,4,1,3,1,1,3,2,2,1,0,2,2,0,2,0,0,2,3,4,5,1,4,Génie Logiciel
+19,Masculin,D,4,4,3,2,3,2,1,2,2,1,1,0,1,1,5,4,0,1,2,0,0,0,2,2,4,4,3,1,2,Génie Civil
+23,Féminin,E,4,5,3,2,4,2,0,1,5,4,4,0,1,2,2,0,1,2,0,0,0,1,0,0,4,5,5,2,1,Génie Industriel et Maintenance
+22,Féminin,G1,2,1,0,4,4,1,1,1,0,2,2,2,1,1,0,0,0,0,5,5,5,4,2,0,5,2,3,5,3,Négociation et Digitalisation de la Relation Client
+25,Féminin,C,5,4,3,3,3,4,1,1,1,2,0,2,1,0,4,5,2,2,2,1,0,2,2,2,4,4,4,1,1,Génie Civil
+18,Masculin,D,4,4,2,4,3,4,2,2,2,2,2,2,0,1,4,4,0,0,2,2,2,1,1,0,5,5,4,1,2,Génie Civil
+21,Masculin,D,5,3,1,3,5,1,4,0,0,4,0,5,5,5,1,0,2,1,0,2,2,2,2,0,5,4,4,2,1,Réseaux et Télécommunications
+25,Masculin,G2,5,2,2,4,4,2,2,1,2,0,2,0,0,1,2,1,4,1,5,4,2,2,1,0,5,2,3,3,3,Banque et Finance
+17,Féminin,C,5,5,2,3,4,2,2,1,1,2,2,4,5,5,1,2,2,0,0,0,0,2,2,0,3,4,4,3,2,Réseaux et Télécommunications
+24,Féminin,G2,2,0,0,4,4,1,0,2,1,1,0,1,1,2,1,1,0,2,3,4,5,4,0,0,5,1,3,4,3,Négociation et Digitalisation de la Relation Client
+20,Féminin,G2,5,0,2,5,5,2,1,0,1,0,1,1,0,2,1,1,5,4,4,0,0,2,0,0,4,3,2,4,2,Comptabilité
+22,Féminin,E,5,5,2,2,3,1,2,0,3,4,4,2,0,1,3,0,0,0,0,2,0,0,1,1,4,4,5,1,1,Génie Industriel et Maintenance
+17,Masculin,D,5,0,0,4,5,2,2,1,0,2,0,0,1,1,0,2,5,1,5,4,0,1,0,1,4,2,4,5,4,Banque et Finance
+16,Féminin,A,3,1,2,5,4,1,0,2,1,0,2,0,2,1,1,1,2,1,4,5,4,4,0,0,4,1,4,3,4,Négociation et Digitalisation de la Relation Client
+20,Féminin,G1,3,1,2,5,3,1,1,1,2,1,1,2,1,1,0,1,0,1,3,0,0,1,5,5,5,3,2,4,2,Logistique et Transport
+23,Masculin,G1,5,2,1,4,5,2,2,0,2,0,1,1,1,2,0,2,5,5,5,1,0,0,2,0,5,5,3,5,2,Comptabilité
+20,Masculin,E,5,4,4,4,4,1,2,0,3,4,4,0,0,2,1,1,1,0,1,0,1,0,2,2,5,5,4,3,2,Génie Industriel et Maintenance
+17,Féminin,F3,5,4,4,4,2,1,3,0,4,4,3,3,0,1,2,0,1,1,1,2,1,2,0,2,3,4,4,2,3,Informatique et Automatisme Industriel
+25,Féminin,F3,3,2,2,4,3,2,5,5,2,1,0,3,5,0,2,0,1,2,0,2,1,0,0,0,4,4,4,2,4,Génie Logiciel
+20,Masculin,G1,4,1,2,5,4,0,0,2,1,0,2,1,1,2,0,2,3,5,4,2,0,2,1,2,5,4,2,3,1,Comptabilité
+20,Féminin,F3,3,4,1,3,5,2,5,3,1,1,2,3,5,0,2,1,2,0,0,1,2,2,1,1,3,5,5,1,3,Génie Logiciel
+19,Féminin,C,3,3,1,3,4,2,5,4,3,3,2,3,5,1,0,0,1,0,0,2,2,2,0,2,4,4,4,3,3,Génie Logiciel
+25,Masculin,A,1,2,0,4,4,1,0,0,2,1,1,0,2,0,1,1,2,1,5,5,4,4,2,2,4,2,3,3,5,Négociation et Digitalisation de la Relation Client
+19,Masculin,G1,4,0,1,5,5,2,0,2,1,0,0,1,2,1,0,2,5,4,5,2,0,2,1,0,4,4,3,3,3,Comptabilité
+19,Masculin,F3,4,4,4,4,3,3,1,1,4,3,4,0,1,1,1,1,1,0,0,1,0,2,1,2,4,4,5,1,2,Génie Industriel et Maintenance
+25,Féminin,C,3,2,1,4,5,2,4,5,2,3,2,1,4,2,2,1,2,1,1,0,2,1,1,1,3,4,4,2,3,Génie Logiciel
+25,Féminin,D,4,1,0,5,4,2,2,1,1,0,0,2,1,2,1,1,5,0,5,3,2,0,0,2,4,1,4,4,3,Banque et Finance
+20,Féminin,F2,4,2,1,2,4,2,5,4,2,1,1,2,3,2,2,1,2,2,0,1,0,0,1,0,4,5,5,2,3,Génie Logiciel
+21,Masculin,A,4,1,0,3,5,2,2,1,1,0,2,0,2,0,2,2,1,0,3,2,0,2,5,5,5,3,3,4,3,Logistique et Transport
+18,Féminin,D,5,5,4,3,2,2,0,2,5,4,5,2,2,2,1,2,2,2,0,0,0,2,0,1,3,5,3,3,1,Génie Industriel et Maintenance
+18,Féminin,G2,3,1,2,5,4,2,2,0,2,0,2,1,1,2,0,0,3,5,4,2,1,0,1,1,3,4,3,5,3,Comptabilité
+20,Masculin,C,5,5,3,4,2,2,5,2,4,5,4,4,1,0,1,2,0,1,0,1,0,2,2,2,3,4,5,3,1,Informatique et Automatisme Industriel
+25,Féminin,E,5,5,2,2,2,4,1,1,1,1,1,0,0,1,5,5,0,1,1,1,0,1,2,1,4,4,5,3,2,Génie Civil
+19,Féminin,C,4,4,4,4,4,1,1,2,4,5,4,1,0,2,3,2,0,0,0,0,2,2,1,1,5,4,5,1,2,Génie Industriel et Maintenance
+19,Féminin,G1,1,2,2,4,4,2,1,2,2,1,2,1,2,2,2,0,2,1,5,4,4,5,1,0,5,1,4,4,5,Négociation et Digitalisation de la Relation Client
+19,Féminin,G2,2,1,2,5,4,1,1,1,0,2,2,0,1,2,2,0,2,0,5,0,1,1,4,4,5,4,1,3,3,Logistique et Transport
+20,Féminin,E,3,4,3,2,4,3,0,2,5,5,5,1,2,0,3,2,0,2,1,1,2,0,0,1,4,5,3,2,1,Génie Industriel et Maintenance
+19,Féminin,G2,4,0,2,4,5,2,0,1,2,0,1,2,1,1,1,0,4,5,5,1,0,1,1,1,3,4,2,4,2,Comptabilité
+20,Masculin,C,4,5,2,2,3,4,1,2,1,2,2,0,2,2,5,5,2,1,2,1,0,2,2,0,4,5,4,2,3,Génie Civil
+22,Féminin,C,3,3,1,2,4,1,4,0,0,2,1,4,4,5,2,2,0,0,1,1,0,1,1,0,3,4,3,3,3,Réseaux et Télécommunications
+17,Féminin,E,4,5,4,3,2,2,0,0,3,3,4,2,2,1,1,1,1,1,2,0,1,0,1,1,4,5,4,1,1,Génie Industriel et Maintenance
+23,Masculin,F3,4,4,3,3,5,1,5,3,3,3,0,2,5,2,2,0,0,2,1,0,1,0,0,1,4,5,4,2,3,Génie Logiciel
+24,Féminin,G2,4,2,1,5,3,1,0,0,2,1,0,2,1,1,2,2,4,2,5,4,2,1,2,1,4,3,5,3,4,Banque et Finance
+24,Féminin,C,3,2,3,2,5,1,5,5,3,1,1,1,3,1,1,0,1,0,2,0,2,0,1,2,4,4,4,1,2,Génie Logiciel
+16,Féminin,C,3,4,2,3,4,2,3,0,2,4,2,4,4,4,1,0,2,0,2,1,2,2,2,0,5,4,4,2,2,Réseaux et Télécommunications
+20,Masculin,C,4,4,1,3,5,2,4,2,1,4,1,4,5,5,1,0,0,1,2,1,0,0,2,1,5,4,4,2,3,Réseaux et Télécommunications
+25,Féminin,D,2,1,2,5,5,2,1,1,1,1,0,2,0,1,1,0,0,1,4,2,0,0,4,5,4,5,3,5,4,Logistique et Transport
+24,Féminin,F2,4,3,3,3,4,1,5,4,1,2,1,2,3,2,0,2,0,0,1,2,2,2,2,1,4,4,4,2,2,Génie Logiciel
+16,Féminin,C,5,5,2,2,3,1,4,0,4,4,4,4,2,1,2,0,1,2,0,2,1,0,0,0,4,4,3,2,3,Informatique et Automatisme Industriel
+20,Masculin,D,5,5,4,2,2,3,3,0,4,5,4,3,1,2,1,2,1,0,2,2,0,2,2,1,5,5,5,3,3,Informatique et Automatisme Industriel
+21,Masculin,G1,3,0,1,5,5,1,1,2,0,1,0,1,2,1,0,0,1,0,4,5,4,4,0,0,4,3,4,5,5,Négociation et Digitalisation de la Relation Client
+20,Masculin,G2,3,2,1,3,3,0,0,2,2,2,1,2,0,0,1,0,0,2,3,1,0,0,4,5,4,5,3,5,4,Logistique et Transport
+21,Féminin,F2,4,4,4,4,4,1,5,2,5,4,4,4,0,1,2,2,0,1,2,2,0,0,0,2,5,5,4,3,3,Informatique et Automatisme Industriel
+20,Masculin,G2,5,0,1,5,5,0,2,0,2,2,0,1,0,1,1,2,3,4,5,1,0,2,0,1,5,4,3,5,1,Comptabilité
+23,Masculin,E,3,4,4,3,2,3,0,2,3,3,4,2,0,2,3,2,2,2,2,1,1,0,1,1,4,5,3,3,3,Génie Industriel et Maintenance
+23,Masculin,G2,1,1,2,4,4,0,0,2,2,2,2,1,1,0,2,1,2,2,3,5,5,5,1,1,5,3,5,4,5,Négociation et Digitalisation de la Relation Client
+22,Féminin,G2,3,3,2,5,5,2,0,2,0,0,2,2,1,2,2,1,1,1,4,0,2,0,5,5,4,4,1,4,3,Logistique et Transport
+19,Féminin,F2,5,5,4,4,3,3,5,0,5,5,4,2,0,1,0,0,2,2,2,1,1,1,0,2,5,5,4,2,2,Informatique et Automatisme Industriel
+18,Masculin,A,4,2,2,4,4,0,1,1,0,2,1,1,0,2,1,0,4,2,4,2,0,0,2,1,4,3,4,4,3,Banque et Finance
+25,Féminin,E,3,5,4,2,3,3,1,1,3,5,4,1,0,2,2,0,1,0,2,2,2,0,2,2,5,5,5,2,3,Génie Industriel et Maintenance
+25,Féminin,F3,4,3,3,2,5,2,4,5,1,2,2,3,5,2,1,0,0,2,1,0,0,0,0,0,3,5,4,2,3,Génie Logiciel
+21,Féminin,C,5,3,3,3,5,2,5,4,3,2,2,1,3,1,2,1,2,2,0,2,2,1,1,2,3,5,5,1,3,Génie Logiciel
+24,Féminin,F3,3,3,3,4,4,3,3,0,2,4,1,5,5,4,2,0,1,1,0,0,0,2,2,1,4,5,4,1,3,Réseaux et Télécommunications
+23,Masculin,E,5,5,2,3,5,2,2,2,0,3,2,4,5,4,0,0,0,2,1,0,1,1,1,0,3,4,3,2,2,Réseaux et Télécommunications
+18,Masculin,E,5,4,2,3,3,1,5,1,4,4,5,3,1,0,1,2,2,2,0,2,2,1,0,2,5,5,3,1,2,Informatique et Automatisme Industriel
+18,Masculin,D,5,3,2,2,5,3,2,2,0,2,0,5,4,4,0,1,1,2,2,1,1,0,2,2,5,4,4,1,1,Réseaux et Télécommunications
+22,Féminin,G2,4,1,0,3,3,2,2,2,1,1,0,1,2,0,0,1,1,2,5,2,1,1,5,4,5,5,3,4,4,Logistique et Transport
+22,Féminin,D,3,5,4,3,2,2,0,0,3,4,5,0,0,1,1,2,0,0,0,2,0,1,0,2,3,4,3,2,1,Génie Industriel et Maintenance
+22,Féminin,C,4,2,2,4,3,2,5,5,3,3,1,3,4,2,1,0,2,0,1,0,2,2,1,2,3,4,5,3,3,Génie Logiciel
+17,Masculin,E,5,4,1,4,4,1,3,1,1,3,1,5,4,4,0,2,1,0,1,1,0,0,2,1,3,4,5,2,1,Réseaux et Télécommunications
+20,Féminin,G2,1,1,0,5,4,2,1,1,1,2,1,0,0,2,0,1,0,1,4,5,4,4,2,1,4,3,4,5,3,Négociation et Digitalisation de la Relation Client
+23,Masculin,A,5,0,2,4,3,2,2,0,0,1,2,2,2,0,1,0,4,0,4,2,1,2,1,1,4,3,4,3,5,Banque et Finance
+20,Masculin,D,2,2,2,4,3,2,2,2,2,1,0,2,1,1,2,1,0,0,3,1,0,1,5,4,4,4,1,4,4,Logistique et Transport
+23,Féminin,C,4,4,2,2,2,1,0,0,4,5,5,0,0,0,1,2,1,2,0,2,0,1,0,0,3,5,3,2,2,Génie Industriel et Maintenance
+16,Masculin,C,3,4,3,2,2,3,2,0,5,4,5,0,2,2,2,0,2,1,1,1,2,0,1,1,3,5,5,2,3,Génie Industriel et Maintenance
+21,Masculin,E,5,4,3,4,3,3,0,1,4,3,4,2,0,1,3,2,2,0,2,1,1,1,1,0,3,5,4,3,1,Génie Industriel et Maintenance
+20,Masculin,A,1,2,2,4,5,2,2,1,2,2,1,0,2,1,0,0,2,0,3,5,4,5,2,2,5,3,5,4,3,Négociation et Digitalisation de la Relation Client
+23,Féminin,F3,5,5,4,2,3,1,1,0,5,4,4,2,0,1,3,0,0,1,0,2,2,2,0,2,4,5,4,3,3,Génie Industriel et Maintenance
+24,Masculin,A,2,2,2,4,4,2,0,1,1,0,2,2,0,0,1,0,0,0,3,4,4,5,1,2,5,3,3,5,4,Négociation et Digitalisation de la Relation Client
+20,Masculin,G2,3,3,0,5,4,1,0,0,0,1,1,0,0,0,0,0,2,1,5,1,2,1,4,5,4,3,2,4,3,Logistique et Transport
+16,Féminin,G1,3,0,2,4,3,0,1,0,0,2,2,2,1,1,2,1,4,5,5,0,0,0,2,1,5,3,2,3,2,Comptabilité
+17,Féminin,D,5,0,1,4,3,1,2,2,1,1,0,2,0,0,1,2,5,0,4,2,0,0,2,2,5,2,3,3,3,Banque et Finance
+21,Féminin,G1,3,1,2,5,4,0,1,1,0,1,1,0,2,2,2,1,0,0,5,1,0,1,4,4,5,4,1,4,3,Logistique et Transport
+20,Féminin,F2,3,5,3,3,2,1,0,1,3,5,5,2,0,2,2,0,2,1,0,2,1,1,2,0,3,5,5,3,2,Génie Industriel et Maintenance
+16,Féminin,D,4,2,2,3,5,1,1,2,2,0,2,1,0,1,0,1,5,1,4,4,0,1,1,0,5,2,4,5,3,Banque et Finance
+24,Féminin,G2,5,0,1,4,5,2,0,1,0,2,1,0,2,1,1,1,5,5,5,2,0,0,2,0,3,4,3,3,3,Comptabilité
+19,Féminin,C,5,5,3,4,4,2,1,0,2,1,1,0,1,1,5,4,2,1,1,0,2,0,0,2,4,4,4,3,1,Génie Civil
+16,Féminin,A,5,0,2,3,4,0,2,1,0,1,1,0,1,2,2,0,4,1,5,4,2,2,2,0,5,3,4,4,3,Banque et Finance
+24,Féminin,C,3,4,4,3,3,3,0,1,5,3,4,1,0,2,2,2,2,1,0,2,1,2,1,2,4,4,5,1,3,Génie Industriel et Maintenance
+17,Féminin,A,2,0,1,5,4,1,0,1,2,1,1,1,0,1,0,2,1,2,4,4,4,4,2,1,5,2,5,3,5,Négociation et Digitalisation de la Relation Client
+24,Masculin,D,3,3,1,5,4,0,1,0,0,2,2,1,1,1,0,2,2,0,4,1,0,2,5,5,4,5,2,3,4,Logistique et Transport
+22,Féminin,D,4,4,4,3,2,4,1,0,2,2,2,1,1,2,5,4,2,0,2,0,2,0,2,0,4,5,5,3,1,Génie Civil
+18,Masculin,E,4,5,2,3,4,1,4,1,0,2,1,5,5,5,2,2,1,0,1,0,0,2,2,0,3,5,4,2,1,Réseaux et Télécommunications
+22,Féminin,F3,4,5,2,3,5,3,3,0,0,4,0,5,5,4,2,2,2,0,2,0,1,1,0,2,3,5,3,3,2,Réseaux et Télécommunications
+22,Féminin,E,5,5,3,2,4,1,4,2,4,4,4,2,1,0,0,1,0,2,1,2,2,2,2,2,3,4,3,2,2,Informatique et Automatisme Industriel
+17,Féminin,G1,3,2,0,4,3,2,1,1,1,2,2,1,1,2,1,2,3,5,4,2,2,0,1,1,5,4,1,3,1,Comptabilité
+22,Masculin,D,4,5,1,3,4,2,4,2,0,3,1,4,5,4,0,0,1,2,2,1,1,2,1,2,5,4,4,1,3,Réseaux et Télécommunications
+19,Masculin,C,4,4,4,3,3,1,3,1,5,4,3,2,1,1,1,2,2,2,2,1,1,2,0,1,4,5,3,1,2,Informatique et Automatisme Industriel
+18,Masculin,D,3,1,0,5,3,1,2,2,2,1,0,1,1,0,2,1,0,2,4,0,2,0,4,4,4,3,2,3,3,Logistique et Transport
+24,Féminin,C,3,2,1,4,4,2,5,3,3,3,0,2,5,1,0,1,2,2,1,2,1,2,2,2,4,5,5,1,3,Génie Logiciel
+18,Féminin,G1,2,1,1,4,5,1,1,0,1,2,2,1,0,0,1,0,0,2,4,5,5,4,2,0,5,3,3,5,5,Négociation et Digitalisation de la Relation Client
+16,Féminin,F2,5,2,2,3,3,3,4,5,1,1,1,2,5,0,2,0,0,1,0,1,1,0,0,2,5,5,5,2,3,Génie Logiciel
+19,Féminin,C,5,5,4,3,3,3,1,1,1,2,0,1,1,2,4,5,2,0,1,1,1,0,2,0,4,4,5,3,2,Génie Civil
+16,Féminin,A,3,2,2,5,4,2,2,1,2,1,0,0,1,2,0,1,2,2,3,5,4,4,1,1,5,1,3,5,3,Négociation et Digitalisation de la Relation Client
+19,Masculin,A,1,2,0,5,5,0,2,2,2,2,0,0,2,2,0,0,0,1,4,5,5,5,2,0,4,2,5,5,4,Négociation et Digitalisation de la Relation Client
+22,Masculin,G1,3,1,1,4,3,0,2,1,2,1,0,1,0,1,0,1,4,4,5,0,1,2,0,2,4,4,2,5,1,Comptabilité
+22,Féminin,F2,3,2,2,2,3,2,4,4,2,3,1,1,5,1,2,0,1,0,2,1,2,2,1,2,3,4,4,3,2,Génie Logiciel
+21,Féminin,G2,1,2,0,5,5,1,1,0,1,2,0,0,0,2,1,0,0,2,4,5,4,4,1,1,5,3,4,4,3,Négociation et Digitalisation de la Relation Client
+18,Féminin,E,5,4,3,2,2,3,0,2,3,5,5,2,1,2,1,1,0,0,0,0,1,0,2,2,3,4,5,3,3,Génie Industriel et Maintenance
+20,Masculin,E,5,5,4,4,4,3,0,2,0,1,2,0,0,0,5,5,1,2,2,0,1,2,1,1,4,5,5,3,2,Génie Civil
+24,Masculin,C,5,4,2,3,4,2,2,2,0,1,2,2,1,0,4,5,2,1,0,2,0,2,0,0,5,4,3,1,1,Génie Civil
+24,Féminin,E,5,4,2,2,3,3,5,1,4,4,4,2,1,0,1,2,2,2,1,0,0,0,0,0,5,5,3,2,1,Informatique et Automatisme Industriel
+19,Féminin,D,5,5,3,3,5,2,2,1,0,3,2,5,4,5,1,2,0,1,0,2,0,1,2,0,4,5,4,1,2,Réseaux et Télécommunications
+22,Masculin,G1,1,0,0,4,5,0,2,1,2,0,0,0,1,2,2,2,1,2,5,5,5,4,1,0,4,2,3,5,4,Négociation et Digitalisation de la Relation Client
+18,Masculin,A,2,2,2,5,5,2,2,0,2,0,1,2,1,2,0,0,0,0,4,5,4,5,1,1,4,2,5,4,3,Négociation et Digitalisation de la Relation Client
+23,Masculin,C,5,4,4,3,3,4,0,0,1,1,0,1,0,1,4,4,0,1,0,2,1,1,0,2,4,5,5,1,3,Génie Civil
+16,Masculin,D,4,5,3,4,4,3,3,2,5,4,3,2,0,2,1,0,0,1,0,0,1,0,0,2,4,5,4,1,2,Informatique et Automatisme Industriel
+16,Masculin,D,4,5,3,3,2,1,3,2,5,4,4,2,1,2,1,1,0,2,1,0,2,2,0,0,3,4,4,1,2,Informatique et Automatisme Industriel
+23,Masculin,D,4,4,3,2,4,4,0,2,2,1,0,0,1,0,4,5,2,2,0,1,0,2,1,0,4,5,5,2,3,Génie Civil
+18,Féminin,E,4,5,2,2,4,3,1,2,2,1,2,0,1,2,5,4,1,1,2,2,0,1,2,2,4,5,3,3,2,Génie Civil
+25,Masculin,A,4,2,1,3,5,1,2,2,1,0,1,0,1,1,1,0,1,0,3,2,0,1,5,5,4,3,1,4,3,Logistique et Transport
+20,Féminin,D,4,2,1,5,4,0,1,2,2,1,1,0,2,0,2,2,1,1,5,2,1,1,5,5,5,4,1,5,2,Logistique et Transport
+18,Masculin,G1,3,2,0,4,5,2,2,2,1,2,1,2,1,0,0,2,1,0,4,5,5,5,2,2,5,3,5,3,3,Négociation et Digitalisation de la Relation Client
+20,Masculin,A,3,2,0,4,4,1,0,1,1,2,1,0,2,2,1,1,4,5,4,1,1,2,2,1,5,5,3,3,3,Comptabilité
+23,Féminin,C,5,4,3,2,4,3,4,2,1,3,2,4,4,4,1,2,2,2,2,0,2,2,2,2,4,4,4,3,1,Réseaux et Télécommunications
+18,Féminin,E,4,5,3,4,4,2,0,0,2,1,2,1,0,0,5,4,1,2,0,2,2,1,0,2,4,5,4,3,2,Génie Civil
+17,Masculin,A,4,2,0,3,3,0,0,2,1,2,0,2,2,1,0,2,1,1,3,0,0,0,5,5,5,5,2,3,3,Logistique et Transport
+25,Féminin,G2,2,0,2,4,4,2,1,0,0,1,0,0,2,0,2,0,1,0,4,5,4,4,0,1,5,2,4,5,4,Négociation et Digitalisation de la Relation Client
+17,Masculin,D,5,1,0,3,3,2,0,0,2,0,0,0,0,2,1,2,4,0,5,3,1,0,1,0,5,3,3,5,3,Banque et Finance
+23,Masculin,C,4,5,4,3,3,2,1,2,2,2,0,1,2,0,5,4,0,1,0,0,0,2,1,0,4,5,5,2,2,Génie Civil
+16,Féminin,A,3,2,1,4,4,1,2,2,0,0,1,1,1,0,1,2,2,1,3,4,5,5,2,2,4,3,5,5,5,Négociation et Digitalisation de la Relation Client
+17,Féminin,E,5,5,3,4,3,3,1,1,1,2,2,2,0,0,4,4,2,1,1,1,1,1,1,1,5,5,3,1,3,Génie Civil
+16,Masculin,C,3,2,1,3,3,3,4,4,3,2,0,3,3,2,2,2,1,0,1,1,0,0,0,2,4,5,5,2,3,Génie Logiciel
+18,Masculin,A,3,0,1,4,5,1,1,0,2,0,1,2,2,2,1,0,0,1,3,4,5,5,2,0,4,2,3,5,3,Négociation et Digitalisation de la Relation Client
+16,Féminin,D,5,5,4,3,2,4,1,0,1,2,1,0,1,1,5,4,2,0,1,2,0,2,2,1,4,4,3,3,1,Génie Civil
+22,Masculin,G2,3,0,1,4,3,1,0,0,0,2,2,2,0,0,2,2,3,5,4,0,0,0,0,0,5,4,2,4,3,Comptabilité
+24,Féminin,G2,4,0,1,4,5,0,2,2,0,0,2,1,0,0,1,1,4,0,5,4,0,1,2,2,4,2,5,3,4,Banque et Finance
+18,Masculin,C,4,5,1,2,4,3,3,2,2,3,1,4,5,4,0,1,0,0,0,2,1,0,1,0,3,5,5,2,1,Réseaux et Télécommunications
+18,Masculin,G1,3,0,0,5,4,0,1,1,1,0,0,1,0,1,1,2,2,2,3,4,4,5,1,0,4,3,5,3,3,Négociation et Digitalisation de la Relation Client
+20,Féminin,A,1,0,1,4,5,0,0,1,0,0,2,1,1,0,2,2,2,0,4,4,4,5,1,0,4,1,3,4,3,Négociation et Digitalisation de la Relation Client
+18,Masculin,C,4,4,1,3,4,2,3,1,1,2,0,4,4,4,1,2,2,1,0,1,0,1,1,2,4,4,4,1,2,Réseaux et Télécommunications
+25,Masculin,A,4,0,1,5,4,2,1,0,1,0,0,2,2,1,2,0,4,2,5,4,0,1,0,2,4,2,3,3,4,Banque et Finance
+25,Masculin,G1,3,1,1,5,4,0,2,0,1,0,2,2,2,2,1,0,0,1,5,5,4,4,0,2,5,3,4,5,4,Négociation et Digitalisation de la Relation Client
+25,Féminin,D,4,5,3,4,4,2,3,0,4,5,5,2,0,2,1,2,0,2,2,0,1,0,1,2,3,4,4,2,1,Informatique et Automatisme Industriel
+16,Masculin,A,3,1,1,3,3,2,0,1,2,2,2,0,0,0,2,1,0,1,5,2,2,2,5,4,5,3,3,5,3,Logistique et Transport
+23,Masculin,C,5,5,2,2,4,1,5,1,5,5,4,2,0,2,1,0,2,2,2,1,2,1,2,2,5,4,4,3,2,Informatique et Automatisme Industriel
+21,Masculin,D,4,2,2,5,4,2,0,1,2,2,0,1,2,2,1,2,2,0,3,0,2,1,5,4,5,3,2,3,4,Logistique et Transport
+24,Féminin,A,1,1,1,5,5,2,1,1,1,2,2,0,0,1,1,2,2,2,4,5,5,4,2,0,4,3,3,5,5,Négociation et Digitalisation de la Relation Client
+22,Masculin,A,3,1,2,4,4,1,0,0,1,2,0,0,1,1,0,0,0,1,3,1,0,1,4,4,5,5,1,3,2,Logistique et Transport
+23,Féminin,D,4,4,1,3,5,2,5,4,1,2,2,3,3,1,0,1,0,1,1,0,0,0,0,1,4,5,4,1,3,Génie Logiciel
+21,Féminin,F2,4,4,2,3,5,2,3,1,0,2,1,4,5,4,1,0,1,2,2,2,2,0,1,0,3,4,3,2,1,Réseaux et Télécommunications
+19,Féminin,A,4,0,1,4,3,2,1,0,1,1,0,0,2,1,0,2,4,1,5,2,2,0,0,1,4,1,3,4,3,Banque et Finance
+22,Féminin,F2,4,4,2,4,4,3,2,1,0,2,2,5,5,5,0,1,2,0,0,0,0,2,0,0,5,5,5,2,1,Réseaux et Télécommunications
+21,Masculin,G2,4,2,1,4,4,1,0,2,0,1,2,0,2,0,1,2,5,5,4,0,2,0,2,2,4,4,2,3,3,Comptabilité
+22,Féminin,A,4,1,2,5,3,0,0,1,2,1,1,1,2,0,0,0,3,4,4,2,0,2,0,1,5,5,2,5,2,Comptabilité
+21,Masculin,G2,5,0,0,5,3,1,2,0,1,0,0,0,2,2,1,0,5,5,5,1,0,1,0,2,3,4,1,4,2,Comptabilité
+25,Féminin,C,4,4,3,3,3,2,0,0,5,3,4,2,2,0,1,0,2,0,0,2,2,1,2,1,3,4,3,3,2,Génie Industriel et Maintenance
+18,Masculin,D,3,5,3,2,3,3,1,1,5,3,5,0,0,0,2,1,1,0,0,1,1,1,1,2,5,4,5,2,2,Génie Industriel et Maintenance
+19,Masculin,C,5,4,4,2,3,3,2,2,2,2,1,2,0,1,4,5,2,1,1,1,2,0,2,1,4,5,4,1,3,Génie Civil
+16,Féminin,C,4,4,2,3,3,3,3,1,5,5,4,3,2,2,1,1,0,1,0,1,2,2,0,2,5,4,4,2,2,Informatique et Automatisme Industriel
+18,Masculin,G1,2,2,2,4,3,0,1,2,1,0,1,2,0,1,0,0,1,2,4,1,1,2,4,5,4,4,3,3,2,Logistique et Transport
+17,Masculin,D,5,4,2,4,4,3,4,2,4,4,3,3,2,1,0,0,0,0,0,1,2,0,2,0,4,5,4,2,3,Informatique et Automatisme Industriel
+25,Féminin,A,3,2,0,4,4,2,2,1,0,1,2,2,2,2,0,1,1,2,5,0,1,1,5,4,4,5,3,5,3,Logistique et Transport
+23,Masculin,D,5,5,2,4,3,1,2,2,3,5,5,1,2,2,3,2,1,2,2,2,1,0,0,1,3,5,3,1,1,Génie Industriel et Maintenance
+18,Masculin,D,4,3,2,4,3,1,0,0,0,2,1,2,2,1,0,1,2,1,4,1,0,2,5,5,5,5,1,4,4,Logistique et Transport
+24,Féminin,A,1,0,2,5,5,2,2,0,2,1,0,1,0,2,0,0,1,1,3,4,4,4,1,2,4,1,3,3,5,Négociation et Digitalisation de la Relation Client
+18,Masculin,F3,5,2,2,4,5,2,4,5,3,3,0,3,4,1,2,2,1,1,2,1,0,0,0,0,4,4,4,3,2,Génie Logiciel
+24,Masculin,F2,4,4,3,2,4,3,5,0,4,5,3,4,0,1,1,1,1,1,2,2,2,1,0,0,3,4,3,1,3,Informatique et Automatisme Industriel
+25,Féminin,G1,2,1,1,5,4,1,0,2,1,2,0,0,2,0,1,0,0,1,5,4,4,5,0,1,4,2,3,5,4,Négociation et Digitalisation de la Relation Client
+23,Masculin,F3,5,4,2,4,4,2,4,1,5,4,5,4,0,0,2,1,2,2,2,0,0,0,0,0,5,5,3,1,1,Informatique et Automatisme Industriel
+17,Masculin,G2,2,2,2,5,4,2,2,2,0,1,1,0,2,1,1,2,1,2,5,5,4,4,1,0,5,3,5,3,4,Négociation et Digitalisation de la Relation Client
+25,Féminin,E,5,4,3,3,3,3,0,1,1,2,2,1,1,1,5,5,1,0,1,0,1,1,2,0,5,5,3,3,1,Génie Civil
+24,Féminin,G2,3,0,2,4,3,0,2,0,0,1,0,1,1,1,2,2,3,4,4,1,0,2,0,1,5,4,1,4,2,Comptabilité
+22,Masculin,C,5,5,4,4,3,3,1,1,5,5,5,0,1,1,3,0,0,0,1,2,1,0,0,2,4,5,5,2,1,Génie Industriel et Maintenance
+22,Féminin,C,5,4,2,3,4,1,1,2,5,4,4,1,2,1,2,2,1,2,0,2,1,1,2,2,5,4,3,2,2,Génie Industriel et Maintenance
+22,Féminin,G2,2,2,0,5,4,2,2,2,2,2,1,0,2,2,2,1,2,0,3,5,4,5,1,2,4,2,3,4,4,Négociation et Digitalisation de la Relation Client
+18,Féminin,D,3,1,2,4,3,0,2,0,1,2,2,2,2,2,0,0,0,1,4,0,0,2,4,5,5,5,2,4,4,Logistique et Transport
+24,Féminin,A,2,1,0,3,5,0,0,2,1,2,2,2,2,0,0,0,1,0,3,0,1,1,4,4,4,5,2,5,2,Logistique et Transport
+25,Masculin,D,4,2,0,3,4,0,0,0,2,2,0,1,2,2,2,0,4,2,5,2,0,0,1,2,5,1,4,3,3,Banque et Finance
+22,Masculin,D,2,3,0,5,5,0,2,0,2,0,0,0,0,1,1,0,2,0,4,1,2,2,4,4,4,3,2,3,2,Logistique et Transport
+25,Masculin,D,4,2,3,2,4,1,4,5,2,1,0,3,3,0,0,1,0,2,1,0,0,1,0,0,5,5,4,3,2,Génie Logiciel
+17,Féminin,D,3,3,2,4,4,1,2,0,2,1,2,0,2,0,2,1,0,1,5,0,0,0,4,5,5,5,1,3,2,Logistique et Transport
+17,Masculin,G2,2,1,2,4,4,0,2,2,2,1,1,1,0,2,0,1,1,2,4,5,4,4,0,0,5,3,5,5,5,Négociation et Digitalisation de la Relation Client
+25,Féminin,D,4,4,3,4,2,2,1,0,1,1,1,0,0,2,4,5,1,2,0,2,1,0,2,1,4,5,3,2,2,Génie Civil
+19,Féminin,A,5,2,1,3,4,2,2,1,2,1,0,2,2,0,1,2,4,1,5,4,0,1,2,0,5,3,5,5,5,Banque et Finance
+18,Masculin,E,5,5,3,3,3,4,2,0,2,2,0,0,1,1,4,4,2,2,2,0,1,2,2,0,5,5,4,2,1,Génie Civil
+22,Féminin,D,5,4,3,3,3,3,5,3,3,1,0,2,3,1,2,2,0,2,1,1,1,0,0,0,4,5,5,2,2,Génie Logiciel
+16,Masculin,D,4,4,4,2,4,3,3,0,5,4,4,4,1,2,2,0,2,0,2,0,2,0,0,2,3,5,4,2,1,Informatique et Automatisme Industriel
+21,Masculin,G2,4,0,0,3,5,0,0,1,1,2,2,0,2,0,0,0,4,1,5,4,2,1,2,2,5,2,5,3,5,Banque et Finance
+25,Féminin,E,5,4,2,4,3,1,0,1,3,5,5,2,1,2,1,2,2,0,2,1,2,1,1,1,5,5,3,1,2,Génie Industriel et Maintenance
+25,Féminin,G1,1,1,0,4,5,0,1,1,2,2,1,2,0,1,2,2,2,2,5,5,4,5,0,1,5,1,4,5,3,Négociation et Digitalisation de la Relation Client
+20,Masculin,G2,4,0,0,3,5,1,2,1,0,2,2,1,2,0,2,2,5,0,4,2,0,0,2,1,4,1,5,3,3,Banque et Finance
+24,Masculin,F3,4,4,1,3,5,2,3,2,0,4,0,4,5,4,0,1,0,0,1,2,1,1,2,2,4,5,5,2,2,Réseaux et Télécommunications
+18,Féminin,F2,4,5,2,3,4,3,3,1,5,4,5,2,2,2,0,2,0,1,0,0,2,2,2,0,5,5,4,1,1,Informatique et Automatisme Industriel
+22,Féminin,G1,2,2,2,5,3,0,2,1,2,2,0,0,1,0,2,0,1,1,3,1,0,0,5,4,4,3,2,3,4,Logistique et Transport
+24,Masculin,A,3,0,0,4,3,1,0,0,1,1,0,2,2,1,2,0,4,5,4,1,0,1,0,1,3,5,2,5,1,Comptabilité
+21,Féminin,G2,5,2,2,4,4,0,1,0,2,0,1,0,2,0,2,2,5,1,4,4,0,1,0,2,4,3,4,3,5,Banque et Finance
+24,Féminin,A,4,0,1,5,3,1,2,0,0,0,0,2,2,2,1,0,3,4,5,0,1,1,1,2,4,4,3,4,2,Comptabilité
+16,Féminin,F3,3,4,2,3,4,1,4,2,0,4,1,5,4,5,1,2,0,2,1,0,0,1,1,0,4,5,3,1,3,Réseaux et Télécommunications
+22,Masculin,D,5,4,1,3,5,1,3,2,0,4,1,5,4,5,0,0,2,2,0,1,0,0,1,1,4,4,4,1,2,Réseaux et Télécommunications
+18,Féminin,C,5,4,4,2,4,2,1,2,5,5,4,0,1,2,2,2,1,1,2,1,0,0,0,0,5,4,5,3,1,Génie Industriel et Maintenance
+24,Féminin,F2,4,5,1,3,4,2,2,1,1,3,0,4,5,5,1,0,2,0,2,2,1,0,0,2,5,4,3,1,1,Réseaux et Télécommunications
+21,Masculin,A,3,1,1,5,4,2,1,2,2,1,0,2,2,0,2,1,1,2,3,4,4,5,2,1,4,3,3,4,5,Négociation et Digitalisation de la Relation Client
+22,Masculin,G2,4,1,0,5,5,0,0,0,2,0,0,0,2,1,0,1,5,4,5,2,0,1,0,0,5,3,3,5,3,Comptabilité
+17,Masculin,C,5,5,4,3,4,3,4,2,4,4,3,3,0,2,2,2,1,0,1,2,0,0,0,1,3,5,3,3,2,Informatique et Automatisme Industriel
+25,Masculin,G2,4,0,2,4,3,2,1,1,1,0,1,0,0,0,1,1,4,2,4,4,2,1,2,1,4,1,3,4,5,Banque et Finance
+20,Féminin,E,4,5,2,3,2,4,2,1,0,1,2,2,0,0,4,5,0,2,0,1,1,0,1,0,5,5,3,1,3,Génie Civil
+22,Féminin,C,4,4,3,2,2,3,1,2,5,4,4,0,0,1,2,2,1,0,2,2,2,0,1,0,5,5,5,3,2,Génie Industriel et Maintenance
+22,Masculin,G1,4,1,0,4,4,0,1,2,1,2,2,0,2,2,2,1,0,0,3,2,0,0,4,4,5,5,3,3,4,Logistique et Transport
+18,Féminin,G2,2,2,1,3,5,1,1,2,0,0,2,0,1,1,1,0,0,0,5,1,2,1,4,5,5,4,1,4,4,Logistique et Transport
+22,Féminin,G1,3,1,2,5,5,1,2,2,0,0,0,1,1,0,1,1,3,4,4,0,2,2,1,1,3,5,1,4,1,Comptabilité
+16,Féminin,A,3,2,0,5,5,2,2,0,2,1,1,0,2,2,2,1,0,1,3,4,5,5,1,1,4,1,4,4,4,Négociation et Digitalisation de la Relation Client
+21,Masculin,C,5,4,4,4,4,2,0,1,2,2,0,1,2,0,5,4,2,1,0,2,1,1,2,2,5,4,4,2,1,Génie Civil
+18,Masculin,G2,4,1,1,4,5,0,2,2,2,1,1,2,2,1,1,2,3,5,5,2,0,0,1,2,5,3,2,5,1,Comptabilité
+16,Féminin,C,5,5,3,3,3,1,0,1,5,3,5,1,0,0,2,1,0,0,2,2,0,1,0,1,3,4,5,2,1,Génie Industriel et Maintenance
+22,Féminin,D,3,2,1,5,3,0,1,0,2,1,1,1,0,2,0,2,0,2,3,2,1,1,5,4,4,4,3,5,4,Logistique et Transport
+20,Féminin,F3,5,5,2,4,4,2,5,0,4,5,5,2,1,2,0,2,2,1,0,2,2,1,2,0,5,5,4,2,3,Informatique et Automatisme Industriel
+20,Masculin,G1,2,0,2,5,4,1,1,0,2,1,1,2,0,2,2,1,1,1,5,4,4,5,2,1,4,1,4,5,5,Négociation et Digitalisation de la Relation Client
+22,Masculin,F2,5,4,2,3,4,3,3,0,4,4,5,2,1,1,1,2,1,1,2,0,0,0,0,0,5,5,3,2,2,Informatique et Automatisme Industriel
+22,Féminin,C,4,5,3,4,2,3,1,0,1,1,0,2,0,0,4,4,1,1,0,1,1,0,0,1,5,4,4,3,2,Génie Civil
+22,Masculin,E,5,4,4,4,2,2,1,1,4,4,5,1,2,2,2,0,1,0,2,1,0,0,0,0,3,5,4,2,2,Génie Industriel et Maintenance
+20,Féminin,F3,4,3,1,2,4,2,4,3,2,2,0,3,5,2,0,0,0,2,1,0,0,0,2,1,5,4,5,2,3,Génie Logiciel
+24,Masculin,C,5,5,2,2,4,1,2,1,1,2,0,5,4,5,0,1,2,0,0,1,1,1,0,0,3,5,4,3,1,Réseaux et Télécommunications
+25,Masculin,D,5,1,1,5,5,2,1,1,2,0,0,0,2,2,2,1,5,0,5,2,0,0,1,2,4,1,5,3,4,Banque et Finance
+22,Masculin,D,3,2,2,3,3,1,4,5,1,2,1,2,5,2,2,2,1,2,2,2,0,1,2,0,4,5,5,1,4,Génie Logiciel
+17,Masculin,E,4,5,4,3,3,2,1,1,2,1,2,2,2,2,4,5,1,2,0,1,1,2,0,1,5,5,4,1,1,Génie Civil
+18,Masculin,F3,3,4,2,2,5,2,5,5,1,3,2,2,4,0,2,2,2,2,0,1,2,0,0,0,3,4,5,1,3,Génie Logiciel
+24,Masculin,D,5,4,4,4,3,1,0,2,5,3,5,2,1,2,1,1,2,2,0,0,0,0,0,2,3,4,3,1,1,Génie Industriel et Maintenance
+19,Masculin,F2,5,4,3,4,4,3,4,0,4,4,3,2,2,2,1,2,2,0,1,0,2,2,2,1,3,5,5,3,1,Informatique et Automatisme Industriel
+21,Masculin,C,4,4,2,4,2,2,3,1,4,5,4,3,0,1,0,2,2,0,0,2,2,1,2,1,5,4,5,3,3,Informatique et Automatisme Industriel
+18,Féminin,G2,5,0,0,5,5,2,0,0,1,2,0,1,1,1,0,2,4,2,4,3,2,2,1,2,4,1,4,3,3,Banque et Finance
+22,Masculin,F3,5,4,2,3,3,3,3,0,5,4,4,2,2,0,1,1,2,1,1,2,0,0,2,0,5,4,3,2,3,Informatique et Automatisme Industriel
+23,Féminin,C,4,4,2,3,2,2,2,0,0,2,2,1,1,2,4,5,2,0,2,2,0,0,2,1,4,4,3,2,2,Génie Civil
+23,Féminin,A,4,0,1,4,5,1,2,1,0,2,2,0,0,2,0,1,5,0,5,3,2,0,2,0,4,1,5,3,3,Banque et Finance
+16,Masculin,D,4,2,0,5,5,1,0,1,2,0,0,1,1,2,2,2,4,0,4,2,1,2,0,2,4,1,4,3,4,Banque et Finance
+21,Masculin,G2,5,0,1,5,4,2,0,2,2,2,2,2,2,0,0,1,4,5,5,0,0,0,0,2,4,4,2,3,1,Comptabilité
+21,Masculin,F2,4,5,2,3,2,2,2,0,5,3,5,1,1,1,2,0,0,2,2,2,1,0,1,2,5,4,4,3,2,Génie Industriel et Maintenance
+21,Masculin,D,5,5,4,2,3,3,0,2,2,1,1,1,1,1,4,4,1,2,2,0,1,0,2,0,4,5,3,3,2,Génie Civil
+24,Féminin,D,3,1,2,5,5,0,2,2,0,2,0,1,2,1,2,0,0,0,3,1,0,2,5,4,4,4,1,3,2,Logistique et Transport
+20,Masculin,D,4,4,3,4,2,3,1,1,2,2,0,0,0,0,5,4,0,2,1,2,2,2,1,2,5,5,5,2,2,Génie Civil
+24,Féminin,A,5,1,1,5,4,0,1,2,2,1,1,2,0,1,0,2,3,5,4,1,0,0,1,1,4,4,1,5,2,Comptabilité
+22,Masculin,A,3,2,2,5,5,1,0,0,0,2,2,1,0,0,1,0,5,4,4,0,2,2,2,1,4,3,1,3,2,Comptabilité
+25,Féminin,G2,1,2,1,5,5,0,1,1,0,2,1,0,0,1,1,2,1,2,3,5,5,4,1,0,5,2,5,4,4,Négociation et Digitalisation de la Relation Client
+23,Masculin,A,2,1,0,5,5,0,0,1,2,2,0,1,2,2,0,0,1,0,5,4,5,4,1,2,5,3,5,3,5,Négociation et Digitalisation de la Relation Client
+18,Masculin,F3,5,5,4,2,2,2,0,2,5,5,4,1,0,1,3,2,2,0,2,1,0,1,2,0,3,4,4,3,1,Génie Industriel et Maintenance
+16,Féminin,C,5,5,4,3,3,3,1,2,2,1,2,0,0,0,5,4,2,1,2,0,2,0,0,1,5,4,4,3,1,Génie Civil
+19,Féminin,F2,3,4,2,2,4,1,0,1,5,5,4,0,2,0,1,0,0,0,1,0,1,0,1,1,5,4,4,1,3,Génie Industriel et Maintenance
+20,Féminin,D,3,5,2,2,2,1,1,2,5,5,5,1,0,2,2,0,2,1,0,2,2,1,0,2,4,4,5,2,3,Génie Industriel et Maintenance
+25,Masculin,G1,3,2,0,3,4,1,0,0,0,2,2,1,2,2,2,1,0,2,3,0,1,1,4,4,4,5,2,5,4,Logistique et Transport
+24,Féminin,F3,5,5,3,2,3,3,1,2,3,3,4,0,2,0,2,0,2,0,1,0,1,0,2,0,3,4,3,3,2,Génie Industriel et Maintenance
+20,Masculin,D,3,2,3,3,3,3,5,4,1,3,2,2,5,1,1,1,0,2,0,1,2,2,1,2,4,5,5,2,4,Génie Logiciel
+24,Masculin,A,2,2,2,5,5,2,2,1,2,1,1,2,0,1,1,0,1,0,3,5,4,4,2,1,4,1,4,3,5,Négociation et Digitalisation de la Relation Client
+19,Féminin,C,5,5,4,4,4,2,2,0,0,2,1,1,2,1,5,5,1,2,0,2,0,2,2,2,4,4,3,3,3,Génie Civil
+21,Féminin,G1,2,2,1,4,5,0,2,0,2,1,1,0,2,2,2,0,0,2,4,5,5,5,2,1,5,1,4,3,5,Négociation et Digitalisation de la Relation Client
+25,Féminin,A,5,2,1,3,5,0,2,1,2,2,2,2,2,0,1,2,5,2,4,3,0,1,2,1,4,2,4,3,5,Banque et Finance
+20,Masculin,D,5,4,2,2,2,2,1,2,1,2,2,1,0,2,5,4,2,2,0,1,0,0,1,0,4,4,4,3,2,Génie Civil
+18,Masculin,G2,1,1,1,4,4,0,1,1,1,1,2,2,2,0,1,2,1,1,5,4,4,5,0,0,5,3,5,4,5,Négociation et Digitalisation de la Relation Client
+23,Féminin,D,5,2,0,5,5,0,1,1,1,2,0,0,0,2,2,2,4,1,4,4,2,2,1,0,5,2,3,3,3,Banque et Finance
+17,Masculin,G1,3,3,0,4,5,1,0,0,0,1,2,0,0,0,1,1,1,0,3,0,0,2,4,4,5,3,1,3,4,Logistique et Transport
+18,Masculin,G1,5,2,1,4,5,1,2,0,0,0,0,0,2,2,2,0,4,5,5,2,1,0,2,2,5,4,3,5,1,Comptabilité
+19,Féminin,A,4,2,2,5,3,2,0,2,1,1,1,2,1,2,0,1,5,0,5,3,1,2,1,1,5,2,3,5,3,Banque et Finance
+18,Féminin,E,4,4,3,3,3,2,2,0,1,2,2,2,2,2,4,4,0,0,0,0,0,1,0,1,5,4,5,1,1,Génie Civil
+17,Féminin,G2,4,1,2,5,5,0,2,1,2,2,2,2,1,0,1,1,5,4,4,1,0,1,1,1,3,5,2,4,1,Comptabilité
+20,Féminin,D,3,4,3,4,3,3,2,1,5,3,4,0,2,2,3,1,2,1,2,0,0,1,2,0,3,4,4,2,1,Génie Industriel et Maintenance
+19,Masculin,G2,2,1,2,5,3,0,0,1,1,2,1,0,2,1,0,0,1,0,3,2,1,1,4,4,4,3,1,5,3,Logistique et Transport
+23,Masculin,A,5,2,0,3,4,2,2,0,2,2,2,0,0,1,0,0,4,2,4,4,1,0,0,2,5,2,5,5,3,Banque et Finance
+17,Féminin,C,5,5,3,2,3,2,2,0,0,1,1,1,0,0,4,4,1,0,2,0,0,2,2,1,4,5,3,2,1,Génie Civil
+25,Masculin,D,5,5,2,4,2,1,3,2,4,5,3,3,1,2,1,0,0,2,1,0,1,1,2,0,3,4,4,3,1,Informatique et Automatisme Industriel
+25,Masculin,F3,5,2,1,3,5,2,5,4,3,1,1,2,5,2,0,0,1,1,2,1,2,1,2,1,4,5,4,2,3,Génie Logiciel
+17,Féminin,G2,5,1,0,4,4,0,2,0,0,1,2,2,2,2,0,0,4,5,4,2,2,2,0,1,3,4,2,3,1,Comptabilité
+24,Masculin,D,3,4,3,3,4,2,5,3,2,2,1,3,3,2,0,1,2,0,2,2,0,0,1,1,4,5,4,3,2,Génie Logiciel
+23,Féminin,G1,2,2,0,5,5,1,1,0,2,1,1,2,2,2,2,1,0,1,5,0,2,2,5,5,4,4,3,4,3,Logistique et Transport
+20,Féminin,F2,3,5,3,3,5,2,4,0,2,2,1,5,5,5,2,2,1,1,1,0,0,2,0,0,4,5,5,3,1,Réseaux et Télécommunications
+16,Féminin,A,3,1,0,5,4,0,0,2,2,2,0,1,0,0,0,0,5,4,5,2,2,2,1,1,3,5,3,4,1,Comptabilité
+18,Féminin,C,4,5,4,2,2,4,0,2,1,2,0,0,2,1,4,4,1,2,2,0,1,2,0,0,5,5,4,3,3,Génie Civil
+23,Masculin,D,5,4,2,2,4,3,1,2,1,2,1,0,1,0,4,5,2,1,0,0,2,1,2,0,4,5,3,2,3,Génie Civil
+23,Masculin,A,3,2,2,3,5,0,0,2,0,1,1,1,2,2,1,0,2,0,5,1,2,2,5,5,4,5,2,5,4,Logistique et Transport
+17,Masculin,D,5,4,2,3,3,3,1,2,1,1,0,1,2,2,5,4,1,2,0,2,1,2,1,1,4,5,4,3,2,Génie Civil
+24,Masculin,G2,2,3,1,5,3,1,2,1,1,1,0,1,0,2,2,2,1,1,4,0,2,1,5,5,5,4,2,3,3,Logistique et Transport
+24,Féminin,G1,2,1,2,5,5,1,1,1,1,0,0,1,1,1,1,0,0,0,4,5,5,5,2,0,5,3,3,4,3,Négociation et Digitalisation de la Relation Client
+24,Masculin,E,3,5,2,3,5,3,4,1,0,4,2,4,5,4,1,1,1,1,1,2,2,0,1,2,5,4,4,1,1,Réseaux et Télécommunications
+23,Masculin,D,4,5,2,3,4,4,2,0,2,1,2,2,1,2,5,4,1,1,0,1,0,1,2,1,5,5,4,1,2,Génie Civil
+23,Féminin,E,4,4,4,2,3,2,0,0,4,5,5,2,1,0,2,1,1,0,0,2,1,2,1,0,4,4,4,1,3,Génie Industriel et Maintenance
+23,Féminin,G2,3,1,1,5,5,2,2,2,0,0,0,1,0,2,2,2,2,1,4,5,5,5,0,1,5,3,4,3,3,Négociation et Digitalisation de la Relation Client
+18,Féminin,C,3,4,3,2,4,2,4,5,2,1,2,3,4,2,1,1,0,0,2,1,1,0,0,1,3,5,4,3,3,Génie Logiciel
+21,Masculin,G2,3,2,2,5,4,0,2,0,1,1,1,1,0,2,2,1,1,1,4,4,4,4,1,2,5,1,4,3,3,Négociation et Digitalisation de la Relation Client
+20,Masculin,A,5,2,2,5,3,2,1,0,0,1,2,1,1,0,2,0,4,4,4,2,0,0,2,2,5,3,1,3,2,Comptabilité
+21,Masculin,F3,4,2,2,2,5,2,5,3,2,2,0,1,4,0,2,0,2,2,2,0,0,1,0,0,5,4,4,3,2,Génie Logiciel
+20,Féminin,A,1,0,2,4,5,1,2,1,0,0,0,0,1,1,1,2,2,2,5,4,5,5,1,2,5,1,4,3,5,Négociation et Digitalisation de la Relation Client
+20,Masculin,G1,1,2,1,4,5,2,0,2,0,0,0,1,1,0,0,0,2,1,5,5,5,4,0,2,5,3,4,3,3,Négociation et Digitalisation de la Relation Client
+16,Masculin,E,4,4,4,3,2,3,1,0,2,2,1,1,2,1,5,4,1,1,0,1,1,2,2,1,4,4,5,3,3,Génie Civil
+17,Féminin,E,4,4,2,3,2,1,1,0,4,3,4,0,2,2,2,2,1,0,2,1,2,2,1,2,4,4,3,1,2,Génie Industriel et Maintenance
+22,Féminin,F3,4,4,3,2,4,1,2,1,2,4,2,5,5,4,1,0,2,1,0,1,0,1,2,1,5,5,3,1,1,Réseaux et Télécommunications
+20,Masculin,D,4,5,3,2,2,3,0,0,1,2,2,1,1,0,5,5,2,1,1,2,2,1,2,2,4,4,5,2,1,Génie Civil
+25,Masculin,F3,3,5,1,4,5,2,3,1,2,4,1,4,4,4,0,0,0,1,2,1,2,2,1,1,5,4,3,2,2,Réseaux et Télécommunications
+18,Féminin,E,4,4,3,3,4,3,0,0,1,1,1,0,1,2,4,5,2,1,0,1,1,1,2,1,5,5,5,2,3,Génie Civil
+16,Masculin,F2,4,4,3,3,2,3,5,2,5,5,4,3,0,2,2,2,0,1,2,0,0,2,1,0,4,5,5,3,3,Informatique et Automatisme Industriel
+21,Féminin,G1,4,0,2,5,4,2,1,0,0,1,2,1,0,2,0,2,3,5,5,0,0,2,2,0,4,4,1,4,1,Comptabilité
+24,Masculin,D,5,4,3,4,2,4,2,0,0,2,0,2,0,2,5,5,2,2,1,1,0,2,2,0,5,4,4,1,1,Génie Civil
+23,Masculin,E,5,5,3,3,4,1,3,0,1,4,1,4,5,5,2,2,1,0,0,2,0,0,1,0,4,5,5,3,3,Réseaux et Télécommunications
+20,Masculin,D,4,2,1,3,3,1,5,5,1,3,1,2,5,0,2,1,1,0,1,2,2,2,2,0,5,4,5,2,2,Génie Logiciel
+25,Masculin,A,5,2,0,3,5,0,1,1,1,0,0,2,2,1,1,0,4,1,5,4,2,0,2,1,4,1,4,4,4,Banque et Finance
+17,Féminin,G2,3,2,2,5,3,1,2,2,0,2,1,0,1,1,0,2,5,4,5,2,1,2,0,0,5,4,1,5,2,Comptabilité
+18,Féminin,D,4,4,3,3,2,3,2,0,0,1,2,0,1,2,5,4,1,0,0,2,2,1,2,0,4,5,3,1,3,Génie Civil
+21,Masculin,C,4,4,2,2,2,1,3,1,4,4,3,4,2,1,2,1,2,2,2,2,1,0,1,0,5,4,3,1,3,Informatique et Automatisme Industriel
+24,Masculin,D,5,4,4,3,4,2,0,1,5,3,4,1,0,0,1,2,0,0,0,0,0,2,2,0,3,4,4,3,2,Génie Industriel et Maintenance
+20,Féminin,F3,4,4,4,4,3,2,3,0,5,4,4,3,2,2,0,2,2,1,0,2,0,1,2,1,5,4,4,2,1,Informatique et Automatisme Industriel
+21,Féminin,D,4,0,1,4,4,1,1,1,1,2,0,2,1,1,1,0,4,2,4,3,0,0,1,1,5,2,3,5,3,Banque et Finance
+19,Masculin,F2,5,3,1,3,4,3,4,5,3,2,1,2,4,2,2,1,1,0,2,2,2,1,1,1,3,5,4,2,4,Génie Logiciel
+18,Masculin,D,4,4,3,4,4,2,0,1,3,4,4,0,0,0,3,2,0,0,1,2,0,0,1,1,4,4,5,2,3,Génie Industriel et Maintenance
+16,Masculin,G1,3,1,1,3,3,0,2,0,0,1,2,0,1,1,0,1,0,1,3,2,0,0,4,5,4,5,1,5,3,Logistique et Transport
+25,Féminin,C,5,4,2,4,4,3,2,0,4,5,5,0,0,1,1,1,1,0,2,1,1,2,2,0,4,4,5,2,3,Génie Industriel et Maintenance
+22,Masculin,G1,1,0,0,5,4,0,2,1,0,1,2,2,2,0,0,0,0,1,5,4,4,5,1,1,5,1,5,5,4,Négociation et Digitalisation de la Relation Client
+24,Masculin,F2,5,4,3,4,4,3,1,0,5,5,4,0,2,0,1,2,2,0,0,2,1,1,0,0,3,4,5,1,1,Génie Industriel et Maintenance
+21,Féminin,F2,5,2,1,4,5,2,5,5,3,3,0,1,3,2,2,1,0,0,0,0,2,1,1,1,5,4,4,3,3,Génie Logiciel
+23,Masculin,F2,5,4,2,4,4,2,3,0,0,4,0,5,4,4,1,1,0,2,0,0,1,2,1,0,5,5,5,3,3,Réseaux et Télécommunications
+16,Masculin,F2,5,3,1,3,4,3,3,1,2,2,0,4,4,4,2,2,1,1,1,1,2,0,1,0,5,5,4,1,1,Réseaux et Télécommunications
+17,Masculin,D,4,2,0,3,4,0,1,2,0,1,2,0,0,0,2,0,0,2,3,1,0,0,4,5,5,5,2,4,4,Logistique et Transport
+21,Féminin,D,5,5,3,2,5,3,4,2,2,2,1,5,5,4,1,1,0,0,2,1,0,2,1,1,5,4,5,1,1,Réseaux et Télécommunications
+24,Masculin,F3,4,2,3,3,4,2,4,4,1,2,0,3,5,2,0,2,2,1,0,0,1,2,1,2,3,5,5,3,2,Génie Logiciel
+16,Masculin,D,4,2,1,3,5,1,5,5,2,1,1,1,5,2,1,0,2,1,2,2,0,2,2,0,5,4,4,3,4,Génie Logiciel
+24,Masculin,G2,2,1,2,4,5,2,0,1,2,2,2,0,0,2,1,0,0,2,5,5,5,4,2,0,4,1,4,5,5,Négociation et Digitalisation de la Relation Client
+16,Masculin,D,3,5,1,4,4,2,2,0,0,2,1,4,4,4,1,1,0,0,0,0,2,2,2,0,4,4,4,1,1,Réseaux et Télécommunications
+18,Féminin,A,2,1,1,4,4,2,0,0,0,0,2,1,1,0,0,2,0,0,4,4,4,5,1,1,5,1,3,3,4,Négociation et Digitalisation de la Relation Client
+24,Féminin,C,5,2,2,4,3,1,5,4,2,3,2,2,5,0,1,2,2,1,1,2,2,1,2,0,5,4,4,3,4,Génie Logiciel
+23,Féminin,D,5,0,0,4,3,2,0,2,2,0,2,2,1,1,2,0,4,1,5,3,0,2,1,1,5,2,3,3,4,Banque et Finance
+20,Masculin,G2,4,2,1,4,3,1,2,2,1,0,1,0,0,0,1,0,5,0,4,3,0,1,0,1,4,3,4,5,5,Banque et Finance
+23,Féminin,G2,4,0,0,3,5,0,2,0,0,0,0,0,1,1,2,0,4,0,4,2,0,0,0,1,5,2,4,3,5,Banque et Finance
+17,Féminin,G2,5,0,0,4,4,2,1,0,2,2,1,2,1,2,2,2,4,4,5,0,2,0,0,2,3,5,3,4,2,Comptabilité
+16,Masculin,G2,1,1,2,5,5,2,0,0,0,0,1,0,1,2,1,0,2,1,5,5,4,5,1,0,5,1,4,4,4,Négociation et Digitalisation de la Relation Client
+21,Féminin,G2,2,0,1,5,4,2,0,0,2,0,0,1,1,1,2,0,2,1,4,4,5,4,2,0,5,3,5,5,5,Négociation et Digitalisation de la Relation Client
+23,Masculin,A,4,0,2,5,5,2,0,1,2,1,0,0,0,0,1,2,5,0,5,3,0,0,1,2,5,3,3,4,5,Banque et Finance
+20,Féminin,D,4,5,4,3,3,4,1,1,0,2,2,1,0,0,5,4,1,1,0,1,2,0,1,1,4,4,4,2,3,Génie Civil
+17,Féminin,D,4,5,2,2,4,3,5,0,4,5,5,3,1,0,2,1,2,0,0,0,1,2,1,2,4,4,3,1,2,Informatique et Automatisme Industriel
+16,Masculin,D,5,4,2,2,3,3,4,3,3,3,0,2,4,1,1,0,1,1,2,1,2,2,0,0,3,4,4,3,2,Génie Logiciel
+24,Féminin,G1,3,2,2,5,4,1,2,0,2,1,2,2,1,1,0,2,0,0,3,5,5,4,0,0,5,3,3,3,3,Négociation et Digitalisation de la Relation Client
+17,Masculin,D,4,4,3,3,3,1,5,5,3,1,2,3,5,0,2,0,1,1,0,2,1,0,2,1,3,4,5,1,4,Génie Logiciel
+21,Féminin,G1,5,0,2,5,3,1,2,2,2,1,2,0,0,0,0,1,3,4,5,2,2,2,2,1,5,4,3,3,2,Comptabilité
+20,Masculin,G2,4,2,2,4,4,2,2,2,0,1,1,0,2,1,1,1,4,1,4,4,2,2,0,1,4,2,5,3,3,Banque et Finance
+25,Masculin,G2,2,2,0,4,4,2,2,2,2,2,1,2,0,2,0,0,2,1,3,5,5,4,0,0,5,3,3,3,4,Négociation et Digitalisation de la Relation Client
+18,Masculin,A,2,0,2,5,4,1,1,1,1,2,1,1,1,2,2,0,2,2,5,4,4,4,1,0,5,2,5,3,5,Négociation et Digitalisation de la Relation Client
+23,Masculin,D,4,4,4,2,4,4,0,1,1,1,1,1,1,0,5,5,1,1,2,1,1,2,1,0,5,5,5,1,2,Génie Civil
+17,Masculin,G1,2,3,2,3,4,1,2,0,1,1,1,1,1,1,0,1,2,0,4,0,1,1,5,4,5,3,2,5,3,Logistique et Transport
+20,Féminin,D,5,4,3,4,3,2,0,0,3,5,4,2,2,0,2,2,2,0,2,0,1,1,2,0,3,4,4,2,1,Génie Industriel et Maintenance
+22,Masculin,C,5,5,4,2,2,3,2,0,1,1,1,0,0,0,5,5,0,2,2,1,0,0,1,2,4,5,3,1,2,Génie Civil
+23,Masculin,D,4,5,2,2,4,2,3,1,4,5,3,2,1,0,2,0,0,1,1,1,0,1,0,2,5,4,3,3,3,Informatique et Automatisme Industriel
+17,Féminin,C,5,4,3,4,4,2,0,0,5,3,5,0,2,0,3,1,1,2,0,1,0,0,2,0,5,4,3,2,3,Génie Industriel et Maintenance
+22,Masculin,F2,3,5,3,2,4,3,4,2,2,3,1,5,5,5,1,0,1,2,2,0,2,1,1,2,3,5,5,2,3,Réseaux et Télécommunications
+20,Masculin,D,3,5,2,4,2,2,1,2,4,5,4,1,1,0,2,1,1,0,1,1,1,2,2,2,4,4,4,1,2,Génie Industriel et Maintenance
+16,Masculin,F3,5,4,3,3,3,3,5,3,2,1,1,2,4,1,1,2,2,0,2,1,1,2,0,0,3,5,4,1,2,Génie Logiciel
+17,Masculin,C,5,2,2,4,4,2,4,4,2,2,2,1,3,2,2,0,2,2,2,0,0,1,0,0,4,5,4,3,3,Génie Logiciel
+17,Masculin,F2,3,2,1,4,3,3,4,5,2,1,0,1,3,0,2,2,0,2,0,2,2,2,2,1,3,5,5,1,2,Génie Logiciel
+21,Féminin,D,4,2,0,5,5,1,2,2,0,2,0,1,1,1,2,2,5,1,5,2,1,2,0,1,5,3,4,5,4,Banque et Finance
+19,Masculin,D,3,1,0,5,4,0,1,0,1,2,2,1,2,2,0,2,0,2,5,1,2,1,4,5,5,4,1,4,2,Logistique et Transport
+20,Féminin,C,3,3,3,3,3,1,5,5,3,1,2,3,5,1,0,1,2,0,1,0,1,0,1,2,4,5,5,2,2,Génie Logiciel
+19,Masculin,C,5,4,2,4,4,1,1,2,3,5,5,1,0,2,1,2,2,0,1,2,0,0,0,1,3,4,3,1,1,Génie Industriel et Maintenance
+19,Masculin,F2,5,4,2,3,2,3,5,0,5,5,3,2,2,2,2,1,0,2,1,2,0,1,0,0,4,5,5,2,2,Informatique et Automatisme Industriel
+17,Masculin,G2,3,2,0,5,4,1,1,1,2,1,1,2,2,1,1,1,5,5,5,2,2,2,2,2,5,5,3,5,1,Comptabilité
+18,Masculin,F3,5,4,2,3,5,1,4,5,3,2,0,1,4,0,0,1,2,2,2,1,1,0,2,1,4,5,4,2,4,Génie Logiciel
+21,Masculin,G2,3,0,1,4,5,1,0,0,1,0,2,0,0,2,1,1,1,0,5,5,4,4,2,2,4,1,3,5,3,Négociation et Digitalisation de la Relation Client
+23,Féminin,G1,2,1,2,4,3,0,0,1,1,0,0,0,1,0,1,2,1,2,4,2,2,1,4,4,4,5,3,3,2,Logistique et Transport
+16,Masculin,C,5,5,4,2,2,1,1,2,4,3,5,1,1,0,1,0,2,2,1,2,2,0,0,0,3,5,3,3,2,Génie Industriel et Maintenance
+16,Féminin,A,3,0,0,5,3,2,1,2,1,2,0,1,2,0,0,0,3,4,5,2,1,2,0,2,3,5,1,3,3,Comptabilité
+23,Féminin,D,4,5,2,3,5,3,3,2,2,2,0,5,4,5,1,1,1,1,1,0,0,0,2,2,4,4,4,2,1,Réseaux et Télécommunications
+23,Féminin,F2,5,5,4,2,2,1,5,2,4,4,3,3,2,1,2,2,1,0,2,1,1,2,0,2,5,4,4,2,1,Informatique et Automatisme Industriel
+22,Masculin,C,4,5,4,4,2,2,3,0,4,5,3,4,2,1,2,0,0,1,2,0,2,2,0,0,4,4,4,3,3,Informatique et Automatisme Industriel
+16,Féminin,G2,2,3,1,3,4,2,0,2,2,2,2,2,1,1,0,2,1,2,4,0,2,2,5,4,4,3,3,4,2,Logistique et Transport
+25,Masculin,E,5,4,2,2,2,2,3,1,4,5,5,4,2,2,0,0,0,2,0,2,0,0,1,1,5,5,3,2,1,Informatique et Automatisme Industriel
+18,Masculin,C,3,3,1,2,5,1,4,3,3,2,1,3,5,1,2,2,2,2,2,1,2,1,0,1,3,5,5,3,3,Génie Logiciel
+17,Féminin,A,3,2,2,4,5,2,1,2,1,1,2,0,0,2,2,1,0,1,5,0,0,0,5,4,4,4,2,4,3,Logistique et Transport
+20,Masculin,A,5,2,2,3,3,2,1,2,2,0,2,1,1,0,1,2,5,0,4,3,1,0,0,0,5,2,5,5,3,Banque et Finance
+22,Féminin,A,3,0,0,5,3,0,0,1,0,2,2,1,0,0,2,2,4,4,4,2,2,0,0,0,4,5,3,4,2,Comptabilité
+25,Féminin,E,5,5,3,2,4,1,4,1,1,2,2,4,5,4,1,1,0,0,1,0,0,0,0,1,4,5,5,3,1,Réseaux et Télécommunications
+24,Masculin,D,4,5,3,4,3,1,0,2,3,4,4,0,2,0,3,2,0,0,0,0,0,1,1,2,5,4,4,1,3,Génie Industriel et Maintenance
+18,Masculin,D,3,4,3,3,2,2,2,1,3,5,5,2,2,0,2,0,0,0,0,1,1,0,2,1,3,5,3,1,3,Génie Industriel et Maintenance
+23,Masculin,A,5,1,1,5,3,0,0,1,2,2,2,2,0,0,2,0,5,4,4,1,2,0,2,0,3,5,2,5,2,Comptabilité
+21,Masculin,F3,4,2,2,3,5,2,4,4,1,3,2,3,4,2,2,1,1,1,2,2,1,1,0,0,4,5,4,2,4,Génie Logiciel
+21,Masculin,E,5,5,3,3,4,3,3,0,4,5,5,3,1,1,2,1,2,2,0,0,1,0,1,2,4,5,3,3,1,Informatique et Automatisme Industriel
+24,Masculin,G1,3,2,2,4,3,1,0,0,2,2,2,0,2,0,1,0,5,4,4,2,2,2,0,1,3,5,3,4,3,Comptabilité
+23,Féminin,A,3,1,1,5,5,0,0,0,0,1,0,1,1,1,2,2,2,1,4,4,4,5,2,1,5,3,3,3,5,Négociation et Digitalisation de la Relation Client
+25,Féminin,E,4,4,3,2,2,2,1,1,2,2,2,0,0,0,5,4,2,0,0,0,2,2,1,1,5,4,4,3,3,Génie Civil
+21,Féminin,G2,2,0,0,4,5,0,0,1,0,2,1,2,2,0,1,2,0,0,5,5,4,4,1,1,4,3,3,4,3,Négociation et Digitalisation de la Relation Client
+23,Féminin,F2,3,4,3,2,4,2,4,1,0,3,0,4,5,5,1,2,2,2,2,2,1,0,1,1,4,5,3,3,1,Réseaux et Télécommunications
+22,Masculin,G2,3,0,2,4,3,1,0,0,1,1,2,2,0,0,2,2,4,4,4,2,0,0,1,0,3,4,1,5,2,Comptabilité
+18,Masculin,G1,1,0,1,4,4,0,2,0,0,1,1,0,2,0,0,2,2,2,3,4,4,4,1,2,5,1,3,5,3,Négociation et Digitalisation de la Relation Client
+23,Féminin,D,4,0,0,4,5,0,1,2,1,0,2,2,0,0,2,1,5,0,5,4,2,0,1,2,5,3,5,4,5,Banque et Finance
+16,Féminin,A,5,1,2,4,4,2,2,2,2,2,1,1,2,0,1,1,5,4,5,1,0,1,2,0,3,4,1,4,3,Comptabilité
+18,Féminin,E,5,5,4,4,4,2,2,1,5,4,4,0,2,2,2,0,1,2,0,2,1,2,1,0,3,5,3,1,1,Génie Industriel et Maintenance
+23,Féminin,D,3,2,2,3,4,2,2,1,0,0,0,2,2,0,2,1,2,2,4,2,2,0,4,4,5,5,2,4,2,Logistique et Transport
+16,Masculin,C,4,4,2,2,3,1,4,5,2,1,1,1,4,1,0,0,1,2,0,0,2,2,0,0,3,4,5,2,3,Génie Logiciel
+20,Masculin,A,2,0,0,5,5,0,1,2,2,0,0,1,2,1,1,1,2,0,5,4,5,4,0,2,5,3,5,3,5,Négociation et Digitalisation de la Relation Client
+18,Masculin,F2,5,5,3,2,2,2,5,2,4,5,3,3,1,2,2,2,0,2,2,0,0,0,2,1,5,5,3,3,3,Informatique et Automatisme Industriel
+17,Masculin,A,4,0,0,3,3,2,2,1,1,1,1,0,0,0,2,2,5,2,5,2,0,2,0,1,4,2,4,3,4,Banque et Finance
+25,Féminin,F2,3,3,1,4,5,1,5,4,2,1,2,3,5,0,2,2,1,2,1,0,1,2,2,1,5,5,5,2,2,Génie Logiciel
+25,Féminin,A,3,1,1,4,3,1,1,1,0,0,1,0,2,1,0,1,4,4,4,1,2,1,2,2,3,3,1,3,1,Comptabilité
+18,Féminin,A,5,2,2,3,5,2,2,2,0,2,0,1,2,2,1,2,5,2,5,3,1,0,1,1,5,1,3,3,3,Banque et Finance
+25,Masculin,G2,4,2,0,5,5,2,0,0,0,2,0,0,1,2,2,0,4,0,4,4,1,1,1,0,4,1,4,5,3,Banque et Finance
+24,Féminin,D,4,5,3,3,4,3,2,0,2,2,2,1,0,1,5,4,2,0,0,0,1,0,0,2,5,4,4,2,2,Génie Civil
+16,Féminin,F2,4,4,2,3,2,1,2,0,5,4,5,2,0,1,1,1,0,0,0,2,2,1,0,2,5,4,3,1,1,Génie Industriel et Maintenance
+20,Féminin,A,3,2,0,4,4,1,0,2,2,2,2,2,0,2,1,2,3,4,4,1,2,2,1,2,4,3,2,3,1,Comptabilité
+20,Masculin,D,4,5,2,2,4,2,1,1,2,2,2,0,1,1,5,5,2,2,0,2,0,2,2,0,5,4,5,1,3,Génie Civil
+22,Féminin,G2,5,2,0,4,5,1,2,0,1,1,2,0,1,0,0,2,4,2,5,3,1,1,0,0,5,2,4,5,4,Banque et Finance
+21,Masculin,F2,5,5,2,4,2,3,4,0,4,4,3,4,2,0,0,2,2,0,2,0,0,0,1,0,5,5,5,3,3,Informatique et Automatisme Industriel
+24,Masculin,D,4,5,4,4,3,4,1,2,1,2,1,1,1,0,5,5,0,2,0,1,2,0,2,2,4,4,5,3,2,Génie Civil
+24,Masculin,G1,3,3,1,3,4,1,1,1,0,2,1,1,2,1,0,2,1,2,3,1,0,0,5,4,5,4,3,4,3,Logistique et Transport
+21,Masculin,C,3,3,1,4,3,2,5,4,3,1,0,3,5,2,0,0,2,1,2,2,0,2,0,1,5,5,5,1,4,Génie Logiciel
+23,Féminin,F2,5,4,2,4,3,1,1,1,4,4,4,1,1,2,3,1,1,0,2,1,2,1,1,2,3,4,5,1,3,Génie Industriel et Maintenance
+23,Masculin,A,3,0,2,5,4,0,2,1,1,1,1,1,0,1,1,0,3,4,5,2,0,1,2,2,3,5,2,4,1,Comptabilité
+16,Masculin,D,4,2,1,5,3,0,0,1,0,0,2,2,2,0,2,2,5,0,4,2,1,2,2,2,5,1,3,3,4,Banque et Finance
+20,Féminin,E,5,5,4,4,4,4,0,0,2,1,0,2,0,1,4,5,2,0,0,2,2,2,1,1,5,5,3,1,1,Génie Civil
+23,Féminin,A,1,0,2,4,4,2,2,1,1,2,0,1,2,0,2,2,0,0,3,4,4,4,1,1,5,1,4,5,4,Négociation et Digitalisation de la Relation Client
+21,Féminin,F2,4,4,2,2,2,1,2,2,4,5,4,2,1,0,2,1,2,0,1,2,1,2,0,0,4,4,5,2,2,Génie Industriel et Maintenance
+24,Féminin,C,4,5,3,3,4,3,5,0,4,4,4,3,2,1,1,0,2,0,1,0,2,1,2,1,4,5,5,1,3,Informatique et Automatisme Industriel
+23,Masculin,D,5,1,2,4,3,1,2,2,1,1,1,1,2,0,0,0,4,0,4,3,1,2,1,1,5,1,3,5,5,Banque et Finance
+19,Masculin,D,4,4,3,4,3,3,4,1,4,5,4,2,2,2,1,2,1,1,2,2,2,2,2,2,5,4,5,1,2,Informatique et Automatisme Industriel
+25,Féminin,F3,4,4,2,4,2,2,3,2,5,4,5,4,1,2,2,1,0,1,1,1,0,0,0,0,3,5,3,2,2,Informatique et Automatisme Industriel
+25,Masculin,G2,3,2,2,4,4,0,0,0,0,0,2,0,2,0,0,1,4,5,4,1,1,0,1,1,5,3,3,4,3,Comptabilité
+25,Féminin,G1,1,1,2,4,4,2,1,2,1,0,0,1,1,2,2,0,1,0,5,5,4,4,2,0,4,2,5,5,3,Négociation et Digitalisation de la Relation Client
+25,Masculin,A,3,2,2,5,4,0,1,1,0,0,0,2,0,2,2,1,2,0,3,1,1,2,4,5,4,5,3,4,2,Logistique et Transport
+20,Féminin,F2,5,4,1,3,5,3,4,0,2,2,2,4,4,4,2,1,1,2,1,1,2,2,2,1,3,5,3,1,1,Réseaux et Télécommunications
+22,Féminin,D,4,1,0,3,5,0,1,2,2,0,0,2,2,0,2,2,0,0,5,0,2,1,5,4,4,4,1,3,4,Logistique et Transport
+23,Masculin,F2,5,4,4,3,3,1,0,1,5,4,4,0,1,0,2,1,1,2,2,2,1,0,1,0,5,5,4,3,2,Génie Industriel et Maintenance
+17,Féminin,F2,4,5,2,2,4,1,4,1,4,4,3,3,1,2,1,0,1,1,1,1,2,1,0,1,5,4,3,2,1,Informatique et Automatisme Industriel
+18,Masculin,F2,3,3,1,3,5,1,3,1,2,4,0,5,4,4,0,2,2,2,0,2,2,2,2,1,4,4,3,3,1,Réseaux et Télécommunications
+23,Féminin,G2,2,2,1,4,5,1,1,1,1,0,2,2,0,2,2,2,2,0,4,4,5,4,1,2,4,2,4,5,3,Négociation et Digitalisation de la Relation Client
+21,Masculin,E,5,5,3,2,4,2,1,2,2,2,1,2,2,1,5,5,1,0,0,0,2,1,0,2,5,4,5,2,3,Génie Civil
+22,Masculin,E,3,3,3,3,5,3,4,2,0,4,2,5,4,4,2,2,1,2,1,2,0,0,0,2,5,5,3,2,3,Réseaux et Télécommunications
+22,Masculin,E,5,4,2,2,3,2,0,2,1,1,2,0,1,0,4,4,1,0,2,0,1,0,0,2,5,4,4,1,2,Génie Civil
+16,Féminin,G2,4,0,2,4,4,1,2,0,0,0,1,1,2,2,2,0,5,2,5,3,0,2,0,0,4,2,5,3,4,Banque et Finance
+21,Féminin,G2,4,0,1,4,4,0,2,2,0,0,1,0,0,1,0,0,4,0,4,3,2,0,0,2,4,1,4,5,3,Banque et Finance
+22,Masculin,A,3,0,1,5,4,0,0,0,2,1,1,1,0,2,2,0,1,1,3,5,4,4,0,2,4,3,5,5,3,Négociation et Digitalisation de la Relation Client
+25,Féminin,G2,1,2,1,5,5,1,1,0,1,0,0,1,2,2,1,0,1,0,3,4,5,4,2,2,5,1,3,4,4,Négociation et Digitalisation de la Relation Client
+20,Féminin,F3,4,4,2,3,4,1,4,4,2,1,1,3,5,2,1,2,2,1,0,0,1,2,0,0,3,5,4,1,3,Génie Logiciel
+17,Féminin,A,3,1,0,4,3,2,2,1,0,1,1,2,1,2,2,0,0,1,3,0,1,2,4,4,4,3,1,3,4,Logistique et Transport
+17,Masculin,G1,1,1,2,4,4,0,1,2,0,0,0,2,2,1,1,0,1,2,3,4,4,4,1,0,4,1,4,5,5,Négociation et Digitalisation de la Relation Client
+22,Masculin,D,3,1,2,5,3,1,2,0,1,1,0,2,1,1,2,1,1,2,4,0,0,1,4,5,5,5,2,5,3,Logistique et Transport
+18,Masculin,D,5,3,2,4,5,3,5,3,1,2,0,2,3,1,0,2,2,0,1,0,0,2,1,2,3,5,4,1,4,Génie Logiciel
+25,Masculin,E,5,5,3,3,2,1,4,2,5,5,5,4,2,2,0,0,0,2,2,1,2,1,2,0,5,4,5,3,3,Informatique et Automatisme Industriel
+17,Masculin,D,2,1,1,4,3,2,2,1,0,2,0,0,0,0,2,1,0,1,5,2,2,1,4,4,5,3,1,5,4,Logistique et Transport
+25,Masculin,G2,4,1,1,4,5,0,0,2,2,2,2,2,2,0,0,1,1,2,3,1,1,0,5,5,4,3,2,3,4,Logistique et Transport
+17,Masculin,A,2,1,1,4,4,0,1,1,0,0,1,0,2,2,0,0,0,2,4,4,4,5,0,0,5,1,3,4,5,Négociation et Digitalisation de la Relation Client
+16,Masculin,E,4,5,4,3,4,2,3,2,4,5,3,3,0,2,1,2,2,0,2,1,2,0,0,1,3,5,4,2,2,Informatique et Automatisme Industriel
+24,Féminin,F3,5,2,3,2,3,2,5,5,3,2,2,2,4,2,0,0,1,2,0,1,1,2,2,1,3,4,4,2,4,Génie Logiciel
+18,Féminin,C,4,4,2,3,2,1,3,1,5,5,4,4,1,0,2,2,2,2,0,1,0,1,0,2,3,4,5,2,2,Informatique et Automatisme Industriel
+24,Féminin,C,3,2,1,4,3,3,5,5,1,2,1,3,4,2,1,2,0,2,2,0,2,2,1,2,4,4,5,2,2,Génie Logiciel
+17,Féminin,F2,4,4,2,4,3,3,5,0,4,4,5,3,1,1,1,2,0,0,1,2,1,1,2,1,3,5,3,3,2,Informatique et Automatisme Industriel
+25,Féminin,E,3,4,2,4,2,2,2,2,3,3,5,2,0,0,1,2,1,2,1,0,0,1,0,1,4,5,4,1,1,Génie Industriel et Maintenance
+18,Masculin,C,4,4,2,3,2,2,2,1,0,2,2,2,2,1,5,5,1,2,1,0,0,1,0,0,5,4,3,3,1,Génie Civil
+17,Masculin,A,3,1,1,4,4,0,1,0,0,0,1,1,0,0,1,0,0,2,4,0,0,1,4,4,5,3,1,5,4,Logistique et Transport
+18,Masculin,A,4,1,1,3,3,2,2,2,1,1,0,1,1,1,1,1,1,2,4,2,1,1,4,5,5,3,1,3,4,Logistique et Transport
+20,Masculin,G1,4,3,0,3,5,0,1,2,0,1,2,1,0,1,1,2,2,1,5,0,1,0,5,5,5,3,2,3,3,Logistique et Transport
+25,Masculin,A,2,1,0,4,4,0,0,1,1,1,2,1,1,0,0,0,1,0,5,1,2,0,4,5,5,5,1,5,2,Logistique et Transport
+17,Féminin,E,4,5,4,2,2,2,4,0,4,4,4,2,0,2,1,2,1,1,1,1,1,0,0,2,3,5,3,2,3,Informatique et Automatisme Industriel
+21,Masculin,G2,4,2,1,3,4,1,1,1,1,0,0,1,2,0,2,0,4,2,5,2,0,0,1,1,5,2,3,4,4,Banque et Finance
+17,Féminin,F3,5,3,2,4,5,2,4,1,0,4,0,4,5,5,0,1,0,2,2,1,1,2,1,2,5,4,3,3,3,Réseaux et Télécommunications
+20,Masculin,A,3,0,0,4,4,0,1,1,2,2,0,1,2,2,0,2,4,4,5,2,0,1,1,0,5,4,1,5,1,Comptabilité
+20,Féminin,F2,4,5,4,3,4,2,1,1,4,3,5,1,2,1,3,2,2,1,0,1,2,2,2,2,3,4,4,1,3,Génie Industriel et Maintenance
+24,Masculin,D,5,5,3,2,2,2,3,1,4,5,4,2,1,2,1,2,0,0,1,2,0,1,1,2,5,4,5,3,3,Informatique et Automatisme Industriel
+23,Féminin,F2,4,5,3,4,2,3,1,1,3,5,5,1,2,0,2,0,0,2,1,2,1,1,2,2,5,5,4,1,1,Génie Industriel et Maintenance

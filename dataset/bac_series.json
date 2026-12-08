@@ -1,0 +1,155 @@
+{
+  "series_bac": {
+    "A": {
+      "nom": "Lettres et Philosophie",
+      "description": "Profil littéraire axé sur le français, les langues, la philosophie et les sciences humaines.",
+      "matieres": [
+        "Français",
+        "Anglais",
+        "Philosophie"
+      ],
+      "filieres_autorisees": [
+        "Négociation et Digitalisation de la Relation Client",
+        "Comptabilité",
+        "Banque et Finance",
+        "Logistique et Transport"
+      ]
+    },
+
+    "C": {
+      "nom": "Mathématiques et Sciences Physiques",
+      "description": "Profil scientifique fortement orienté vers les mathématiques et les sciences physiques.",
+      "matieres": [
+        "Mathématiques",
+        "Physique",
+        "Chimie",
+        "Français",
+        "Anglais"
+      ],
+      "filieres_autorisees": [
+        "Génie Logiciel",
+        "Informatique et Automatisme Industriel",
+        "Réseaux et Télécommunications",
+        "Génie Industriel et Maintenance",
+        "Génie Civil"
+      ]
+    },
+
+    "D": {
+      "nom": "Sciences de la Vie et de la Terre",
+      "description": "Profil scientifique polyvalent associant les mathématiques, les sciences physiques et les sciences naturelles.",
+      "matieres": [
+        "Mathématiques",
+        "Physique",
+        "Chimie",
+        "Sciences naturelles",
+        "Français",
+        "Anglais"
+      ],
+      "filieres_autorisees": [
+        "Génie Logiciel",
+        "Informatique et Automatisme Industriel",
+        "Réseaux et Télécommunications",
+        "Génie Industriel et Maintenance",
+        "Génie Civil",
+        "Logistique et Transport",
+        "Banque et Finance"
+      ]
+    },
+
+    "G1": {
+      "nom": "Secrétariat",
+      "description": "Profil orienté vers le secrétariat, l'administration, la communication et la gestion.",
+      "matieres": [
+        "Français",
+        "Anglais",
+        "Gestion",
+        "Communication"
+      ],
+      "filieres_autorisees": [
+        "Comptabilité",
+        "Négociation et Digitalisation de la Relation Client",
+        "Logistique et Transport"
+      ]
+    },
+
+    "G2": {
+      "nom": "Gestion Comptable",
+      "description": "Profil orienté vers la comptabilité, la gestion et les notions financières.",
+      "matieres": [
+        "Mathématiques",
+        "Français",
+        "Anglais",
+        "Comptabilité",
+        "Gestion"
+      ],
+      "filieres_autorisees": [
+        "Comptabilité",
+        "Banque et Finance",
+        "Logistique et Transport",
+        "Négociation et Digitalisation de la Relation Client"
+      ]
+    },
+
+    "F2": {
+      "nom": "Électronique",
+      "description": "Profil technique orienté vers l'électronique, les systèmes et les technologies.",
+      "matieres": [
+        "Mathématiques",
+        "Physique",
+        "Chimie",
+        "Électronique",
+        "Dessin industriel",
+        "Français",
+        "Anglais"
+      ],
+      "filieres_autorisees": [
+        "Informatique et Automatisme Industriel",
+        "Réseaux et Télécommunications",
+        "Génie Industriel et Maintenance",
+        "Génie Logiciel"
+      ]
+    },
+
+    "F3": {
+      "nom": "Électrotechnique",
+      "description": "Profil technique orienté vers l'électricité, les systèmes industriels et la maintenance.",
+      "matieres": [
+        "Mathématiques",
+        "Physique",
+        "Chimie",
+        "Électrotechnique",
+        "Dessin industriel",
+        "Français",
+        "Anglais"
+      ],
+      "filieres_autorisees": [
+        "Informatique et Automatisme Industriel",
+        "Génie Industriel et Maintenance",
+        "Réseaux et Télécommunications",
+        "Génie Logiciel"
+      ]
+    },
+
+    "E": {
+      "nom": "Technique Industrielle",
+      "description": "Profil technique orienté vers l'industrie, les systèmes techniques, la conception et la maintenance.",
+      "matieres": [
+        "Mathématiques",
+        "Physique",
+        "Chimie",
+        "Électrotechnique",
+        "Électronique",
+        "Dessin industriel",
+        "Français",
+        "Anglais"
+      ],
+      "filieres_autorisees": [
+        "Génie Industriel et Maintenance",
+        "Informatique et Automatisme Industriel",
+        "Génie Civil",
+        "Réseaux et Télécommunications"
+      ]
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "age": {
+    "minimum": 16,
+    "maximum": 30
+  },
+
+  "auto_evaluation": {
+    "minimum": 1,
+    "maximum": 5,
+    "description": "Le candidat évalue lui-même son niveau d'aisance dans une matière, son intérêt pour un domaine ou certaines qualités personnelles."
+  },
+
+  "echelle_auto_evaluation": {
+    "1": "Très faible",
+    "2": "Faible",
+    "3": "Moyen",
+    "4": "Bon",
+    "5": "Très bon"
+  },
+
+  "criteres_orientation": {
+    "bac": 0.30,
+    "matieres": 0.25,
+    "centres_interet": 0.30,
+    "qualites": 0.15
+  },
+
+  "filieres": {
+    "Génie Logiciel": {
+      "series_bac": [
+        "C",
+        "D",
+        "F2",
+        "F3"
+      ],
+      "matieres_importantes": {
+        "math": 5,
+        "physique": 2,
+        "anglais": 3
+      },
+      "centres_interet": {
+        "programmation": 5,
+        "intelligence_artificielle": 5,
+        "cybersecurite": 4,
+        "robotique": 2,
+        "innovation": 4
+      },
+      "qualites": {
+        "resolution_problemes": 5,
+        "innovation": 5,
+        "travail_equipe": 3,
+        "entrepreneuriat": 3
+      }
+    },
+
+    "Informatique et Automatisme Industriel": {
+      "series_bac": [
+        "C",
+        "D",
+        "E",
+        "F2",
+        "F3"
+      ],
+      "matieres_importantes": {
+        "math": 5,
+        "physique": 5,
+        "chimie": 3
+      },
+      "centres_interet": {
+        "robotique": 5,
+        "electronique": 5,
+        "maintenance_industrielle": 4,
+        "programmation": 3
+      },
+      "qualites": {
+        "resolution_problemes": 5,
+        "innovation": 4,
+        "travail_equipe": 4
+      }
+    },
+
+    "Réseaux et Télécommunications": {
+      "series_bac": [
+        "C",
+        "D",
+        "E",
+        "F2",
+        "F3"
+      ],
+      "matieres_importantes": {
+        "math": 4,
+        "physique": 4,
+        "anglais": 5
+      },
+      "centres_interet": {
+        "telecommunications": 5,
+        "cybersecurite": 5,
+        "administration_reseau": 5,
+        "electronique": 3
+      },
+      "qualites": {
+        "resolution_problemes": 5,
+        "travail_equipe": 4,
+        "innovation": 3
+      }
+    },
+
+    "Génie Industriel et Maintenance": {
+      "series_bac": [
+        "C",
+        "D",
+        "E",
+        "F2",
+        "F3"
+      ],
+      "matieres_importantes": {
+        "math": 4,
+        "physique": 5,
+        "chimie": 3
+      },
+      "centres_interet": {
+        "maintenance_industrielle": 5,
+        "robotique": 4,
+        "electronique": 4
+      },
+      "qualites": {
+        "resolution_problemes": 5,
+        "travail_equipe": 4,
+        "innovation": 4
+      }
+    },
+
+    "Génie Civil": {
+      "series_bac": [
+        "C",
+        "D",
+        "E"
+      ],
+      "matieres_importantes": {
+        "math": 5,
+        "physique": 5,
+        "sciences_naturelles": 3
+      },
+      "centres_interet": {
+        "construction": 5,
+        "architecture": 5,
+        "innovation": 3
+      },
+      "qualites": {
+        "resolution_problemes": 5,
+        "innovation": 4,
+        "travail_equipe": 5
+      }
+    },
+
+    "Comptabilité": {
+      "series_bac": [
+        "A",
+        "G1",
+        "G2"
+      ],
+      "matieres_importantes": {
+        "math": 4,
+        "francais": 5,
+        "anglais": 3
+      },
+      "centres_interet": {
+        "comptabilite": 5,
+        "finance": 4,
+        "gestion": 5
+      },
+      "qualites": {
+        "travail_equipe": 4,
+        "leadership": 3,
+        "resolution_problemes": 4
+      }
+    },
+
+    "Banque et Finance": {
+      "series_bac": [
+        "A",
+        "D",
+        "G2"
+      ],
+      "matieres_importantes": {
+        "math": 5,
+        "francais": 4,
+        "anglais": 4
+      },
+      "centres_interet": {
+        "finance": 5,
+        "gestion": 5,
+        "commerce": 3,
+        "entrepreneuriat": 4
+      },
+      "qualites": {
+        "travail_equipe": 4,
+        "leadership": 5,
+        "entrepreneuriat": 5,
+        "innovation": 3
+      }
+    },
+
+    "Logistique et Transport": {
+      "series_bac": [
+        "A",
+        "D",
+        "G1",
+        "G2"
+      ],
+      "matieres_importantes": {
+        "math": 3,
+        "francais": 4,
+        "anglais": 4
+      },
+      "centres_interet": {
+        "logistique": 5,
+        "transport": 5,
+        "gestion": 4
+      },
+      "qualites": {
+        "travail_equipe": 5,
+        "leadership": 4,
+        "resolution_problemes": 4,
+        "entrepreneuriat": 3
+      }
+    },
+
+    "Négociation et Digitalisation de la Relation Client": {
+      "series_bac": [
+        "A",
+        "G1",
+        "G2"
+      ],
+      "matieres_importantes": {
+        "francais": 5,
+        "anglais": 5,
+        "math": 2
+      },
+      "centres_interet": {
+        "commerce": 5,
+        "marketing_digital": 5,
+        "relation_client": 5,
+        "gestion": 3
+      },
+      "qualites": {
+        "travail_equipe": 5,
+        "leadership": 5,
+        "entrepreneuriat": 5,
+        "innovation": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "centres_interet": [
+    {
+      "id": 1,
+      "nom": "Programmation",
+      "description": "J'aime développer des logiciels et créer des applications.",
+      "filieres": [
+        "Génie Logiciel",
+        "Informatique et Automatisme Industriel"
+      ]
+    },
+    {
+      "id": 2,
+      "nom": "Intelligence Artificielle",
+      "description": "J'aime les systèmes intelligents, le Machine Learning et la Data Science.",
+      "filieres": [
+        "Génie Logiciel"
+      ]
+    },
+    {
+      "id": 3,
+      "nom": "Robotique",
+      "description": "J'aime les robots, les automates et les systèmes industriels.",
+      "filieres": [
+        "Informatique et Automatisme Industriel"
+      ]
+    },
+    {
+      "id": 4,
+      "nom": "Électronique",
+      "description": "J'aime les circuits électroniques et les composants.",
+      "filieres": [
+        "Informatique et Automatisme Industriel",
+        "Réseaux et Télécommunications"
+      ]
+    },
+    {
+      "id": 5,
+      "nom": "Maintenance Industrielle",
+      "description": "J'aime réparer, entretenir et améliorer les machines.",
+      "filieres": [
+        "Génie Industriel et Maintenance"
+      ]
+    },
+    {
+      "id": 6,
+      "nom": "Télécommunications",
+      "description": "J'aime les réseaux, Internet et les communications.",
+      "filieres": [
+        "Réseaux et Télécommunications"
+      ]
+    },
+    {
+      "id": 7,
+      "nom": "Cybersécurité",
+      "description": "J'aime protéger les systèmes informatiques contre les attaques.",
+      "filieres": [
+        "Réseaux et Télécommunications",
+        "Génie Logiciel"
+      ]
+    },
+    {
+      "id": 8,
+      "nom": "Administration Réseau",
+      "description": "J'aime installer et administrer les réseaux informatiques.",
+      "filieres": [
+        "Réseaux et Télécommunications"
+      ]
+    },
+    {
+      "id": 9,
+      "nom": "Construction",
+      "description": "J'aime concevoir et construire des bâtiments.",
+      "filieres": [
+        "Génie Civil"
+      ]
+    },
+    {
+      "id": 10,
+      "nom": "Architecture",
+      "description": "J'aime dessiner et concevoir des infrastructures.",
+      "filieres": [
+        "Génie Civil"
+      ]
+    },
+    {
+      "id": 11,
+      "nom": "Mathématiques",
+      "description": "J'aime résoudre des problèmes mathématiques.",
+      "filieres": [
+        "Génie Logiciel",
+        "Informatique et Automatisme Industriel",
+        "Génie Civil",
+        "Banque et Finance"
+      ]
+    },
+    {
+      "id": 12,
+      "nom": "Physique",
+      "description": "J'aime comprendre les phénomènes physiques.",
+      "filieres": [
+        "Informatique et Automatisme Industriel",
+        "Génie Industriel et Maintenance",
+        "Génie Civil"
+      ]
+    },
+    {
+      "id": 13,
+      "nom": "Finance",
+      "description": "J'aime gérer l'argent et analyser les investissements.",
+      "filieres": [
+        "Banque et Finance"
+      ]
+    },
+    {
+      "id": 14,
+      "nom": "Comptabilité",
+      "description": "J'aime enregistrer et analyser les opérations financières.",
+      "filieres": [
+        "Comptabilité"
+      ]
+    },
+    {
+      "id": 15,
+      "nom": "Gestion",
+      "description": "J'aime organiser et gérer les activités d'une entreprise.",
+      "filieres": [
+        "Comptabilité",
+        "Banque et Finance",
+        "Logistique et Transport"
+      ]
+    },
+    {
+      "id": 16,
+      "nom": "Commerce",
+      "description": "J'aime vendre et négocier avec les clients.",
+      "filieres": [
+        "Négociation et Digitalisation de la Relation Client"
+      ]
+    },
+    {
+      "id": 17,
+      "nom": "Marketing Digital",
+      "description": "J'aime la communication numérique et les réseaux sociaux.",
+      "filieres": [
+        "Négociation et Digitalisation de la Relation Client"
+      ]
+    },
+    {
+      "id": 18,
+      "nom": "Relation Client",
+      "description": "J'aime écouter, conseiller et accompagner les clients.",
+      "filieres": [
+        "Négociation et Digitalisation de la Relation Client"
+      ]
+    },
+    {
+      "id": 19,
+      "nom": "Logistique",
+      "description": "J'aime organiser le transport et la distribution des produits.",
+      "filieres": [
+        "Logistique et Transport"
+      ]
+    },
+    {
+      "id": 20,
+      "nom": "Transport",
+      "description": "J'aime planifier les déplacements des marchandises.",
+      "filieres": [
+        "Logistique et Transport"
+      ]
+    },
+    {
+      "id": 21,
+      "nom": "Travail en équipe",
+      "description": "J'aime collaborer avec d'autres personnes.",
+      "filieres": [
+        "Génie Logiciel",
+        "Informatique et Automatisme Industriel",
+        "Réseaux et Télécommunications",
+        "Génie Civil",
+        "Génie Industriel et Maintenance",
+        "Comptabilité",
+        "Banque et Finance",
+        "Logistique et Transport",
+        "Négociation et Digitalisation de la Relation Client"
+      ]
+    },
+    {
+      "id": 22,
+      "nom": "Résolution de problèmes",
+      "description": "J'aime analyser des situations complexes et trouver des solutions.",
+      "filieres": [
+        "Génie Logiciel",
+        "Informatique et Automatisme Industriel",
+        "Réseaux et Télécommunications",
+        "Génie Civil",
+        "Génie Industriel et Maintenance"
+      ]
+    },
+    {
+      "id": 23,
+      "nom": "Innovation",
+      "description": "J'aime imaginer de nouvelles solutions et créer de nouveaux projets.",
+      "filieres": [
+        "Génie Logiciel",
+        "Informatique et Automatisme Industriel",
+        "Réseaux et Télécommunications",
+        "Génie Civil"
+      ]
+    },
+    {
+      "id": 24,
+      "nom": "Leadership",
+      "description": "J'aime diriger des équipes et prendre des décisions.",
+      "filieres": [
+        "Banque et Finance",
+        "Comptabilité",
+        "Logistique et Transport",
+        "Négociation et Digitalisation de la Relation Client"
+      ]
+    },
+    {
+      "id": 25,
+      "nom": "Entrepreneuriat",
+      "description": "J'aime créer et développer une entreprise.",
+      "filieres": [
+        "Banque et Finance",
+        "Comptabilité",
+        "Négociation et Digitalisation de la Relation Client",
+        "Logistique et Transport",
+        "Génie Logiciel"
+      ]
+    }
+  ]
+}
